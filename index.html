@@ -490,7 +490,7 @@ const T = {
   copyJson:"Copia questo testo e salvalo in un file",close:"Chiudi",imported:"{n} canti importati",
   none:"Nessun risultato",confirmDel:"Eliminare questo canto? Premi di nuovo per confermare.",
   needTitle:"Scrivi titolo e testo e scegli la sezione",emptySec:"Ancora nessun canto in questa sezione. Premi + per aggiungerne uno.",sections:"Sezioni",songs:"canti",up:"Mezzo tono su",down:"Mezzo tono giù",
-  langs:{la:"latino",it:"italiano",ar:"arabo",es:"spagnolo",fr:"francese",en:"inglese",pt:"portoghese",de:"tedesco",fur:"friulano",xx:"altro"},
+  langs:{la:"latino",it:"italiano",ar:"arabo",es:"spagnolo",fr:"francese",en:"inglese",pt:"portoghese",de:"tedesco",fur:"friulano",abr:"abruzzese",xx:"altro"},
   builtin:"dal libro",about:"Informazioni",
   dlBar:"Scarica l'app",dlSub:"sul telefono, per usarla come un'app",dlTitle:"Scarica l'app",dlOpen:"Apri l'app per installarla",dlOpenHelp:"Si apre la versione installabile, con il logo. Lì tocca «Scarica l'app» e poi «Installa».",dlInstall:"⇩ Installa l'app ora",dlSteps:"Per installarla sul telefono:",dlFile:"",dlFileHelp:"Si salva un solo file che funziona anche senza internet (i canti condivisi richiedono la connessione).",
   dlHome:"Oppure aggiungila alla schermata Home:",dlIos:"iPhone (Safari): tocca <b>Condividi</b> ⬆︎ e poi <b>Aggiungi alla schermata Home</b>.",dlAnd:"Android (Chrome): tocca <b>⋮</b> e poi <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.",dlNo:"Qui non si può scaricare. Apri il link nel browser.",
@@ -510,7 +510,7 @@ const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"
 /* ---------- canti dal file canti.txt (repository GitHub) ---------- */
 let fileSongs=[];
 const SECMAP={arabo:"arabi",arabi:"arabi",ar:"arabi","عربي":"arabi","عربية":"arabi",italiano:"ita",italiani:"ita",it:"ita",ita:"ita",altre:"altre",altro:"altre",altri:"altre",otros:"altre",otras:"altre"};
-const LANGMAP={friulano:"fur",furlan:"fur",fur:"fur",portoghese:"pt",portugués:"pt",portugues:"pt",português:"pt",pt:"pt",tedesco:"de",alemán:"de",de:"de",arabo:"ar",árabe:"ar",ar:"ar",italiano:"it",it:"it",latino:"la",latín:"la",la:"la",spagnolo:"es",español:"es",es:"es",francese:"fr",francés:"fr",fr:"fr",inglese:"en",inglés:"en",en:"en"};
+const LANGMAP={abruzzese:"abr",abr:"abr",friulano:"fur",furlan:"fur",fur:"fur",portoghese:"pt",portugués:"pt",portugues:"pt",português:"pt",pt:"pt",tedesco:"de",alemán:"de",de:"de",arabo:"ar",árabe:"ar",ar:"ar",italiano:"it",it:"it",latino:"la",latín:"la",la:"la",spagnolo:"es",español:"es",es:"es",francese:"fr",francés:"fr",fr:"fr",inglese:"en",inglés:"en",en:"en"};
 function slugT(x){return "f-"+String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g,"-").replace(/^-|-$/g,"").slice(0,60)}
 function parseCanti(txt){
   const out=[];let cur=null,part="body";const seen={};
@@ -523,16 +523,17 @@ function parseCanti(txt){
       const secK=(f[2]||"").toLowerCase(), lgK=(f[3]||"").toLowerCase();
       const lang=LANGMAP[lgK]||(SECMAP[secK]==="arabi"?"ar":SECMAP[secK]==="ita"?"it":"xx");
       let id=slugT(title);if(seen[id])id+="-"+(++seen[id]);else seen[id]=1;
-      cur={id,title,title_ar:f[1]||"",sec:SECMAP[secK]||(lang==="ar"?"arabi":lang==="it"?"ita":"altre"),lang,body:"",translit_ar:"",trad_ar:"",note_ar:"",order:5000+out.length};part="body";continue}
+      cur={id,title,title_ar:f[1]||"",sec:SECMAP[secK]||(lang==="ar"?"arabi":lang==="it"?"ita":"altre"),lang,body:"",translit_ar:"",trad_ar:"",trad_it:"",note_ar:"",order:5000+out.length};part="body";continue}
     if(!cur)continue;
     const m=l.match(/^---\s*(pronuncia|pronunciación|نطق|traslitterazione|spiegazione|explicación|nota|شرح)\s*-*$/i);
     const mt=l.match(/^---\s*(traduzione|traducción|traduccion|ترجمة|الترجمة)\s*-*$/i);if(mt){part="trad_ar";continue}
+    if(/^---\s*(italiano|traduzione italiana|إيطالي|الإيطالية)\s*-*$/i.test(l)){part="trad_it";continue}
     if(m){part=/spieg|explic|nota|شرح/i.test(m[1])?"note_ar":"translit_ar";continue}
     cur[part]+=(cur[part]?"\n":"")+l;
   }
   if(cur)out.push(cur);
   return out.map(s=>{let n=s.note_ar.trim(),author="",author_ar="";const ls=n.split("\n");if(ls[0]&&/[A-Za-zÀ-ÿ]/.test(ls[0])){const ap=ls[0].split("|");author=ap[0].trim();author_ar=(ap[1]||"").trim();n=ls.slice(1).join("\n").trim()}
-    return {...s,author,author_ar,body:s.body.trim(),translit_ar:s.translit_ar.trim(),trad_ar:s.trad_ar.trim(),note_ar:n}}).filter(s=>s.body);
+    return {...s,author,author_ar,body:s.body.trim(),translit_ar:s.translit_ar.trim(),trad_ar:s.trad_ar.trim(),trad_it:s.trad_it.trim(),note_ar:n}}).filter(s=>s.body);
 }
 if(HOSTED){fetch("canti.txt",{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{fileSongs=parseCanti(t);if(fileSongs.length)render()}).catch(()=>{})}
 
@@ -780,7 +781,7 @@ function renderList(sec){
       if(S.filter==="fav"&&!favs.has(s.id))return false;
       if(S.filter==="local"&&s.src!=="local")return false;
       if(qn)return s.n===qn;
-      if(q&&!norm(s.title+" "+(s.title_ar||"")+" "+s.body+" "+(s.translit_ar||"")+" "+(s.trad_ar||"")+" "+(s.note_ar||"")+" "+(s.author||"")+" "+(s.author_ar||"")).includes(q))return false;
+      if(q&&!norm(s.title+" "+(s.title_ar||"")+" "+s.body+" "+(s.translit_ar||"")+" "+(s.trad_ar||"")+" "+(s.trad_it||"")+" "+(s.note_ar||"")+" "+(s.author||"")+" "+(s.author_ar||"")).includes(q))return false;
       return true});
     if(sec){const u=SUB[sec];h+=`<div class="sectitle"><h1>${biSub(u)}</h1></div>`}
     if(q&&!qn){
@@ -820,7 +821,7 @@ function openDownload(){
 function renderSong(s){
   const rtl=s.lang==="ar"; const hasCh=/\[[^\]]+\]/.test(s.body||"");
   const sAr=s.lang==="ar"||subOf(s)==="arabi";const tl=k=>sAr?(k==="trad"?(S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"):(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione")):t(k);
-  const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.translit_ar)tabs.push(["translit",tl("translit")]); if(s.note_ar)tabs.push(["note",t("note")]);
+  const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.trad_it)tabs.push(["tradit",S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"]); if(s.translit_ar)tabs.push(["translit",tl("translit")]); if(s.note_ar)tabs.push(["note",t("note")]);
   if(!tabs.some(x=>x[0]===S.tab))S.tab="text";
   let h=`<div class="song"><h1>${biTitle(s)}</h1>${S.lang==="ar"&&s.author_ar?`<div class="author"><span dir="rtl">${esc(s.author_ar)}</span></div>`:s.author?`<div class="author"><span dir="ltr">${esc(s.author)}</span></div>`:""}<div class="meta"><b>№ ${s.n}</b> · ${esc(secName(s))}${s.lang?" · "+esc(t("langs")[s.lang]||s.lang):""}${s.src==="local"?" · "+t("localOnly"):""}</div>`;
   h+=`<div class="tools">
@@ -833,6 +834,7 @@ function renderSong(s){
   if(S.tab==="text") h+=`<div class="body ${rtl?"rtl":"ltr"}${S.chords?"":" nochords"}">${bodyHTML(s.body,S.transpose,S.chords)}</div>`;
   if(S.tab==="translit") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.translit_ar,0,false)}</div>`;
   if(S.tab==="trad") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.trad_ar,0,false)}</div>`;
+  if(S.tab==="tradit") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_it,0,false)}</div>`;
   if(S.tab==="note") h+=`<div class="note">${esc(s.note_ar)}</div>`;
   const su=SUB[subOf(s)];
   $("#main").innerHTML=h+(S.q?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):backBtns(["العودة إلى "+su.ar,"Torna a: "+su.it],"sec-"+su.id))+"</div>"; window.scrollTo(0,0);
