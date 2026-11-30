@@ -85,7 +85,7 @@ textarea.ltrf{direction:ltr;text-align:left;font-family:Lora,serif}
 .help{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.6}
 .help code{background:var(--chip);padding:0 5px;border-radius:4px;direction:ltr;unicode-bidi:isolate}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.btn{border:none;border-radius:10px;padding:10px 16px;cursor:pointer;font-size:15px;background:var(--chip)}
+.btn{text-decoration:none;display:inline-block;border:none;border-radius:10px;padding:10px 16px;cursor:pointer;font-size:15px;background:var(--chip)}
 .btn.pri{background:var(--accent);color:#fff}
 .rep h2{font-size:22px}.rep .rq{font-size:17px;font-weight:600;color:inherit;margin:16px 0 8px}
 .rep .rtit{font-size:17px;margin:0 0 6px;line-height:1.5}
@@ -472,7 +472,7 @@ const T = {
   none:"لا توجد نتائج",confirmDel:"هل تريد حذف هذه الترنيمة؟ اضغط مرة أخرى للتأكيد.",
   needTitle:"اكتب العنوان والنص واختر القسم",emptySec:"لا توجد ترانيم في هذا القسم بعد. اضغط + لإضافة ترنيمة.",sections:"الأقسام",songs:"ترنيمة",up:"نصف درجة أعلى",down:"نصف درجة أدنى",
   langs:{la:"لاتينية",it:"إيطالية",ar:"عربية",es:"إسبانية",fr:"فرنسية",en:"إنكليزية",pt:"برتغالية",de:"ألمانية",fur:"فريولية",xx:"أخرى"},
-  builtin:"من الكتاب",about:"حول التطبيق",
+  builtin:"من الكتاب",about:"حول التطبيق",share:"مُشَارَكَةُ التَّطْبِيقِ",shareTxt:"ترانيم · Canti – تَرَانِيمُ وَصَلَوَاتٌ بِالعَرَبِيَّةِ:",shareWa:"وَاتْسَاب",shareMail:"البَرِيدُ الإِلِكْتُرُونِيّ",shareMore:"تَطْبِيقَاتٌ أُخْرَى…",shareCopy:"نَسْخُ الرَّابِطِ",
   dlBar:"حمّل التطبيق",dlSub:"على هاتفك، ليعمل مثل أي تطبيق",dlTitle:"حمّل التطبيق",dlOpen:"افتح التطبيق لتثبيته",dlOpenHelp:"تُفتح النسخة القابلة للتثبيت مع الشعار. هناك اضغط «حمّل التطبيق» ثم «تثبيت».",dlInstall:"⇩ ثبّت التطبيق الآن",dlSteps:"لتثبيته على الهاتف:",dlFile:"",dlFileHelp:"يُحفظ ملف واحد يعمل من دون إنترنت (الترانيم المشتركة تحتاج إلى الإنترنت).",
   dlHome:"أو أضفه إلى الشاشة الرئيسية:",dlIos:"آيفون (Safari): اضغط <b>مشاركة</b> ⬆︎ ثم <b>إضافة إلى الشاشة الرئيسية</b>.",dlAnd:"أندرويد (Chrome): اضغط <b>⋮</b> ثم <b>تثبيت التطبيق</b> أو <b>إضافة إلى الشاشة الرئيسية</b>.",dlNo:"لا يمكن التحميل هنا. افتح الرابط في المتصفح.",
   aboutText:"ترانيم من كتاب ترانيم «الشركة والتحرير» (لا تويل). النصوص اللاتينية والمدائح القديمة مدرجة في التطبيق؛ وباقي الترانيم يضيفها المسؤول عن التطبيق."},
@@ -491,7 +491,7 @@ const T = {
   none:"Nessun risultato",confirmDel:"Eliminare questo canto? Premi di nuovo per confermare.",
   needTitle:"Scrivi titolo e testo e scegli la sezione",emptySec:"Ancora nessun canto in questa sezione. Premi + per aggiungerne uno.",sections:"Sezioni",songs:"canti",up:"Mezzo tono su",down:"Mezzo tono giù",
   langs:{la:"latino",it:"italiano",ar:"arabo",es:"spagnolo",fr:"francese",en:"inglese",pt:"portoghese",de:"tedesco",fur:"friulano",abr:"abruzzese",xx:"altro"},
-  builtin:"dal libro",about:"Informazioni",
+  builtin:"dal libro",about:"Informazioni",share:"Condividi l’app",shareTxt:"ترانيم · Canti – canti e preghiere in arabo:",shareWa:"WhatsApp",shareMail:"Email",shareMore:"Altre app…",shareCopy:"Copia il link",
   dlBar:"Scarica l'app",dlSub:"sul telefono, per usarla come un'app",dlTitle:"Scarica l'app",dlOpen:"Apri l'app per installarla",dlOpenHelp:"Si apre la versione installabile, con il logo. Lì tocca «Scarica l'app» e poi «Installa».",dlInstall:"⇩ Installa l'app ora",dlSteps:"Per installarla sul telefono:",dlFile:"",dlFileHelp:"Si salva un solo file che funziona anche senza internet (i canti condivisi richiedono la connessione).",
   dlHome:"Oppure aggiungila alla schermata Home:",dlIos:"iPhone (Safari): tocca <b>Condividi</b> ⬆︎ e poi <b>Aggiungi alla schermata Home</b>.",dlAnd:"Android (Chrome): tocca <b>⋮</b> e poi <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.",dlNo:"Qui non si può scaricare. Apri il link nel browser.",
   aboutText:"Canti dal canzoniere di CL (La Thuile). I testi latini e le laudi antiche sono già inclusi; gli altri canti li aggiunge chi gestisce l'app."}
@@ -903,11 +903,17 @@ async function removeSong(s){
 /* ---------- menu, export, import ---------- */
 function openMenu(){
   $("#panel").innerHTML=`<h2>${t("brand")}</h2><div class="menu">
-   <a id="m-dl">📲 <span dir="rtl">${T.ar.dlBar}</span> · <span dir="ltr">${T.it.dlBar}</span></a>${canEdit?`<a id="m-exp">⇩ ${t("export")}</a><a id="m-imp">⇧ ${t("import")}</a>`:""}${S.lang==="ar"?`<a id="m-noit">${noIt?"☑":"☐"} إِخْفَاءُ النَّصِّ الإِيطَالِيِّ <span dir="ltr" style="font-size:.85em;opacity:.7">· Nascondi l’italiano</span></a>`:""}<a id="m-about">ⓘ ${t("about")}</a></div>
+   <a id="m-dl">📲 <span dir="rtl">${T.ar.dlBar}</span> · <span dir="ltr">${T.it.dlBar}</span></a>${canEdit?`<a id="m-exp">⇩ ${t("export")}</a><a id="m-imp">⇧ ${t("import")}</a>`:""}${S.lang==="ar"?`<a id="m-noit">${noIt?"☑":"☐"} إِخْفَاءُ النَّصِّ الإِيطَالِيِّ <span dir="ltr" style="font-size:.85em;opacity:.7">· Nascondi l’italiano</span></a>`:""}<a id="m-share">🔗 ${t("share")}</a><a id="m-about">ⓘ ${t("about")}</a></div>
    <div id="m-out"></div><div class="row"><button class="btn" id="m-close">${t("close")}</button></div>`;
   $("#sheet").classList.remove("hidden");
   $("#m-close").onclick=closeSheet;$("#m-dl").onclick=openDownload;
   if($("#m-noit"))$("#m-noit").onclick=()=>{noIt=!noIt;store.set("noit",noIt);closeSheet();render()};
+  $("#m-share").onclick=()=>{
+    const u=APP_URL,tx=t("shareTxt"),full=tx+"\n"+u;
+    $("#m-out").innerHTML=`<div class="row" style="flex-wrap:wrap;gap:8px"><a class="btn wa" href="https://wa.me/?text=${encodeURIComponent(full)}" target="_blank" rel="noopener">${t("shareWa")}</a><a class="btn pri" href="mailto:?subject=${encodeURIComponent("ترانيم · Canti")}&body=${encodeURIComponent(full)}">✉ ${t("shareMail")}</a>${navigator.share?`<button class="btn" id="m-sh">${t("shareMore")}</button>`:""}<button class="btn" id="m-cp">⧉ ${t("shareCopy")}</button></div><p class="help ltrf" dir="ltr" style="font-size:13px;word-break:break-all">${u}</p>`;
+    if($("#m-sh"))$("#m-sh").onclick=()=>navigator.share({title:"ترانيم · Canti",text:tx,url:u}).catch(()=>{});
+    $("#m-cp").onclick=async()=>{try{await navigator.clipboard.writeText(u);toast(t("copied"))}catch(e){}};
+  };
   $("#m-about").onclick=()=>{$("#m-out").innerHTML=`<p class="help" style="font-size:14px">${t("aboutText")}</p>`};
   if(!canEdit)return;
   $("#m-imp").onclick=()=>$("#file").click();
