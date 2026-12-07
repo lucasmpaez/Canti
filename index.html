@@ -269,6 +269,8 @@ body.parch .chip[data-f=fav]{background:#0a2a63;color:#fff;border-color:#c9962c}
 .chero .ct .b{font-family:Lora,serif;font-style:italic;font-weight:600;font-size:34px;color:#0a2a63;line-height:1.2}
 .chero .orn{display:flex;align-items:center;gap:8px;margin:6px 8%;color:#c9962c;font-size:20px}.chero .orn:before,.chero .orn:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,transparent,#c9962c,transparent)}
 .parch .sechead.big{font-size:26px;font-weight:700;color:#0a2a63;margin:6px 4px 10px}
+.sechead.mh{font-size:21px;font-weight:700;margin:26px 2px 10px;padding:0 4px 6px;border-bottom:2px solid var(--accent)}.sechead.mh .bar{font-size:22px}
+.sechead.mm{margin-top:16px}
 .list.secl{background:#fbf3e3;border:2px solid #d9b25c;border-radius:22px;box-shadow:0 6px 16px rgba(120,70,0,.15);overflow:hidden}
 .list.secl .item{background:transparent;border-color:#e3c98f;padding:10px 12px;gap:12px}
 .list.secl .med{width:62px;height:62px;flex:none}
@@ -450,6 +452,11 @@ const SECTIONS = [
  {id:"altre",it:"Canti in altre lingue",ar:"ترانيم بلغات أخرى"}
 ];
 const SUB = {}; SECTIONS.forEach((m,mi)=>{m.main=m;m.rank=mi;SUB[m.id]=m});
+/* canti del rito maronita: stanno in «Canti per la Messa», non tra le sezioni dei Canti */
+SUB.maro={id:"maro",it:"Canti del rito maronita",ar:"تَرَاتِيلُ الطَّقْسِ المَارُونِيّ",rank:SECTIONS.length};SUB.maro.main=SUB.maro;
+const MOMENTI=[["ingresso","Canti della luce e d’ingresso","تَرَاتِيلُ النُّورِ وَالدُّخُولِ"],["offertorio","Trasferimento dei doni e commemorazioni","تَرَاتِيلُ نَقْلِ القَرَابِينِ وَالتَّذْكَارَاتِ"],["pace","Rito della pace","تَرَاتِيلُ رُتْبَةِ السَّلَامِ"],["frazione","Frazione, aspersione, commistione ed elevazione","تَرَاتِيلُ رُتَبِ الكَسْرِ وَالنَّضْحِ وَالمَزْجِ وَالرَّفْعَةِ"],["comunione","Comunione","تَرَاتِيلُ المُنَاوَلَةِ"],["ringraziamento","Ringraziamento e congedo","تَرَاتِيلُ الشُّكْرِ وَالخِتَامِ"],["maria","Alla Vergine Maria","تَرَاتِيلُ لِلْعَذْرَاءِ مَرْيَمَ"]];
+const MOMMAP={ingresso:"ingresso",entrada:"ingresso",offertorio:"offertorio",ofertorio:"offertorio",pace:"pace",paz:"pace",frazione:"frazione",fraccion:"frazione",elevazione:"frazione",comunione:"comunione",comunion:"comunione",ringraziamento:"ringraziamento",congedo:"ringraziamento",finale:"ringraziamento",maria:"maria",mariani:"maria"};
+const MESSA_T=["تَرَانِيمُ القُدَّاسِ","Canti per la Messa"];
 function subOf(s){if(SUB[s.sec])return s.sec;if(s.sec==="arabi-gen"||s.lang==="ar")return "arabi";if(s.lang==="it")return "ita";return "altre"}
 function nm(o){return S.lang==="ar"?o.ar:o.ar+" · "+o.it}
 function bi(ar,it,cls=""){return `<span class="bi ${cls}"><span class="bar" dir="rtl">${esc(ar)}</span>${it&&it!==ar?`<span class="bit" dir="auto">${esc(it)}</span>`:""}</span>`}
@@ -471,7 +478,7 @@ const T = {
   copyJson:"انسخ هذا النص واحفظه في ملف",close:"إغلاق",imported:"تم استيراد {n} ترنيمة",
   none:"لا توجد نتائج",confirmDel:"هل تريد حذف هذه الترنيمة؟ اضغط مرة أخرى للتأكيد.",
   needTitle:"اكتب العنوان والنص واختر القسم",emptySec:"لا توجد ترانيم في هذا القسم بعد. اضغط + لإضافة ترنيمة.",sections:"الأقسام",songs:"ترنيمة",up:"نصف درجة أعلى",down:"نصف درجة أدنى",
-  langs:{la:"لاتينية",it:"إيطالية",ar:"عربية",es:"إسبانية",fr:"فرنسية",en:"إنكليزية",pt:"برتغالية",de:"ألمانية",fur:"فريولية",xx:"أخرى"},
+  langs:{la:"لاتينية",it:"إيطالية",ar:"عربية",es:"إسبانية",fr:"فرنسية",en:"إنكليزية",pt:"برتغالية",de:"ألمانية",fur:"فريولية",syr:"سريانية",xx:"أخرى"},
   builtin:"من الكتاب",about:"حول التطبيق",share:"مُشَارَكَةُ التَّطْبِيقِ",shareTxt:"ترانيم · Canti – تَرَانِيمُ وَصَلَوَاتٌ بِالعَرَبِيَّةِ:",shareWa:"وَاتْسَاب",shareMail:"البَرِيدُ الإِلِكْتُرُونِيّ",shareMore:"تَطْبِيقَاتٌ أُخْرَى…",shareCopy:"نَسْخُ الرَّابِطِ",
   dlBar:"حمّل التطبيق",dlSub:"على هاتفك، ليعمل مثل أي تطبيق",dlTitle:"حمّل التطبيق",dlOpen:"افتح التطبيق لتثبيته",dlOpenHelp:"تُفتح النسخة القابلة للتثبيت مع الشعار. هناك اضغط «حمّل التطبيق» ثم «تثبيت».",dlInstall:"⇩ ثبّت التطبيق الآن",dlSteps:"لتثبيته على الهاتف:",dlFile:"",dlFileHelp:"يُحفظ ملف واحد يعمل من دون إنترنت (الترانيم المشتركة تحتاج إلى الإنترنت).",
   dlHome:"أو أضفه إلى الشاشة الرئيسية:",dlIos:"آيفون (Safari): اضغط <b>مشاركة</b> ⬆︎ ثم <b>إضافة إلى الشاشة الرئيسية</b>.",dlAnd:"أندرويد (Chrome): اضغط <b>⋮</b> ثم <b>تثبيت التطبيق</b> أو <b>إضافة إلى الشاشة الرئيسية</b>.",dlNo:"لا يمكن التحميل هنا. افتح الرابط في المتصفح.",
@@ -490,7 +497,7 @@ const T = {
   copyJson:"Copia questo testo e salvalo in un file",close:"Chiudi",imported:"{n} canti importati",
   none:"Nessun risultato",confirmDel:"Eliminare questo canto? Premi di nuovo per confermare.",
   needTitle:"Scrivi titolo e testo e scegli la sezione",emptySec:"Ancora nessun canto in questa sezione. Premi + per aggiungerne uno.",sections:"Sezioni",songs:"canti",up:"Mezzo tono su",down:"Mezzo tono giù",
-  langs:{la:"latino",it:"italiano",ar:"arabo",es:"spagnolo",fr:"francese",en:"inglese",pt:"portoghese",de:"tedesco",fur:"friulano",abr:"abruzzese",xx:"altro"},
+  langs:{la:"latino",it:"italiano",ar:"arabo",es:"spagnolo",fr:"francese",en:"inglese",pt:"portoghese",de:"tedesco",fur:"friulano",abr:"abruzzese",syr:"siriaco",xx:"altro"},
   builtin:"dal libro",about:"Informazioni",share:"Condividi l’app",shareTxt:"ترانيم · Canti – canti e preghiere in arabo:",shareWa:"WhatsApp",shareMail:"Email",shareMore:"Altre app…",shareCopy:"Copia il link",
   dlBar:"Scarica l'app",dlSub:"sul telefono, per usarla come un'app",dlTitle:"Scarica l'app",dlOpen:"Apri l'app per installarla",dlOpenHelp:"Si apre la versione installabile, con il logo. Lì tocca «Scarica l'app» e poi «Installa».",dlInstall:"⇩ Installa l'app ora",dlSteps:"Per installarla sul telefono:",dlFile:"",dlFileHelp:"Si salva un solo file che funziona anche senza internet (i canti condivisi richiedono la connessione).",
   dlHome:"Oppure aggiungila alla schermata Home:",dlIos:"iPhone (Safari): tocca <b>Condividi</b> ⬆︎ e poi <b>Aggiungi alla schermata Home</b>.",dlAnd:"Android (Chrome): tocca <b>⋮</b> e poi <b>Installa app</b> o <b>Aggiungi a schermata Home</b>.",dlNo:"Qui non si può scaricare. Apri il link nel browser.",
@@ -509,8 +516,8 @@ const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"
 
 /* ---------- canti dal file canti.txt (repository GitHub) ---------- */
 let fileSongs=[];
-const SECMAP={arabo:"arabi",arabi:"arabi",ar:"arabi","عربي":"arabi","عربية":"arabi",italiano:"ita",italiani:"ita",it:"ita",ita:"ita",altre:"altre",altro:"altre",altri:"altre",otros:"altre",otras:"altre"};
-const LANGMAP={abruzzese:"abr",abr:"abr",friulano:"fur",furlan:"fur",fur:"fur",portoghese:"pt",portugués:"pt",portugues:"pt",português:"pt",pt:"pt",tedesco:"de",alemán:"de",de:"de",arabo:"ar",árabe:"ar",ar:"ar",italiano:"it",it:"it",latino:"la",latín:"la",la:"la",spagnolo:"es",español:"es",es:"es",francese:"fr",francés:"fr",fr:"fr",inglese:"en",inglés:"en",en:"en"};
+const SECMAP={maronita:"maro",maroniti:"maro",maro:"maro","ماروني":"maro",arabo:"arabi",arabi:"arabi",ar:"arabi","عربي":"arabi","عربية":"arabi",italiano:"ita",italiani:"ita",it:"ita",ita:"ita",altre:"altre",altro:"altre",altri:"altre",otros:"altre",otras:"altre"};
+const LANGMAP={siriaco:"syr",siríaco:"syr",syr:"syr",abruzzese:"abr",abr:"abr",friulano:"fur",furlan:"fur",fur:"fur",portoghese:"pt",portugués:"pt",portugues:"pt",português:"pt",pt:"pt",tedesco:"de",alemán:"de",de:"de",arabo:"ar",árabe:"ar",ar:"ar",italiano:"it",it:"it",latino:"la",latín:"la",la:"la",spagnolo:"es",español:"es",es:"es",francese:"fr",francés:"fr",fr:"fr",inglese:"en",inglés:"en",en:"en"};
 function slugT(x){return "f-"+String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g,"-").replace(/^-|-$/g,"").slice(0,60)}
 function parseCanti(txt){
   const out=[];let cur=null,part="body";const seen={};
@@ -523,7 +530,7 @@ function parseCanti(txt){
       const secK=(f[2]||"").toLowerCase(), lgK=(f[3]||"").toLowerCase();
       const lang=LANGMAP[lgK]||(SECMAP[secK]==="arabi"?"ar":SECMAP[secK]==="ita"?"it":"xx");
       let id=slugT(title);if(seen[id])id+="-"+(++seen[id]);else seen[id]=1;
-      cur={id,title,title_ar:f[1]||"",sec:SECMAP[secK]||(lang==="ar"?"arabi":lang==="it"?"ita":"altre"),lang,body:"",translit_ar:"",trad_ar:"",trad_it:"",note_ar:"",order:5000+out.length};part="body";continue}
+      cur={id,title,title_ar:f[1]||"",sec:SECMAP[secK]||(lang==="ar"?"arabi":lang==="it"?"ita":"altre"),lang,mom:MOMMAP[(f[4]||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")]||"",body:"",translit_ar:"",trad_ar:"",trad_it:"",note_ar:"",order:5000+out.length};part="body";continue}
     if(!cur)continue;
     const m=l.match(/^---\s*(pronuncia|pronunciación|نطق|traslitterazione|spiegazione|explicación|nota|شرح)\s*-*$/i);
     const mt=l.match(/^---\s*(traduzione|traducción|traduccion|ترجمة|الترجمة)\s*-*$/i);if(mt){part="trad_ar";continue}
@@ -598,21 +605,32 @@ function renderInniHome(){
   const d=new Date(),g=GIORNI_L[d.getDay()],sab=g==="SABATO";
   const oggi=[["Lodi","صلاة الصباح",fcI(c=>c.name===g&&c.ora==="Lodi")],["Ora media","الساعة الوسطى",sab?fcI(c=>c.name==="OMNI DIE"):fcI(c=>c.name==="ORA MEDIA")],
     ["Vespri","صلاة المساء",fcI(c=>c.name===g&&c.ora==="Vespri")],["Compieta","صلاة النوم",sab?fcI(c=>c.name==="O SPES MEA CARA"):fcI(c=>c.name==="COMPIETA"&&c.sec!=="Preghiere")]].filter(x=>x[2]);
-  let h=`<div class="sectitle"><h1>${bi("تَرَانِيمُ وَأَنَاشِيدُ لِلْقُدَّاس","Canti e inni per la messa")}</h1></div>`;
+  let h=`<div class="sectitle"><h1>${bi(...MESSA_T)}</h1></div>`;
+  h+=`<div class="sechead mh" id="g-inni">${bi("أَنَاشِيدُ بِالإِيطَالِيَّة","Inni in italiano")}</div>`;
   h+=`<div class="today"><div class="lab"><span>Oggi · ${capI(g)}</span><span class="tar">اليوم · ${GIORNI_AR[g]}</span></div>`+
     oggi.map(([o,oa,c])=>`<div class="trow" data-go="i-${c.id}"><span class="o">${AR()?`<span class="oa1">${oa}</span><br><span class="oi">${o}</span>`:`${o}<br><span class="oa">${oa}</span>`}</span><span class="tt">${esc(iTxt(c))}</span><span class="chev">›</span></div>`).join("")+`</div>`;
   h+=`<div class="list">`+IMENU_HOME.map(k=>iBtn(IMENU[k].title,IMENU[k].hint,"inni-"+k,IMENU[k].ar)).join("")+`</div>`;
   const christe=fcI(c=>c.name==="CHRISTE CUNCTORUM");const ang=tempoPasq(d)?"regina":"angelus";
   h+=`<div class="list" style="margin-top:12px">`+[`<div class="item ib2" data-go="s-${ang}"><span class="t">${bi(PR[ang].ar,PR[ang].it)}</span><span class="chev">›</span></div>`,christe?iRow(christe):""].join("")+`</div>`;
   h+=`<div class="sechead">${bi("أخرى","Altro")}</div><div class="list">`+IMENU_ALTRO.map(k=>iBtn(IMENU[k].title,IMENU[k].hint,"inni-"+k,IMENU[k].ar)).join("")+`</div>`;
+  h+=maroHTML();
   h+=`${AR()?`<div class="ifoot" dir="rtl"><a href="https://drive.google.com/drive/folders/1ak3Kv8y1ltFpNXcO46MDwW5sgQFkRUjz" target="_blank" rel="noopener">التَّسْجِيلَاتُ الصَّوْتِيَّةُ (Google Drive)</a><br>النُّصُوصُ مِنْ كُتَيِّبِ «Inni»</div>`:`<div class="ifoot" dir="ltr"><a href="https://drive.google.com/drive/folders/1ak3Kv8y1ltFpNXcO46MDwW5sgQFkRUjz" target="_blank" rel="noopener">File audio (Google Drive)</a><br>Testi dal libretto «Inni»</div>`}`;
   $("#main").innerHTML=h+backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti");
+  if(S.scrollTo){const el=document.getElementById(S.scrollTo);S.scrollTo=null;if(el)el.scrollIntoView({block:"start"})}
+}
+function maroSongs(){return allSongs().filter(s=>s.mom).sort((a,b)=>(a.order||0)-(b.order||0))}
+function maroHTML(){
+  const all=maroSongs();if(!all.length)return "";
+  let h=`<div class="sechead mh" id="g-maro">${bi(SUB.maro.ar,SUB.maro.it)}<span class="n">${all.length}</span></div>`;
+  for(const [k,it,ar] of MOMENTI){const arr=all.filter(s=>s.mom===k);if(!arr.length)continue;
+    h+=`<div class="sechead mm">${bi(ar,it)}</div>`+songRows(arr,1)}
+  return h;
 }
 function renderInniMenu(k){
   const M=IMENU[k];
   $("#main").innerHTML=`<div class="sectitle"><h1>${bi(M.ar||"",M.title)}</h1>${M.hint&&!M.parent&&!AR()?`<div class="mainname" dir="ltr">${esc(M.hint)}</div>`:""}</div>`+
     `<div class="list">${M.items().map(([a,b,href])=>{const c=AR()&&href.startsWith("i-")?INNI.find(x=>"i-"+x.id===href):null;return c?iBtnAr(c,b?a:""):iBtn(a,b,href)}).join("")}</div>`+
-    (M.parent&&IMENU[M.parent]?backBtns([IMENU[M.parent].ar?"العودة إلى "+IMENU[M.parent].ar:"العودة","Torna a: "+IMENU[M.parent].title],"inni-"+M.parent):backBtns(["العودة إلى ترانيم وأناشيد القداس","Torna ai Canti e inni per la messa"],"inni"));
+    (M.parent&&IMENU[M.parent]?backBtns([IMENU[M.parent].ar?"العودة إلى "+IMENU[M.parent].ar:"العودة","Torna a: "+IMENU[M.parent].title],"inni-"+M.parent):backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni"));
 }
 let iViewIt="testo",iViewAr="arabo";try{iViewIt=store.get("iview","testo");iViewAr=store.get("iview_ar","arabo")}catch(e){}
 function iBlock(b){
@@ -641,7 +659,7 @@ function renderInno(c){
   h+=`<div class="itext ar ipane" data-p="arabo">${arb.map(iBlock).join("")}</div><div class="itext ipane" data-p="testo">${main.map(iBlock).join("")}</div><div class="itext ipane" data-p="traduzione">${trad.map(iBlock).join("")}</div><div class="ipages ipane" data-p="spartito" id="ivs"></div>`;
   h+=`<div class="inav">${prev?`<div class="ib2n" data-go="i-${prev.id}"><div class="k">${AR()?"‹ السابق":"‹ Precedente"}</div><div class="v">${esc(iTxt(prev))}</div></div>`:"<span></span>"}${next?`<div class="ib2n nx" data-go="i-${next.id}"><div class="k">${AR()?"التالي ›":"Successivo ›"}</div><div class="v">${esc(iTxt(next))}</div></div>`:"<span></span>"}</div>`;
   const lm=lastInni.startsWith("inni-")?IMENU[lastInni.slice(5)]:null;
-  h+=backBtns(lm?[lm.ar?"العودة إلى "+lm.ar:"العودة",`Torna a: ${lm.title}`]:["العودة إلى ترانيم وأناشيد القداس","Torna ai Canti e inni per la messa"],lastInni)+`</div>`;
+  h+=backBtns(lm?[lm.ar?"العودة إلى "+lm.ar:"العودة",`Torna a: ${lm.title}`]:["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],lastInni)+`</div>`;
   $("#main").innerHTML=h;window.scrollTo(0,0);
   const show=k=>{document.querySelectorAll(".ipane").forEach(p=>p.classList.toggle("hidden",p.dataset.p!==k));document.querySelectorAll("[data-iv]").forEach(x=>x.classList.toggle("on",x.dataset.iv===k));
     const vs=$("#ivs");if(k==="spartito"&&!vs.innerHTML){vs.innerHTML=c.pdfpages.map(p=>`<img alt="Pagina ${p-1}" src="inni/img/${p}.webp">`).join("");vs.querySelectorAll("img").forEach(im=>im.onerror=()=>{im.outerHTML=`<div class="imgerr">${AR()?"تعذّر تحميل النوتة. تحقّق من الاتصال بالإنترنت.":"Impossibile caricare lo spartito. Controlla la connessione."}</div>`})}};
@@ -728,6 +746,7 @@ function render(){
   if(r.song&&PR[r.song]){addRecent(r.song);return renderPrayer(PR[r.song])}
   if(r.song){const s=allSongs().find(x=>x.id===r.song); if(s){addRecent(s.id);return renderSong(s)} location.hash="";return}
   if(r.sec&&!SUB[r.sec]){location.hash="canti";return}
+  if(r.sec==="maro"){S.scrollTo="g-maro";location.hash="inni";return}
   if(home_) return renderHome();
   renderList(r.sec);
 }
@@ -802,9 +821,9 @@ function renderList(sec){
     const MED={};
     h+=`<div class="sechead big">${esc(t("sections"))}</div><div class="list secl">`+SECTIONS.map(m=>{const n=cnt[m.id]||0;
       return `<div class="item sub${n?"":" zero"}" data-sec="${m.id}">${MED[m.id]?`<img class="med" src="${MED[m.id]}" alt="">`:""}<span class="t">${bi(m.ar,m.it)}</span><span class="count">${n}</span><span class="chev">›</span></div>`}).join("")+
-      (INNI?`<div class="item sub" data-go="inni"><span class="t">${bi("تَرَانِيمُ وَأَنَاشِيدُ لِلْقُدَّاس","Canti e inni per la messa")}</span><span class="count">${INNI.length}</span><span class="chev">›</span></div>`:"")+`</div>`;
+      (INNI?`<div class="item sub" data-go="inni"><span class="t">${bi(...MESSA_T)}</span><span class="count">${INNI.length+songs.filter(s=>s.mom).length}</span><span class="chev">›</span></div>`:"")+`</div>`;
   }
-  if(ih.length)h+=`<div class="sechead">${bi("تَرَانِيمُ وَأَنَاشِيدُ لِلْقُدَّاس","Canti e inni per la messa")}<span class="n">${ih.length}</span></div><div class="list">${ih.map(iRow).join("")}</div>`;
+  if(ih.length)h+=`<div class="sechead">${bi("أَنَاشِيدُ بِالإِيطَالِيَّة","Inni in italiano")}<span class="n">${ih.length}</span></div><div class="list">${ih.map(iRow).join("")}</div>`;
   $("#main").innerHTML=h+(sec?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):q?"":backBtns(null));
   const db_=$("#dlbar");if(db_){db_.onclick=e=>{if(e.target.id==="dlx"){store.set("dlHide",true);db_.remove();return}openDownload()}}
 }
@@ -819,7 +838,7 @@ function openDownload(){
   const bi_=$("#dl-inst");if(bi_)bi_.onclick=async()=>{const e=instEv;instEv=null;if(!e)return;e.prompt();try{if((await e.userChoice).outcome==="accepted"){closeSheet();store.set("dlHide",true);render()}}catch(x){}};
 }
 function renderSong(s){
-  const rtl=s.lang==="ar"; const hasCh=/\[[^\]]+\]/.test(s.body||"");
+  const rtl=s.lang==="ar"||/[\u0600-\u06ff]/.test(s.body||""); const hasCh=/\[[^\]]+\]/.test(s.body||"");
   const sAr=s.lang==="ar"||subOf(s)==="arabi";const tl=k=>sAr?(k==="trad"?(S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"):(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione")):t(k);
   const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.trad_it)tabs.push(["tradit",S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"]); if(s.translit_ar)tabs.push(["translit",tl("translit")]);
   if(!tabs.some(x=>x[0]===S.tab))S.tab="text";
@@ -836,7 +855,7 @@ function renderSong(s){
   if(S.tab==="trad") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.trad_ar,0,false)}</div>`;
   if(S.tab==="tradit") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_it,0,false)}</div>`;
   const su=SUB[subOf(s)];
-  $("#main").innerHTML=h+(S.q?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):backBtns(["العودة إلى "+su.ar,"Torna a: "+su.it],"sec-"+su.id))+"</div>"; window.scrollTo(0,0);
+  $("#main").innerHTML=h+(S.q?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):(su.id==="maro"?backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni#g-maro"):backBtns(["العودة إلى "+su.ar,"Torna a: "+su.it],"sec-"+su.id)))+"</div>"; window.scrollTo(0,0);
 }
 
 /* ---------- editor ---------- */
@@ -940,7 +959,7 @@ $("#zoom").onclick=openZoom;
 $("#back").onclick=()=>{const r=route();
   if(r.hymn){location.hash=S.q?"":lastInni;return}
   if(r.inni){const M=IMENU[r.inni];location.hash=M&&M.parent?"inni-"+M.parent:(r.inni==="home"?"canti":"inni");return}
-  if(r.canti||r.plist){S.q="";$("#q").value="";S.filter="all";location.hash="";return}if(r.song&&PR[r.song]){const f=S.from;S.from=null;if(!f&&PR[r.song].grp&&!S.q)S.scrollTo="g-"+PR[r.song].grp;location.hash=f||(S.q?"canti":"preghiere");return}if(r.song){const s=allSongs().find(x=>x.id===r.song);location.hash=s&&S.filter==="all"&&!S.q?"sec-"+subOf(s):"canti"}else if(r.sec)location.hash="canti";else{S.q="";$("#q").value="";location.hash=""}};
+  if(r.canti||r.plist){S.q="";$("#q").value="";S.filter="all";location.hash="";return}if(r.song&&PR[r.song]){const f=S.from;S.from=null;if(!f&&PR[r.song].grp&&!S.q)S.scrollTo="g-"+PR[r.song].grp;location.hash=f||(S.q?"canti":"preghiere");return}if(r.song){const s=allSongs().find(x=>x.id===r.song);if(s&&subOf(s)==="maro"&&!S.q){S.scrollTo="g-maro";location.hash="inni";return}location.hash=s&&S.filter==="all"&&!S.q?"sec-"+subOf(s):"canti"}else if(r.sec)location.hash="canti";else{S.q="";$("#q").value="";location.hash=""}};
 $("#fab").onclick=()=>{if(canEdit)openEditor(null,route().sec)};
 $("#q").oninput=e=>{S.q=e.target.value;const r=route();if(!(r.home||r.canti||r.sec)){location.hash="canti";return}render()};
 $("#sheet").onclick=e=>{if(e.target.id==="sheet")closeSheet()};
