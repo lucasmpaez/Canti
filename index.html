@@ -68,6 +68,10 @@ html[dir=rtl] .bi .bar{font-size:1.18em;line-height:1.5}html[dir=rtl] .bi .bit{f
 .body.rtl{direction:rtl;text-align:right;font-family:"Noto Naskh Arabic",serif}
 .st{margin:0 0 1em}
 .st.rit{font-style:italic;padding-inline-start:1.1em;border-inline-start:3px solid var(--line)}
+.stn{display:table;margin:1.3em auto .5em;min-width:1.9em;padding:2px 10px;border-radius:999px;background:var(--line);color:var(--muted);font:600 13px/1.5 system-ui,sans-serif;text-align:center;font-style:normal}
+.stn.r{background:var(--accent);color:#fff}
+.st.nb{text-align:center;padding-inline-start:0;border-inline-start:0;line-height:1.9}
+.st.nb.rit{font-weight:600}
 .body.rtl .st.rit{font-style:normal;color:var(--accent)}
 .ln{display:block;white-space:pre-wrap}
 .ln.ch{margin-top:.15em}
@@ -595,42 +599,48 @@ function buildIMenu(){
     IMENU[k]={title:"Inni di "+lab,ar:"أناشيد زمن "+ar,hint:"Lodi e Vespri",parent:"",items:()=>INNI.filter(c=>c.name===n).map(c=>[c.ora,c.title,"i-"+c.id])};
   IMENU.cantici={title:"Cantici e altri inni",ar:"تسابيح وأناشيد أخرى",hint:"Benedictus, Magnificat…",parent:"",items:()=>INNI.filter(c=>c.sec==="Cantici e altri inni").map(c=>[c.title,"","i-"+c.id])};
   IMENU.appendice={title:"Appendice",ar:"ملحق",hint:"Altri inni di Lodi e Vespri",parent:"",items:()=>INNI.filter(c=>c.sec==="Appendice").map(c=>[c.ora,c.title,"i-"+c.id])};
+  IMENU.ita={title:"Inni in italiano",ar:"أَنَاشِيدُ بِالإِيطَالِيَّة",parent:"",items:()=>[]};
   IMENU.preghiere={title:"Preghiere del libretto",ar:"صلوات الكتيّب",hint:"Compieta, Memorare…",parent:"",items:()=>INNI.filter(c=>c.sec==="Preghiere").map(c=>[c.title,"","i-"+c.id])};
 }
 const IMENU_HOME=["anno","avvento","natale","quaresima","pasqua"], IMENU_ALTRO=["cantici","appendice","preghiere"];
 function iBtn(a,b,href,ar){return `<div class="item ib2" data-go="${esc(href)}"><span class="t"><span class="bi">${ar?`<span class="bar" dir="rtl">${esc(ar)}</span>`:""}<span class="${ar?"bit":"bit1"}" dir="ltr">${esc(a)}</span>${b&&!AR()?`<span class="ihint" dir="ltr">${esc(b)}</span>`:""}</span></span><span class="chev">›</span></div>`}
 function iBtnAr(c,ora){return `<div class="item ib2" data-go="i-${esc(c.id)}"><span class="t">${ora&&ORA_AR[ora]?`<span class="ihour iha" dir="rtl">${ORA_AR[ora]}</span>`:""}${iTit(c)}</span><span class="chev">›</span></div>`}
 function iRow(c){if(AR())return iBtnAr(c,c.hour);return `<div class="item ib2" data-go="i-${esc(c.id)}"><span class="t"><span class="bi">${c.hour?`<span class="ihour" dir="ltr">${esc(c.hour)}</span>`:""}<span class="bit1" dir="ltr">${esc(c.title)}</span>${!c.hour&&c.sub?`<span class="ihint" dir="ltr">${esc(c.sub)}</span>`:""}</span></span><span class="p">${c.page||""}</span></div>`}
+const ITA_T=["أَنَاشِيدُ بِالإِيطَالِيَّة","Inni in italiano"];
+function renderMessa(){
+  const n=maroSongs().length;
+  let h=`<div class="sectitle"><h1>${bi(...MESSA_T)}</h1></div><div class="list secl">`+
+    `<div class="item sub" data-go="inni-ita"><span class="t">${bi(...ITA_T)}</span><span class="count">${INNI.length}</span><span class="chev">›</span></div>`+
+    `<div class="item sub" data-go="inni-maro"><span class="t">${bi(SUB.maro.ar,SUB.maro.it)}</span><span class="count">${n}</span><span class="chev">›</span></div></div>`;
+  $("#main").innerHTML=h+backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti");
+}
+function renderMaro(){
+  const all=maroSongs();
+  let h=`<div class="sectitle"><h1>${bi(SUB.maro.ar,SUB.maro.it)}</h1></div>`;
+  for(const [k,it,ar] of MOMENTI){const arr=all.filter(s=>s.mom===k);if(!arr.length)continue;
+    h+=`<div class="sechead mm">${bi(ar,it)}</div>`+songRows(arr,1)}
+  $("#main").innerHTML=h+backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni");
+}
 function renderInniHome(){
   const d=new Date(),g=GIORNI_L[d.getDay()],sab=g==="SABATO";
   const oggi=[["Lodi","صلاة الصباح",fcI(c=>c.name===g&&c.ora==="Lodi")],["Ora media","الساعة الوسطى",sab?fcI(c=>c.name==="OMNI DIE"):fcI(c=>c.name==="ORA MEDIA")],
     ["Vespri","صلاة المساء",fcI(c=>c.name===g&&c.ora==="Vespri")],["Compieta","صلاة النوم",sab?fcI(c=>c.name==="O SPES MEA CARA"):fcI(c=>c.name==="COMPIETA"&&c.sec!=="Preghiere")]].filter(x=>x[2]);
-  let h=`<div class="sectitle"><h1>${bi(...MESSA_T)}</h1></div>`;
-  h+=`<div class="sechead mh" id="g-inni">${bi("أَنَاشِيدُ بِالإِيطَالِيَّة","Inni in italiano")}</div>`;
+  let h=`<div class="sectitle"><h1>${bi(...ITA_T)}</h1></div>`;
   h+=`<div class="today"><div class="lab"><span>Oggi · ${capI(g)}</span><span class="tar">اليوم · ${GIORNI_AR[g]}</span></div>`+
     oggi.map(([o,oa,c])=>`<div class="trow" data-go="i-${c.id}"><span class="o">${AR()?`<span class="oa1">${oa}</span><br><span class="oi">${o}</span>`:`${o}<br><span class="oa">${oa}</span>`}</span><span class="tt">${esc(iTxt(c))}</span><span class="chev">›</span></div>`).join("")+`</div>`;
   h+=`<div class="list">`+IMENU_HOME.map(k=>iBtn(IMENU[k].title,IMENU[k].hint,"inni-"+k,IMENU[k].ar)).join("")+`</div>`;
   const christe=fcI(c=>c.name==="CHRISTE CUNCTORUM");const ang=tempoPasq(d)?"regina":"angelus";
   h+=`<div class="list" style="margin-top:12px">`+[`<div class="item ib2" data-go="s-${ang}"><span class="t">${bi(PR[ang].ar,PR[ang].it)}</span><span class="chev">›</span></div>`,christe?iRow(christe):""].join("")+`</div>`;
   h+=`<div class="sechead">${bi("أخرى","Altro")}</div><div class="list">`+IMENU_ALTRO.map(k=>iBtn(IMENU[k].title,IMENU[k].hint,"inni-"+k,IMENU[k].ar)).join("")+`</div>`;
-  h+=maroHTML();
   h+=`${AR()?`<div class="ifoot" dir="rtl"><a href="https://drive.google.com/drive/folders/1ak3Kv8y1ltFpNXcO46MDwW5sgQFkRUjz" target="_blank" rel="noopener">التَّسْجِيلَاتُ الصَّوْتِيَّةُ (Google Drive)</a><br>النُّصُوصُ مِنْ كُتَيِّبِ «Inni»</div>`:`<div class="ifoot" dir="ltr"><a href="https://drive.google.com/drive/folders/1ak3Kv8y1ltFpNXcO46MDwW5sgQFkRUjz" target="_blank" rel="noopener">File audio (Google Drive)</a><br>Testi dal libretto «Inni»</div>`}`;
-  $("#main").innerHTML=h+backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti");
-  if(S.scrollTo){const el=document.getElementById(S.scrollTo);S.scrollTo=null;if(el)el.scrollIntoView({block:"start"})}
+  $("#main").innerHTML=h+backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni");
 }
 function maroSongs(){return allSongs().filter(s=>s.mom).sort((a,b)=>(a.order||0)-(b.order||0))}
-function maroHTML(){
-  const all=maroSongs();if(!all.length)return "";
-  let h=`<div class="sechead mh" id="g-maro">${bi(SUB.maro.ar,SUB.maro.it)}<span class="n">${all.length}</span></div>`;
-  for(const [k,it,ar] of MOMENTI){const arr=all.filter(s=>s.mom===k);if(!arr.length)continue;
-    h+=`<div class="sechead mm">${bi(ar,it)}</div>`+songRows(arr,1)}
-  return h;
-}
 function renderInniMenu(k){
   const M=IMENU[k];
   $("#main").innerHTML=`<div class="sectitle"><h1>${bi(M.ar||"",M.title)}</h1>${M.hint&&!M.parent&&!AR()?`<div class="mainname" dir="ltr">${esc(M.hint)}</div>`:""}</div>`+
     `<div class="list">${M.items().map(([a,b,href])=>{const c=AR()&&href.startsWith("i-")?INNI.find(x=>"i-"+x.id===href):null;return c?iBtnAr(c,b?a:""):iBtn(a,b,href)}).join("")}</div>`+
-    (M.parent&&IMENU[M.parent]?backBtns([IMENU[M.parent].ar?"العودة إلى "+IMENU[M.parent].ar:"العودة","Torna a: "+IMENU[M.parent].title],"inni-"+M.parent):backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni"));
+    (M.parent&&IMENU[M.parent]?backBtns([IMENU[M.parent].ar?"العودة إلى "+IMENU[M.parent].ar:"العودة","Torna a: "+IMENU[M.parent].title],"inni-"+M.parent):backBtns(["العودة إلى "+ITA_T[0],"Torna a: "+ITA_T[1]],"inni-ita"));
 }
 let iViewIt="testo",iViewAr="arabo";try{iViewIt=store.get("iview","testo");iViewAr=store.get("iview_ar","arabo")}catch(e){}
 function iBlock(b){
@@ -703,10 +713,12 @@ function lineHTML(l,k,show){
   if(ch) out+=seg(ch,"");
   return `<span class="ln ch">${out}</span>`;
 }
-function bodyHTML(text,k,show=true){
+function bodyHTML(text,k,show=true,num=""){
+  let n=0;
   return String(text||"").trim().split(/\n\s*\n/).map(st=>{
     const ls=st.split("\n");const rit=ls.every(l=>/^>\s?/.test(l));
-    return `<p class="st${rit?" rit":""}">${ls.map(l=>lineHTML(l.replace(/^>\s?/,""),k,show)).join("")}</p>`}).join("");
+    const tag=num?`<span class="stn${rit?" r":""}">${rit?(num==="ar"?"قَرَار":"Ritornello"):++n}</span>`:"";
+    return tag+`<p class="st${rit?" rit":""}${num?" nb":""}">${ls.map(l=>lineHTML(l.replace(/^>\s?/,""),k,show)).join("")}</p>`}).join("");
 }
 
 /* ---------- views ---------- */
@@ -738,7 +750,9 @@ function render(){
   $("#fab").classList.toggle("hidden",!canEdit||sub_);
   if(r.inni||r.hymn){ if(!INNI){$("#main").innerHTML=`<div class="empty">…</div>`;return}
     if(r.hymn){const c=IBY[r.hymn];if(c)return renderInno(c);location.hash="inni";return}
-    if(r.inni==="home"){lastInni="inni";window.scrollTo(0,0);return renderInniHome()}
+    if(r.inni==="home"){lastInni="inni";window.scrollTo(0,0);return renderMessa()}
+    if(r.inni==="ita"){lastInni="inni-ita";window.scrollTo(0,0);return renderInniHome()}
+    if(r.inni==="maro"){window.scrollTo(0,0);return renderMaro()}
     if(IMENU[r.inni]){lastInni="inni-"+r.inni;window.scrollTo(0,0);return renderInniMenu(r.inni)}
     location.hash="inni";return}
   if(r.plist) return renderPrayerList();
@@ -746,7 +760,7 @@ function render(){
   if(r.song&&PR[r.song]){addRecent(r.song);return renderPrayer(PR[r.song])}
   if(r.song){const s=allSongs().find(x=>x.id===r.song); if(s){addRecent(s.id);return renderSong(s)} location.hash="";return}
   if(r.sec&&!SUB[r.sec]){location.hash="canti";return}
-  if(r.sec==="maro"){S.scrollTo="g-maro";location.hash="inni";return}
+  if(r.sec==="maro"){location.hash="inni-maro";return}
   if(home_) return renderHome();
   renderList(r.sec);
 }
@@ -850,12 +864,13 @@ function renderSong(s){
     <button class="ib" data-act="tr-" title="${t("down")}">♭</button><span class="ib" dir="ltr" style="cursor:default">${S.transpose>0?"+":""}${S.transpose}</span><button class="ib" data-act="tr+" title="${t("up")}">♯</button>`;
   h+=(canEdit?`<button class="ib" data-act="edit">✎ ${t("edit")}</button>`:"")+`</div>`;
   if(tabs.length>1)h+=`<div class="tabs">${tabs.map(([k,l])=>`<button class="chip${S.tab===k?" on":""}" data-tab="${k}">${l}</button>`).join("")}</div>`;
-  if(S.tab==="text") h+=`<div class="body ${rtl?"rtl":"ltr"}${S.chords?"":" nochords"}">${bodyHTML(s.body,S.transpose,S.chords)}</div>`;
+  const nb=s.mom?(rtl?"ar":"it"):"";
+  if(S.tab==="text") h+=`<div class="body ${rtl?"rtl":"ltr"}${S.chords?"":" nochords"}">${bodyHTML(s.body,S.transpose,S.chords,nb)}</div>`;
   if(S.tab==="translit") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.translit_ar,0,false)}</div>`;
-  if(S.tab==="trad") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.trad_ar,0,false)}</div>`;
-  if(S.tab==="tradit") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_it,0,false)}</div>`;
+  if(S.tab==="trad") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.trad_ar,0,false,s.mom?(sAr?"it":"ar"):"")}</div>`;
+  if(S.tab==="tradit") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_it,0,false,s.mom?"it":"")}</div>`;
   const su=SUB[subOf(s)];
-  $("#main").innerHTML=h+(S.q?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):(su.id==="maro"?backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni#g-maro"):backBtns(["العودة إلى "+su.ar,"Torna a: "+su.it],"sec-"+su.id)))+"</div>"; window.scrollTo(0,0);
+  $("#main").innerHTML=h+(S.q?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):(su.id==="maro"?backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni-maro"):backBtns(["العودة إلى "+su.ar,"Torna a: "+su.it],"sec-"+su.id)))+"</div>"; window.scrollTo(0,0);
 }
 
 /* ---------- editor ---------- */
@@ -958,8 +973,8 @@ $("#more").onclick=openMenu;
 $("#zoom").onclick=openZoom;
 $("#back").onclick=()=>{const r=route();
   if(r.hymn){location.hash=S.q?"":lastInni;return}
-  if(r.inni){const M=IMENU[r.inni];location.hash=M&&M.parent?"inni-"+M.parent:(r.inni==="home"?"canti":"inni");return}
-  if(r.canti||r.plist){S.q="";$("#q").value="";S.filter="all";location.hash="";return}if(r.song&&PR[r.song]){const f=S.from;S.from=null;if(!f&&PR[r.song].grp&&!S.q)S.scrollTo="g-"+PR[r.song].grp;location.hash=f||(S.q?"canti":"preghiere");return}if(r.song){const s=allSongs().find(x=>x.id===r.song);if(s&&subOf(s)==="maro"&&!S.q){S.scrollTo="g-maro";location.hash="inni";return}location.hash=s&&S.filter==="all"&&!S.q?"sec-"+subOf(s):"canti"}else if(r.sec)location.hash="canti";else{S.q="";$("#q").value="";location.hash=""}};
+  if(r.inni){const M=IMENU[r.inni];location.hash=M&&M.parent?"inni-"+M.parent:r.inni==="home"?"canti":(r.inni==="ita"||r.inni==="maro")?"inni":"inni-ita";return}
+  if(r.canti||r.plist){S.q="";$("#q").value="";S.filter="all";location.hash="";return}if(r.song&&PR[r.song]){const f=S.from;S.from=null;if(!f&&PR[r.song].grp&&!S.q)S.scrollTo="g-"+PR[r.song].grp;location.hash=f||(S.q?"canti":"preghiere");return}if(r.song){const s=allSongs().find(x=>x.id===r.song);if(s&&subOf(s)==="maro"&&!S.q){location.hash="inni-maro";return}location.hash=s&&S.filter==="all"&&!S.q?"sec-"+subOf(s):"canti"}else if(r.sec)location.hash="canti";else{S.q="";$("#q").value="";location.hash=""}};
 $("#fab").onclick=()=>{if(canEdit)openEditor(null,route().sec)};
 $("#q").oninput=e=>{S.q=e.target.value;const r=route();if(!(r.home||r.canti||r.sec)){location.hash="canti";return}render()};
 $("#sheet").onclick=e=>{if(e.target.id==="sheet")closeSheet()};
