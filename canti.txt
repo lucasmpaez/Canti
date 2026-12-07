@@ -10,6 +10,11 @@
 #   idioma (opcional): arabo, italiano, latino, spagnolo, francese, inglese, portoghese, tedesco
 #   El título en árabe se puede dejar vacío:  === Bella ciao | | italiano
 #
+#   Cantos del rito maronita (van en «Canti per la Messa», no en las secciones):
+#     === Título | título árabe | maronita | arabo | momento
+#   momento: ingresso · offertorio · pace · frazione · comunione · ringraziamento · maria
+#   Un canto de otra sección con momento (5º campo) aparece TAMBIÉN en la lista maronita.
+#
 # Los números de los cantos los pone la app sola: primero los cantos en árabe,
 # después los italianos y después los de otras lenguas, cada grupo en orden
 # alfabético. Al agregar un canto, los números de los siguientes se corren.
@@ -2902,7 +2907,7 @@ Lākin najjinā mina sh-shirrīri
 A. Attieh (melodia), A. Pierucci OFM (arrangiamento) | أ. عَطِيَّة (اللَّحْن)، أ. بِيرُوتْشِي (التَّوْزِيع)
 صَلَاةُ «أَبَانَا» هِيَ الصَّلَاةُ الَّتِي عَلَّمَهَا يَسُوعُ الْمَسِيحُ لِتَلَامِيذِهِ. تُرَتَّلُ فِي الْقُدَّاسِ وَفِي الصَّلَوَاتِ الْجَمَاعِيَّةِ، وَتُعَبِّرُ عَنْ ثِقَةِ الْمُؤْمِنِينَ بِاللهِ الْآبِ وَطَلَبِ مَغْفِرَتِهِ وَحِمَايَتِهِ.
 
-=== Signore, tu sei la mia via | رَبِّي أَنْتَ طَرِيقِي | arabo | arabo
+=== Signore, tu sei la mia via | رَبِّي أَنْتَ طَرِيقِي | arabo | arabo | ringraziamento
 رَبِّي أَنْتَ طَرِيقِي فِي مَعَاثِرِ الْحَيَاةِ
 رَبِّي أَنْتَ رَفِيقِي عِنْدَ سَاعَةِ الْمَمَاتِ
 
@@ -3436,7 +3441,7 @@ con questi sospiri tu devi venire.
 Luigi Illuminati / Antonio Di Jorio | لُوِيجِي إِلُّومِينَاتِي / أَنْطُونْيُو دِي يُورْيُو
 أُغْنِيَةٌ شَعْبِيَّةٌ بِلَهْجَةِ مِنْطَقَةِ أَبْرُوتْسُو (وَسَطَ إِيطَالِيَا)، كَتَبَ كَلِمَاتِهَا لُوِيجِي إِلُّومِينَاتِي وَلَحَّنَهَا أَنْطُونْيُو دِي يُورْيُو. يَتَأَمَّلُ الْمُغَنِّي السَّمَاءَ الْمُرَصَّعَةَ بِالنُّجُومِ وَالْبَحْرَ فِي اللَّيْلِ، فَيَنْبَعِثُ مِنْ قَلْبِهِ نَشِيدٌ لَا يُمْكِنُ كَبْتُهُ، وَيَشْتَاقُ إِلَى نُورٍ أَجْمَلَ وَأَبْعَدَ مِنَ النُّجُومِ. وَ«الْبَارَانْزَا» قَارِبُ صَيْدٍ تَقْلِيدِيٌّ عَلَى سَاحِلِ الْبَحْرِ الْأَدْرِيَاتِيكِيِّ.
 
-=== All'ombra della tua protezione | فِي ظِلِّ حِمَايَتِكِ | arabo | arabo
+=== All'ombra della tua protezione | فِي ظِلِّ حِمَايَتِكِ | arabo | arabo | maria
 > فِي ظِلِّ حِمَايَتِكِ نَلْتَجِئُ يَا مَرْيَمْ
 > لَا تَرُدِّي طِلْبَتَنَا عِنْدَمَا نَدْعُوكِ
 
@@ -3673,3 +3678,1009 @@ resteremo insieme perché
 
 --- spiegazione
 Guido Clericetti / Adriana Mascagni | غْوِيدُو كْلِيرِيتْشِيتِّي / أَدْرِيَانَا مَاسْكَانْيِي
+
+# ===================== CANTI DEL RITO MARONITA =====================
+
+=== È sorta la luce | أَشْرَقَ النُّورُ | maronita | arabo | ingresso
+> أَشْرَقَ النُّورُ عَلَى الأَبْرَارْ
+> وَالفَرَحُ عَلَى مُسْتَقِيمِي القُلُوبْ
+
+يَسُوعُ رَبُّنَا المَسِيحُ أَشْرَقَ
+لَنَا مِنْ حَشَا أَبِيهِ
+فَجَاءَ وَأَنْقَذَنَا مِنَ الظُّلْمَةْ
+وَبِنُورِهِ الوَهَّاجِ أَنَارَنَا
+
+> أَشْرَقَ النُّورُ عَلَى الأَبْرَارْ
+> وَالفَرَحُ عَلَى مُسْتَقِيمِي القُلُوبْ
+
+اِنْدَفَقَ النَّهَارُ عَلَى البَشَرْ
+وَانْهَزَمَ سُلْطَانُ اللَّيْلِ
+مِنْ نُورِهِ شَرَقَ عَلَيْنَا نُورٌ
+وَأَنَارَ عُيُونَنَا المُظْلِمَةْ
+
+> أَشْرَقَ النُّورُ عَلَى الأَبْرَارْ
+> وَالفَرَحُ عَلَى مُسْتَقِيمِي القُلُوبْ
+
+عَمِلَ خَلَاصًا وَوَهَبَ لَنَا الحَيَاةَ
+وَصَعِدَ إِلَى أَبِيهِ العَلِيِّ
+وَإِنَّهُ آتٍ بِمَجْدٍ عَظِيمٍ
+يُنِيرُ العُيُونَ الَّتِي انْتَظَرَتْهُ
+
+> أَشْرَقَ النُّورُ عَلَى الأَبْرَارْ
+> وَالفَرَحُ عَلَى مُسْتَقِيمِي القُلُوبْ
+
+--- traduzione
+> La luce è sorta sui giusti
+> e la gioia sui retti di cuore.
+
+Gesù Cristo, nostro Signore, è sorto
+per noi dal seno del Padre:
+è venuto e ci ha salvati dalle tenebre,
+e con la sua luce ardente ci ha illuminati.
+
+> La luce è sorta sui giusti
+> e la gioia sui retti di cuore.
+
+Il giorno si è riversato sugli uomini
+e il potere della notte è stato sconfitto;
+dalla sua luce è sorta su di noi una luce
+che ha illuminato i nostri occhi oscurati.
+
+> La luce è sorta sui giusti
+> e la gioia sui retti di cuore.
+
+Ha compiuto la salvezza e ci ha donato la vita,
+ed è salito al Padre suo, l'Altissimo;
+e verrà con grande gloria
+a illuminare gli occhi che lo hanno atteso.
+
+> La luce è sorta sui giusti
+> e la gioia sui retti di cuore.
+
+=== Sulla croce | فَوْقَ الصَّلِيبِ | maronita | arabo | ingresso
+فَوْقَ الصَّلِيبْ، مَاتَ رَبُّ الأَكْوَانْ
+سِرٌّ رَهِيبٌ، سِرُّ فَادِي الإِنْسَانْ
+حُبُّهُ دَمٌ يُهْرَقُ، قَلْبُهُ مَاءٌ يَدْفُقُ
+يَا لَلْحُبِّ الغَرِيبْ، حُبِّ الفَادِي العَجِيبْ
+
+سِرَّ النَّجَاةْ، كَيْفَ لَمْ يَعْرِفُوكْ
+رَبَّ الحَيَاةْ، كَيْفَ لَمْ يَعْبُدُوكْ
+أَنْتَ الحَقُّ فَامْلَأْ قَلْبَنَا، نُورَ الحَقِّ نَوِّرْ دَرْبَنَا
+فِي الحَيَاةِ وَالمَمَاتْ، هَبْنَا حُسْنَ الثَّبَاتْ
+
+رَبِّي يَسُوعُ أَنْتَ، الفَادِي الحَبِيبْ
+أَنْتَ المَرْفُوعْ، فَوْقَ عُودِ الصَّلِيبْ
+قَدْ سُقِيتَ خَلًّا وَمُرًّا، وَرَضِيتَ بِالصَّلْبِ حُرًّا
+ضُمَّنَا بِيَدَيْكَ، وَاجْتَذِبْنَا إِلَيْكْ
+
+--- traduzione
+Sulla croce è morto il Signore dell'universo:
+mistero tremendo, mistero del Redentore dell'uomo.
+Il suo amore è sangue versato, il suo cuore acqua che sgorga:
+oh amore inaudito, amore stupendo del Redentore!
+
+Mistero della salvezza, come hanno potuto non conoscerti?
+Signore della vita, come hanno potuto non adorarti?
+Tu sei la verità: riempi il nostro cuore; luce della verità, illumina il nostro cammino;
+nella vita e nella morte donaci di restare saldi.
+
+Mio Signore Gesù, tu sei il Redentore amato,
+tu sei innalzato sul legno della croce;
+ti hanno dato da bere aceto e fiele, e libero hai accettato la croce:
+stringici tra le tue mani e attiraci a te.
+
+=== Maria Vergine | مَرْيَمُ العَذْرَاءُ | maronita | arabo | offertorio
+مَرْيَمُ العَذْرَاءُ، نَسْمَةُ الأَرْجَاءِ
+يَا نَجْمًا ظَهَرَ فَوْقَ الشَّمْسِ وَالقَمَرِ
+يَكْشِفُ وَجْهَ السَّمَاءِ، يَنْسُجُ لَحْنَ الرَّجَاءِ
+مِنْ عُمْقِ سِرِّ الفِدَاءِ، يَرْسُمُ خَلَاصَ البَشَرِ
+
+--- traduzione
+Vergine Maria, soffio che riempie ogni luogo,
+o stella apparsa sopra il sole e la luna,
+che svela il volto del cielo e intesse il canto della speranza:
+dal profondo del mistero della redenzione disegna la salvezza degli uomini.
+
+=== Lyoldat Aloho (Alla Madre di Dio) | لِيِلْدَتْ أَلُّهُ | maronita | siriaco | offertorio
+لِيِلْدَتْ أَلُّهُ نْهُو دُوخْرُنُا
+بْرْبَعْ فْنْيَاتَا أُيْ أُمْ مْلِيتْ رَحْمُه
+نْبِيِّه وِشْلِيحْ وِسُهْدْه وِزْدِيقِه عَمْ قَدِّيشِه
+وْخُولْهْنْ تْغْمُه وِشْرُبَاتَا نْتُلْنْ لْه طُوبْ بَعْدْعِيدْه
+
+--- traduzione
+لِتَكُنْ ذِكْرَى لِوَالِدَةِ الإِلَهِ
+فِي أَقْطَارِ الأَرْضِ الأَرْبَعَةِ، يَا أُمًّا مَمْلُوءَةً رَحْمَةً
+الأَنْبِيَاءُ وَالرُّسُلُ وَالشُّهَدَاءُ وَالأَبْرَارُ مَعَ القِدِّيسِينَ
+وَكُلُّ الطَّغَمَاتِ وَالأَجْيَالِ يُطَوِّبُونَهَا فِي عِيدِهَا
+
+--- italiano
+Si faccia memoria della Madre di Dio
+ai quattro angoli della terra: o Madre piena di misericordia!
+Profeti e apostoli, martiri e giusti, insieme ai santi,
+e tutte le schiere e le generazioni la proclamino beata nella sua festa.
+
+=== Beati gli operatori di pace | طُوبَى لِفَاعِلِي السَّلَامِ | maronita | arabo | pace
+> طُوبَى لِفَاعِلِي السَّلَامِ
+> فَإِنَّهُمْ أَبْنَاءَ اللهِ يُدْعَوْنَ
+
+سَلَامٌ أَتَانَا وَكَانَ اسْمُهُ يَسُوعُ
+سَلَامٌ أَتَانَا فَطَلَّقَتْ عُيُونُنَا الدُّمُوعَ
+
+> طُوبَى لِفَاعِلِي السَّلَامِ
+> فَإِنَّهُمْ أَبْنَاءَ اللهِ يُدْعَوْنَ
+
+سَلَامُ المَسِيحِ يُحَوِّلُ الأَشْوَاكَ وُرُودْ
+سَلَامُ المَسِيحِ يُطَعِّمُ الحَيَاةَ خُلُودْ
+
+> طُوبَى لِفَاعِلِي السَّلَامِ
+> فَإِنَّهُمْ أَبْنَاءَ اللهِ يُدْعَوْنَ
+
+سَلَامُ المَسِيحِ يَبْدَأُ بِدَرْبِ الصَّلِيبِ
+سَلَامُ المَسِيحِ يَنْتَهِي بِلُقْيَا الحَبِيبِ
+
+> طُوبَى لِفَاعِلِي السَّلَامِ
+> فَإِنَّهُمْ أَبْنَاءَ اللهِ يُدْعَوْنَ
+
+--- traduzione
+> Beati gli operatori di pace,
+> perché saranno chiamati figli di Dio.
+
+È venuta a noi una pace, e il suo nome era Gesù;
+è venuta a noi una pace, e i nostri occhi hanno detto addio alle lacrime.
+
+> Beati gli operatori di pace,
+> perché saranno chiamati figli di Dio.
+
+La pace di Cristo trasforma le spine in rose;
+la pace di Cristo innesta l'eternità nella vita.
+
+> Beati gli operatori di pace,
+> perché saranno chiamati figli di Dio.
+
+La pace di Cristo comincia sulla via della croce;
+la pace di Cristo termina nell'incontro con l'Amato.
+
+> Beati gli operatori di pace,
+> perché saranno chiamati figli di Dio.
+
+=== Davanti al tuo calice | أَمَامَ كَأْسِكَ | maronita | arabo | frazione
+أَمَامَ كَأْسِكَ تَنْحَنِي الرُّؤُوسُ، تَخْفُقُ القُلُوبُ
+تُتَمْتِمُ الشِّفَاهُ، وَتَحْلُمُ العُيُونُ
+بِنُورِكَ المُضِيءِ
+
+أَمَامَ كَأْسِكَ نَهْتِفُ بِالدُّعَاءِ
+نَدْعُو بِاسْمِكَ، نُحَاوِرُ السَّمَاءَ
+فَاسْتَجِبْ لَنَا
+
+--- traduzione
+Davanti al tuo calice si chinano le teste, battono i cuori,
+mormorano le labbra e sognano gli occhi
+la tua luce splendente.
+
+Davanti al tuo calice innalziamo la preghiera,
+invochiamo il tuo nome, dialoghiamo con il cielo:
+esaudiscici.
+
+=== Mio Dio, a te ho innalzato | إِلَهِي رَفَعْتُ إِلَيْكَ | maronita | arabo | frazione
+> إِلَهِي رَفَعْتُ إِلَيْكَ يَدَيَّ
+> حَامِلَتَيْنِ الجَسَدَ، اقْبَلْهُ
+> الكَأْسَ تَبَارَكَ فِيهَا الدَّمْ
+
+إِلَهِي، هَذَا شِعَارُ فِدَاءِ العَالَمْ
+فِيهِ الفَرَحُ وَفِيهِ الحَقُّ
+وَفِيهِ سَلَامُ القَلْبْ
+
+> إِلَهِي رَفَعْتُ إِلَيْكَ يَدَيَّ
+> حَامِلَتَيْنِ الجَسَدَ، اقْبَلْهُ
+> الكَأْسَ تَبَارَكَ فِيهَا الدَّمْ
+
+إِلَهِي، هَذَا جَسَدُكَ، هَذَا دَمُكَ الطَّاهِرُ
+فَاغْسِلْ يَا رَبِّي خَطَايَا العَالَمْ
+لِتَحْيَا بِرُوحِكَ أَنْفُسُنَا
+
+> إِلَهِي رَفَعْتُ إِلَيْكَ يَدَيَّ
+> حَامِلَتَيْنِ الجَسَدَ، اقْبَلْهُ
+> الكَأْسَ تَبَارَكَ فِيهَا الدَّمْ
+
+--- traduzione
+> Mio Dio, a te ho innalzato le mie mani
+> che portano il Corpo: accoglilo;
+> e il calice, in cui è benedetto il Sangue.
+
+Mio Dio, questo è il segno della redenzione del mondo:
+in esso c'è la gioia, in esso la verità
+e la pace del cuore.
+
+> Mio Dio, a te ho innalzato le mie mani
+> che portano il Corpo: accoglilo;
+> e il calice, in cui è benedetto il Sangue.
+
+Mio Dio, questo è il tuo Corpo, questo il tuo Sangue puro:
+lava, mio Signore, i peccati del mondo,
+perché le nostre anime vivano del tuo Spirito.
+
+> Mio Dio, a te ho innalzato le mie mani
+> che portano il Corpo: accoglilo;
+> e il calice, in cui è benedetto il Sangue.
+
+=== Io sono il chicco di grano | إِنِّي حَبَّةُ القَمْحِ | maronita | arabo | comunione
+إِنِّي حَبَّةُ القَمْحِ، ذُقْتُ المَوْتَ كَيْ أَحْيَا
+قَلْبِي مِنْ طَعْنِ الرُّمْحِ أَسْقَى حُبَّهُ الدُّنْيَا
+قُوتًا رُوحِيًّا حَيًّا
+
+لِلرُّسُلِ قَالَ الرَّبُّ: لِمَ أَنْتُمْ مَحْزُونُونَا؟
+لَا تَأْسَوْا، لَا تَغْتَمُّوا، لَا سُلْطَانَ فِي الدُّنْيَا
+يَغْلِبُ المُحِبِّينَا
+
+بِالمَجْدِ يَوْمِي آتٍ، طَالِعٌ مِنْ بَحْرِ النُّورْ
+فِي خَفْقِ نَصْرٍ حَيٍّ يَعْلُو هَامَاتِ الدُّهُورْ
+إِذْ إِنِّي نُورٌ مِنْ نُورْ
+
+--- traduzione
+Io sono il chicco di grano: ho gustato la morte per vivere;
+il mio cuore, trafitto dalla lancia, ha dissetato il mondo con il suo amore,
+cibo spirituale e vivo.
+
+Il Signore disse agli apostoli: «Perché siete tristi?
+Non affliggetevi, non angustiatevi: non c'è potere al mondo
+che vinca chi ama.
+
+Il mio giorno viene nella gloria, sorgendo da un mare di luce,
+nel palpito di una vittoria viva che sovrasta le vette dei secoli,
+perché io sono luce da luce».
+
+=== Convertitevi al Signore | تُوبُوا إِلَى الرَّبِّ | maronita | arabo | comunione
+> تُوبُوا إِلَى الرَّبِّ، إِنَّ المَلَكُوتَ قَرِيبٌ
+> عُودُوا إِلَى الحُبِّ، فَالخَارِجُ عَنْهُ غَرِيبٌ
+
+مِنْ عُمْقِ آثَامِي دَعَوْتْ، أَنْصِتْ إِلَى صَوْتِ دُعَايْ
+أَنَا غَيْرَ وَجْهِكَ مَا رَجَوْتْ، مَلْقَاهُ مَأْدُبَةُ رَجَايْ
+
+> تُوبُوا إِلَى الرَّبِّ، إِنَّ المَلَكُوتَ قَرِيبٌ
+> عُودُوا إِلَى الحُبِّ، فَالخَارِجُ عَنْهُ غَرِيبٌ
+
+هَبْ مِنْ حَنَانِكَ قَطْرَةً، يَتَحَوَّلُ القَفْرُ وُعُودْ
+أَوْ أَعْطِ عَيْنَيَّ دَمْعَةً، فِي حَوْضِهَا طِفْلًا أَعُودْ
+
+> تُوبُوا إِلَى الرَّبِّ، إِنَّ المَلَكُوتَ قَرِيبٌ
+> عُودُوا إِلَى الحُبِّ، فَالخَارِجُ عَنْهُ غَرِيبٌ
+
+وَإِذَا اسْتَبَدَّ بِيَ الخَجَلْ، أَوْ أَبْكَمَ العَارُ فَمِي
+نَبَضَاتُ حُبِّكَ فَلْتَظَلْ، حَتَّى النِّهَايَةِ فِي دَمِي
+
+> تُوبُوا إِلَى الرَّبِّ، إِنَّ المَلَكُوتَ قَرِيبٌ
+> عُودُوا إِلَى الحُبِّ، فَالخَارِجُ عَنْهُ غَرِيبٌ
+
+--- traduzione
+> Convertitevi al Signore, perché il Regno è vicino;
+> tornate all'amore: chi ne esce è straniero.
+
+Dal profondo delle mie colpe ho gridato: ascolta la voce della mia preghiera;
+non ho sperato altro che il tuo volto: incontrarlo è il banchetto della mia speranza.
+
+> Convertitevi al Signore, perché il Regno è vicino;
+> tornate all'amore: chi ne esce è straniero.
+
+Dona una goccia della tua tenerezza, e il deserto diventa promessa;
+o dona ai miei occhi una lacrima: nella sua conca tornerò bambino.
+
+> Convertitevi al Signore, perché il Regno è vicino;
+> tornate all'amore: chi ne esce è straniero.
+
+E se la vergogna mi domina o l'onta rende muta la mia bocca,
+i battiti del tuo amore restino nel mio sangue fino alla fine.
+
+> Convertitevi al Signore, perché il Regno è vicino;
+> tornate all'amore: chi ne esce è straniero.
+
+=== Beati gli invitati | طُوبَى لِلْمَدْعُوِّينَ | maronita | arabo | comunione
+> طُوبَى لِلْمَدْعُوِّينَ إِلَى وَلِيمَةِ الحَمَلِ
+> هَلُمُّوا تَعَالَوْا إِلَى عَشَاءِ اللهِ العَظِيمِ
+> طُوبَى لِلْمَدْعُوِّينَ إِلَى وَلِيمَةِ الحَمَلِ
+
+القِطَافُ لَا يَنْتَهِي، قِطَافُ الحَيَاةِ
+وَالحَصَادُ لَا يَنْتَهِي، حَصَادُ المَحَبَّةِ
+وَالغِلَالُ لَا تَنْتَهِي، غِلَالُ الرَّحْمَةِ
+
+> طُوبَى لِلْمَدْعُوِّينَ إِلَى وَلِيمَةِ الحَمَلِ
+> هَلُمُّوا تَعَالَوْا إِلَى عَشَاءِ اللهِ العَظِيمِ
+> طُوبَى لِلْمَدْعُوِّينَ إِلَى وَلِيمَةِ الحَمَلِ
+
+تَعَالَ اغْسِلْنِي فَأُصْبِحَ نَقِيًّا، نَبْعًا سَرْمَدِيًّا
+مَرَاكِبَ مُحَمَّلَةً حِنْطَةَ السَّلَامِ
+إِلَى مَوَانِئِ الجِيَاعِ المَهْجُورَةِ، حِنْطَةَ السَّلَامِ
+دَعْنِي أَتْعَبُ كَالدَّوَالِي مِنْ فَيْضِ المَحَبَّةِ
+
+> طُوبَى لِلْمَدْعُوِّينَ إِلَى وَلِيمَةِ الحَمَلِ
+> هَلُمُّوا تَعَالَوْا إِلَى عَشَاءِ اللهِ العَظِيمِ
+> طُوبَى لِلْمَدْعُوِّينَ إِلَى وَلِيمَةِ الحَمَلِ
+
+--- traduzione
+> Beati gli invitati al banchetto dell'Agnello!
+> Venite, accorrete alla grande cena di Dio.
+> Beati gli invitati al banchetto dell'Agnello!
+
+La vendemmia non finisce: la vendemmia della vita;
+la mietitura non finisce: la mietitura dell'amore;
+i raccolti non finiscono: i raccolti della misericordia.
+
+> Beati gli invitati al banchetto dell'Agnello!
+> Venite, accorrete alla grande cena di Dio.
+> Beati gli invitati al banchetto dell'Agnello!
+
+Vieni, lavami e sarò puro, sorgente eterna,
+navi cariche del grano della pace
+verso i porti abbandonati degli affamati, grano della pace.
+Lasciami stancare come le viti per la sovrabbondanza dell'amore.
+
+> Beati gli invitati al banchetto dell'Agnello!
+> Venite, accorrete alla grande cena di Dio.
+> Beati gli invitati al banchetto dell'Agnello!
+
+=== Lascia ogni cosa | اُتْرُكْ كُلَّ شَيْءٍ | maronita | arabo | ringraziamento
+> اُتْرُكْ كُلَّ شَيْءٍ وَاتْبَعْنِي
+> وَأَنَا أَكُونُ لَكَ نَصِيبًا
+
+اُتْرُكْ كُلَّ شَيْءٍ، تُعْطَى كُلَّ شَيْءٍ
+وَاحْمِلِ الصَّلِيبَ، تَعَالْ
+تَجِدِ الرَّاحَةَ وَالهُدُوءْ
+لَنْ يَخِيبَ ظَنُّكَ، تَعَالْ
+
+> اُتْرُكْ كُلَّ شَيْءٍ وَاتْبَعْنِي
+> وَأَنَا أَكُونُ لَكَ نَصِيبًا
+
+حَيْثُمَا أَقَمْتَ أُقِيمُ أَنَا
+لَنْ يَغِيبَ وَجْهِي، تَعَالْ
+إِنِّي اخْتَرْتُكَ لِي عَوْنًا
+العُلَى يَدْعُوكَ، تَعَالْ
+
+> اُتْرُكْ كُلَّ شَيْءٍ وَاتْبَعْنِي
+> وَأَنَا أَكُونُ لَكَ نَصِيبًا
+
+نَظَرْتُ فِي عَيْنَيْكَ وَأَحْبَبْتُكَ
+عَرَفْتُ مَا فِي قَلْبِكَ، تَعَالْ
+أَرْضُكَ العَطْشَى لِلْحُبِّ وَالسَّلَامْ
+تَصْرُخُ إِلَيْكَ، تَعَالْ
+
+> اُتْرُكْ كُلَّ شَيْءٍ وَاتْبَعْنِي
+> وَأَنَا أَكُونُ لَكَ نَصِيبًا
+
+--- traduzione
+> Lascia ogni cosa e seguimi,
+> e io sarò la tua eredità.
+
+Lascia ogni cosa: ti sarà data ogni cosa;
+prendi la croce: vieni!
+Troverai riposo e pace;
+non sarai deluso: vieni!
+
+> Lascia ogni cosa e seguimi,
+> e io sarò la tua eredità.
+
+Dovunque tu dimori, dimoro anch'io;
+il mio volto non si nasconderà: vieni!
+Ti ho scelto come mio aiuto;
+l'Alto dei cieli ti chiama: vieni!
+
+> Lascia ogni cosa e seguimi,
+> e io sarò la tua eredità.
+
+Ti ho guardato negli occhi e ti ho amato;
+ho conosciuto ciò che è nel tuo cuore: vieni!
+La tua terra assetata di amore e di pace
+grida verso di te: vieni!
+
+> Lascia ogni cosa e seguimi,
+> e io sarò la tua eredità.
+
+=== Pietà, Signore dell'universo | حَنَانَكَ يَا رَبَّ الأَكْوَانِ | maronita | arabo | ringraziamento
+> حَنَانَكَ يَا رَبَّ الأَكْوَانِ، إِلَيْكَ رَفَعْتُ صَلَاتِي
+> أَنَا إِنْ أَحْيَا فَبِالإِيمَانِ يُشَرَّفُ مَعْنَى حَيَاتِي
+
+سَمِعْتُ نِدَاءَكَ يَا رَبِّي يُجَلْجِلُ فِي أَعْمَاقِي
+صَدًى يَتَجَاوَبُ فِي قَلْبِي مَعَ النَّغَمِ الخَفَّاقِ
+فَسِرْتُ بِهَدْيِكَ فِي دَرْبِي وَبِي ظَمَأُ المُشْتَاقِ
+لِمَنْهَلِكَ الصَّافِي العَذْبِ أُرْوِي بِهِ أُمْنِيَاتِي
+
+> حَنَانَكَ يَا رَبَّ الأَكْوَانِ، إِلَيْكَ رَفَعْتُ صَلَاتِي
+> أَنَا إِنْ أَحْيَا فَبِالإِيمَانِ يُشَرَّفُ مَعْنَى حَيَاتِي
+
+يُرَوِّعُنِي صَخَبُ البَحْرِ وَصَوْتُ قَصِيفِ الرُّعُودِ
+فَآنَسُ مِنْكَ مَعَ الفَجْرِ بِفَيْضِ الرِّضَا وَالجُودِ
+فَيَا مُبْدِعَ الكَوْنِ، مَنْ يَدْرِي سِوَاكَ بِسِرِّ الوُجُودِ
+فَكَمْ فِيكَ يَا رَبِّ مِنْ سِرٍّ وَآيَاتٍ مُذْهِلَاتِ
+
+> حَنَانَكَ يَا رَبَّ الأَكْوَانِ، إِلَيْكَ رَفَعْتُ صَلَاتِي
+> أَنَا إِنْ أَحْيَا فَبِالإِيمَانِ يُشَرَّفُ مَعْنَى حَيَاتِي
+
+إِلَهِي، إِنْ أَدْعُو فَمَا لِي سِوَاكَ مُجِيبٌ نِدَائِي
+وَحِينَ أَنُوءُ بِأَثْقَالِي فَلِي بِرِضَاكَ عَزَائِي
+طَرَحْتُ مُنَايَ وَآمَالِي لَدَيْكَ وَكُلَّ رَجَائِي
+فَأَنْتَ مَلَاذِي وَمَآلِي، لَدَيْكَ وَفِيكَ نَجَاتِي
+
+> حَنَانَكَ يَا رَبَّ الأَكْوَانِ، إِلَيْكَ رَفَعْتُ صَلَاتِي
+> أَنَا إِنْ أَحْيَا فَبِالإِيمَانِ يُشَرَّفُ مَعْنَى حَيَاتِي
+
+--- traduzione
+> Pietà, Signore dell'universo: a te ho innalzato la mia preghiera;
+> se vivo, è grazie alla fede che la mia vita ha senso e dignità.
+
+Ho udito la tua chiamata, mio Signore, risuonare nel mio profondo,
+un'eco che risponde nel mio cuore alla melodia che palpita;
+così ho camminato sulla mia strada guidato da te, con la sete di chi desidera
+la tua sorgente limpida e dolce, per dissetare i miei desideri.
+
+> Pietà, Signore dell'universo: a te ho innalzato la mia preghiera;
+> se vivo, è grazie alla fede che la mia vita ha senso e dignità.
+
+Mi spaventa il fragore del mare e il rombo dei tuoni,
+ma all'alba trovo conforto in te, nella pienezza della tua bontà;
+o Creatore dell'universo, chi conosce, se non tu, il mistero dell'esistenza?
+Quanti misteri in te, Signore, e quanti segni stupendi!
+
+> Pietà, Signore dell'universo: a te ho innalzato la mia preghiera;
+> se vivo, è grazie alla fede che la mia vita ha senso e dignità.
+
+Mio Dio, se ti invoco, nessuno risponde al mio grido se non tu;
+e quando sono schiacciato dai miei pesi, la mia consolazione è che tu mi accogli.
+Ho deposto presso di te i miei desideri, le mie attese e tutta la mia speranza:
+tu sei il mio rifugio e la mia meta; presso di te e in te è la mia salvezza.
+
+> Pietà, Signore dell'universo: a te ho innalzato la mia preghiera;
+> se vivo, è grazie alla fede che la mia vita ha senso e dignità.
+
+=== Ho mangiato il tuo Corpo | قَدْ أَكَلْتُ جَسَدَكَ | maronita | arabo | ringraziamento
+قَدْ أَكَلْتُ جَسَدَكَ المُقَدَّسْ، لَا تَأْكُلْنِي النَّارْ
+وَعَيْنِي الَّتِي مُسَّتْ بِهِ رَحْمَتَكَ تُبْصِرْ
+لَمْ أَكُنْ هَهُنَا غَرِيبًا عَنْ أَسْرَارِكَ
+فَلَا تَجْعَلْنِي خَارِجًا عَنْ جِوَارِكَ
+وَلَا تُوقِفْنِي مَعَ الجِدَاءِ فِي الجَانِبِ الأَيْسَرِ
+بَلْ مَعَ الخِرَافِ آلِ اليَمِينِ، أُسَبِّحُكَ مَدَى الأَدْهَارِ
+
+--- traduzione
+Ho mangiato il tuo Corpo santo: non mi divori il fuoco;
+e il mio occhio, che ne è stato toccato, veda la tua misericordia.
+Qui non sono stato estraneo ai tuoi misteri:
+non lasciarmi fuori dalla tua presenza;
+non pormi con i capri alla sinistra,
+ma con le pecore, quelle della destra, e ti loderò nei secoli dei secoli.
+
+=== La notte di Natale | لَيْلَةُ المِيلَادِ | maronita | arabo | ringraziamento
+> لَيْلَةَ المِيلَادْ يُمْحَى البُغْضُ
+> لَيْلَةَ المِيلَادْ تُزْهِرُ الأَرْضُ
+> لَيْلَةَ المِيلَادْ تُدْفَنُ الحَرْبُ
+> لَيْلَةَ المِيلَادْ يَنْبُتُ الحُبُّ
+
+عِنْدَمَا نَسْقِي عَطْشَانَ كَأْسَ مَاءْ
+نَكُونُ فِي المِيلَادْ
+عِنْدَمَا نَكْسِي عُرْيَانَ ثَوْبَ حُبّْ
+نَكُونُ فِي المِيلَادْ
+عِنْدَمَا نُكَفْكِفُ الدُّمُوعَ فِي العُيُونْ
+نَكُونُ فِي المِيلَادْ
+عِنْدَمَا نَفْرِشُ القُلُوبَ بِالرَّجَاءْ
+نَكُونُ فِي المِيلَادْ
+
+> لَيْلَةَ المِيلَادْ يُمْحَى البُغْضُ
+> لَيْلَةَ المِيلَادْ تُزْهِرُ الأَرْضُ
+> لَيْلَةَ المِيلَادْ تُدْفَنُ الحَرْبُ
+> لَيْلَةَ المِيلَادْ يَنْبُتُ الحُبُّ
+
+عِنْدَمَا أُقَبِّلُ رَفِيقِي دُونَ غِشّْ
+أَكُونُ فِي المِيلَادْ
+عِنْدَمَا تَمُوتُ فِيَّ رُوحُ الِانْتِقَامْ
+أَكُونُ فِي المِيلَادْ
+
+> لَيْلَةَ المِيلَادْ يُمْحَى البُغْضُ
+> لَيْلَةَ المِيلَادْ تُزْهِرُ الأَرْضُ
+> لَيْلَةَ المِيلَادْ تُدْفَنُ الحَرْبُ
+> لَيْلَةَ المِيلَادْ يَنْبُتُ الحُبُّ
+
+عِنْدَمَا يُرْمَدُ فِي قَلْبِي الجَفَا
+أَكُونُ فِي المِيلَادْ
+عِنْدَمَا تَذُوبُ نَفْسِي فِي كَيَانِ اللهِ
+أَكُونُ فِي المِيلَادْ
+
+> لَيْلَةَ المِيلَادْ يُمْحَى البُغْضُ
+> لَيْلَةَ المِيلَادْ تُزْهِرُ الأَرْضُ
+> لَيْلَةَ المِيلَادْ تُدْفَنُ الحَرْبُ
+> لَيْلَةَ المِيلَادْ يَنْبُتُ الحُبُّ
+
+--- traduzione
+> Nella notte di Natale l'odio si cancella,
+> nella notte di Natale la terra fiorisce,
+> nella notte di Natale si seppellisce la guerra,
+> nella notte di Natale germoglia l'amore.
+
+Quando diamo all'assetato un bicchiere d'acqua,
+siamo nel Natale;
+quando vestiamo chi è nudo con un abito d'amore,
+siamo nel Natale;
+quando asciughiamo le lacrime negli occhi,
+siamo nel Natale;
+quando stendiamo sui cuori la speranza,
+siamo nel Natale.
+
+> Nella notte di Natale l'odio si cancella,
+> nella notte di Natale la terra fiorisce,
+> nella notte di Natale si seppellisce la guerra,
+> nella notte di Natale germoglia l'amore.
+
+Quando bacio il mio compagno senza inganno,
+sono nel Natale;
+quando muore in me lo spirito di vendetta,
+sono nel Natale.
+
+> Nella notte di Natale l'odio si cancella,
+> nella notte di Natale la terra fiorisce,
+> nella notte di Natale si seppellisce la guerra,
+> nella notte di Natale germoglia l'amore.
+
+Quando nel mio cuore la durezza si fa cenere,
+sono nel Natale;
+quando la mia anima si scioglie nell'essere di Dio,
+sono nel Natale.
+
+> Nella notte di Natale l'odio si cancella,
+> nella notte di Natale la terra fiorisce,
+> nella notte di Natale si seppellisce la guerra,
+> nella notte di Natale germoglia l'amore.
+
+=== Signore, fa' di me uno strumento della tua pace | يَا رَبِّ اسْتَعْمِلْنِي لِسَلَامِكَ | maronita | arabo | ringraziamento
+يَا رَبِّ، اسْتَعْمِلْنِي لِسَلَامِكَ
+فَأَضَعَ الحُبَّ حَيْثُ البُغْضْ
+وَالمَغْفِرَةَ حَيْثُ الإِسَاءَةْ
+وَالِاتِّفَاقَ حَيْثُ الخِلَافْ
+وَالحَقِيقَةَ حَيْثُ الضَّلَالْ
+وَالإِيمَانَ حَيْثُ الشَّكّْ
+وَالرَّجَاءَ حَيْثُ اليَأْسْ
+وَالنُّورَ حَيْثُ الظُّلْمَةْ
+وَالفَرَحَ حَيْثُ الكَآبَةْ
+
+--- traduzione
+Signore, fa' di me uno strumento della tua pace:
+dov'è odio, che io porti l'amore,
+dov'è offesa, il perdono,
+dov'è discordia, l'unione,
+dov'è errore, la verità,
+dov'è dubbio, la fede,
+dov'è disperazione, la speranza,
+dove sono le tenebre, la luce,
+dov'è tristezza, la gioia.
+
+=== O Cristo, venuto come luce | يَا مَسِيحًا | maronita | arabo | ringraziamento
+> يَا مَسِيحًا جِئْتَ نُورًا كَيْ تُنِيرَ العَالَمِينْ
+> جِئْتَ حُبًّا، جِئْتَ صَفْحًا، جِئْتَ سَلْوَى البَائِسِينْ
+
+جِئْتَ تُلْقِي الظُّلْمَ عَنَّا، عَنْ شُعُوبٍ كَادِحِينْ
+كَيْ يَسُودَ الحُبُّ فِينَا، إِنْ ثَبَتْنَا مُخْلِصِينْ
+
+> يَا مَسِيحًا جِئْتَ نُورًا كَيْ تُنِيرَ العَالَمِينْ
+> جِئْتَ حُبًّا، جِئْتَ صَفْحًا، جِئْتَ سَلْوَى البَائِسِينْ
+
+أَنْتَ يَا رَبَّ السَّمَاءِ شِئْتَنَا لِلْمَجْدِ شَعْبَا
+فَاتَّشَحْنَا بِالبَهَاءِ يَوْمَ جِئْتَ الأَرْضَ رَبَّا
+
+> يَا مَسِيحًا جِئْتَ نُورًا كَيْ تُنِيرَ العَالَمِينْ
+> جِئْتَ حُبًّا، جِئْتَ صَفْحًا، جِئْتَ سَلْوَى البَائِسِينْ
+
+وَاقْتَبِلْنَا بِالرَّجَاءِ، وَسْمُكَ الصَّافِي مَحَبَّةْ
+فَعُرِفْنَا بِالضِّيَاءِ، بِاسْمِكَ، الشَّعْبَ الأَمِينْ
+
+> يَا مَسِيحًا جِئْتَ نُورًا كَيْ تُنِيرَ العَالَمِينْ
+> جِئْتَ حُبًّا، جِئْتَ صَفْحًا، جِئْتَ سَلْوَى البَائِسِينْ
+
+--- traduzione
+> O Cristo, sei venuto come luce per illuminare il mondo;
+> sei venuto come amore, come perdono, come conforto dei miseri.
+
+Sei venuto a togliere l'oppressione da noi, dai popoli che faticano,
+perché regni in noi l'amore, se restiamo saldi e fedeli.
+
+> O Cristo, sei venuto come luce per illuminare il mondo;
+> sei venuto come amore, come perdono, come conforto dei miseri.
+
+Tu, Signore del cielo, ci hai voluti popolo per la gloria,
+e ci siamo rivestiti di splendore il giorno in cui sei venuto sulla terra come Signore.
+
+> O Cristo, sei venuto come luce per illuminare il mondo;
+> sei venuto come amore, come perdono, come conforto dei miseri.
+
+Accoglici nella speranza: il tuo sigillo puro è l'amore;
+così siamo stati riconosciuti nella luce, nel tuo nome, come il popolo fedele.
+
+> O Cristo, sei venuto come luce per illuminare il mondo;
+> sei venuto come amore, come perdono, come conforto dei miseri.
+
+=== A te le rose, Maria | إِلَيْكِ الوَرْدُ يَا مَرْيَمُ | maronita | arabo | maria
+> إِلَيْكِ الوَرْدُ يَا مَرْيَمْ
+> يُهْدَى مِنْ أَيَادِينَا
+> هَلُمِّي وَاقْبَلِي مِنَّا
+> عُرْبُونَ حُبٍّ أَكِيدٍ مَعْ تَهَانِينَا
+
+عَلَى الأَبْوَابِ أَطْفَالٌ
+لَهُمْ فِي العُمْرِ آمَالُ
+يَذُوبُ القَلْبُ إِنْ قَالُوا:
+جُودُوا عَلَيْنَا، فَإِنَّ الجُوعَ يُضْنِينَا
+
+> إِلَيْكِ الوَرْدُ يَا مَرْيَمْ
+> يُهْدَى مِنْ أَيَادِينَا
+> هَلُمِّي وَاقْبَلِي مِنَّا
+> عُرْبُونَ حُبٍّ أَكِيدٍ مَعْ تَهَانِينَا
+
+حُرُوبٌ تَمْلَأُ الأَرْضَ
+وَضِيقٌ عَنْهُ لَا نَرْضَى
+غَدَوْنَا كُلُّنَا مَرْضَى
+وَلَيْسَ فِينَا سِوَاكِ مَنْ يُدَاوِينَا
+
+> إِلَيْكِ الوَرْدُ يَا مَرْيَمْ
+> يُهْدَى مِنْ أَيَادِينَا
+> هَلُمِّي وَاقْبَلِي مِنَّا
+> عُرْبُونَ حُبٍّ أَكِيدٍ مَعْ تَهَانِينَا
+
+--- traduzione
+> A te, Maria, le rose
+> offerte dalle nostre mani:
+> vieni e accogli da noi
+> il pegno di un amore sincero, con i nostri auguri.
+
+Alle porte ci sono bambini
+con tante speranze nella vita;
+si scioglie il cuore quando dicono:
+«Abbiate pietà di noi, la fame ci consuma».
+
+> A te, Maria, le rose
+> offerte dalle nostre mani:
+> vieni e accogli da noi
+> il pegno di un amore sincero, con i nostri auguri.
+
+Guerre riempiono la terra
+e un'angoscia che non possiamo accettare;
+siamo diventati tutti malati,
+e fra noi nessuno ci guarisce, se non tu.
+
+> A te, Maria, le rose
+> offerte dalle nostre mani:
+> vieni e accogli da noi
+> il pegno di un amore sincero, con i nostri auguri.
+
+=== L'anima mia magnifica il Signore | تُعَظِّمُ نَفْسِي الرَّبَّ | maronita | arabo | maria
+> تُعَظِّمُ نَفْسِي الرَّبَّ، وَتَبْتَهِجُ رُوحِي بِاللهِ مُخَلِّصِي
+> لِأَنَّهُ نَظَرَ إِلَى تَوَاضُعِ أَمَتِهِ
+> فَهَا مُنْذُ الآنَ تُطَوِّبُنِي جَمِيعُ الأَجْيَالِ
+> لِأَنَّ القَدِيرَ صَنَعَ بِي العَظَائِمَ، صَنَعَ بِي العَظَائِمَ
+
+وَاسْمُهُ قُدُّوسٌ، وَرَحْمَتُهُ إِلَى أَجْيَالٍ وَأَجْيَالٍ لِلَّذِينَ يَتَّقُونَهُ
+
+> تُعَظِّمُ نَفْسِي الرَّبَّ، وَتَبْتَهِجُ رُوحِي بِاللهِ مُخَلِّصِي
+> لِأَنَّهُ نَظَرَ إِلَى تَوَاضُعِ أَمَتِهِ
+> فَهَا مُنْذُ الآنَ تُطَوِّبُنِي جَمِيعُ الأَجْيَالِ
+> لِأَنَّ القَدِيرَ صَنَعَ بِي العَظَائِمَ، صَنَعَ بِي العَظَائِمَ
+
+صَنَعَ عِزًّا بِسَاعِدِهِ، وَشَتَّتَ المُتَكَبِّرِينَ بِأَفْكَارِ قُلُوبِهِمْ
+
+> تُعَظِّمُ نَفْسِي الرَّبَّ، وَتَبْتَهِجُ رُوحِي بِاللهِ مُخَلِّصِي
+> لِأَنَّهُ نَظَرَ إِلَى تَوَاضُعِ أَمَتِهِ
+> فَهَا مُنْذُ الآنَ تُطَوِّبُنِي جَمِيعُ الأَجْيَالِ
+> لِأَنَّ القَدِيرَ صَنَعَ بِي العَظَائِمَ، صَنَعَ بِي العَظَائِمَ
+
+أَنْزَلَ المُقْتَدِرِينَ عَنِ الكَرَاسِي، وَرَفَعَ المُتَوَاضِعِينَ
+أَشْبَعَ الجِيَاعَ خَيْرًا، وَالأَغْنِيَاءَ أَرْسَلَهُمْ فَارِغِينَ
+
+> تُعَظِّمُ نَفْسِي الرَّبَّ، وَتَبْتَهِجُ رُوحِي بِاللهِ مُخَلِّصِي
+> لِأَنَّهُ نَظَرَ إِلَى تَوَاضُعِ أَمَتِهِ
+> فَهَا مُنْذُ الآنَ تُطَوِّبُنِي جَمِيعُ الأَجْيَالِ
+> لِأَنَّ القَدِيرَ صَنَعَ بِي العَظَائِمَ، صَنَعَ بِي العَظَائِمَ
+
+--- traduzione
+> L'anima mia magnifica il Signore e il mio spirito esulta in Dio, mio salvatore,
+> perché ha guardato l'umiltà della sua serva.
+> D'ora in poi tutte le generazioni mi chiameranno beata:
+> grandi cose ha fatto in me l'Onnipotente, grandi cose ha fatto in me.
+
+E Santo è il suo nome: di generazione in generazione la sua misericordia per quelli che lo temono.
+
+> L'anima mia magnifica il Signore e il mio spirito esulta in Dio, mio salvatore,
+> perché ha guardato l'umiltà della sua serva.
+> D'ora in poi tutte le generazioni mi chiameranno beata:
+> grandi cose ha fatto in me l'Onnipotente, grandi cose ha fatto in me.
+
+Ha spiegato la potenza del suo braccio, ha disperso i superbi nei pensieri del loro cuore.
+
+> L'anima mia magnifica il Signore e il mio spirito esulta in Dio, mio salvatore,
+> perché ha guardato l'umiltà della sua serva.
+> D'ora in poi tutte le generazioni mi chiameranno beata:
+> grandi cose ha fatto in me l'Onnipotente, grandi cose ha fatto in me.
+
+Ha rovesciato i potenti dai troni, ha innalzato gli umili;
+ha ricolmato di beni gli affamati, ha rimandato i ricchi a mani vuote.
+
+> L'anima mia magnifica il Signore e il mio spirito esulta in Dio, mio salvatore,
+> perché ha guardato l'umiltà della sua serva.
+> D'ora in poi tutte le generazioni mi chiameranno beata:
+> grandi cose ha fatto in me l'Onnipotente, grandi cose ha fatto in me.
+
+=== Il tuo amore, Maria | حُبُّكِ يَا مَرْيَمُ | maronita | arabo | maria
+> حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
+> يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+
+اِبْنُكِ أَوْصَاكِ بِنَا فِي الصَّلِيبْ
+أَعْطَانَا إِيَّاكِ فِي شَخْصِ الحَبِيبْ
+
+> حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
+> يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+
+كَالأُمِّ الحَنُونَةِ بِكِ نَسْتَعِينْ
+أَظْهِرِي المَعُونَةَ مِنْكِ لِلْبَنِينْ
+
+> حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
+> يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+
+نَرْجُوكِ الحِمَايَةَ مِنْ كُلِّ الآفَاتْ
+ضَاعِفِي العِنَايَةَ فِي وَقْتِ المَمَاتْ
+
+> حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
+> يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+
+لَا يَكُنْ يَا مَرْيَمْ حَظُّ العَابِدِينْ
+يَوْمًا فِي جَهَنَّمْ مِثْلَ الكَافِرِينْ
+
+> حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
+> يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+
+مَنْ مِثْلُكِ يَرْحَمْ بَيْنَ الأُمَّهَاتْ؟
+لَا تَنْسَيْنَا مَرْيَمْ فِي وَقْتِ المَمَاتْ
+
+> حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
+> يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+> سَلَامْ سَلَامْ لَكِ يَا مَرْيَمْ
+
+--- traduzione
+> Il tuo amore, Maria, è il nostro più grande desiderio;
+> Madre del Dio glorificato, sii nostra madre.
+> Ave, ave a te, Maria!
+> Ave, ave a te, Maria!
+
+Tuo Figlio sulla croce ci ha affidati a te,
+ci ha donato te nella persona del discepolo amato.
+
+> Il tuo amore, Maria, è il nostro più grande desiderio;
+> Madre del Dio glorificato, sii nostra madre.
+> Ave, ave a te, Maria!
+> Ave, ave a te, Maria!
+
+Come a una madre tenera ricorriamo a te:
+mostra il tuo aiuto ai tuoi figli.
+
+> Il tuo amore, Maria, è il nostro più grande desiderio;
+> Madre del Dio glorificato, sii nostra madre.
+> Ave, ave a te, Maria!
+> Ave, ave a te, Maria!
+
+Ti chiediamo protezione da ogni male;
+raddoppia la tua cura nell'ora della morte.
+
+> Il tuo amore, Maria, è il nostro più grande desiderio;
+> Madre del Dio glorificato, sii nostra madre.
+> Ave, ave a te, Maria!
+> Ave, ave a te, Maria!
+
+Non sia mai, Maria, la sorte di chi adora Dio
+finire all'inferno come chi non crede.
+
+> Il tuo amore, Maria, è il nostro più grande desiderio;
+> Madre del Dio glorificato, sii nostra madre.
+> Ave, ave a te, Maria!
+> Ave, ave a te, Maria!
+
+Chi fra le madri è misericordiosa come te?
+Non dimenticarci, Maria, nell'ora della morte.
+
+> Il tuo amore, Maria, è il nostro più grande desiderio;
+> Madre del Dio glorificato, sii nostra madre.
+> Ave, ave a te, Maria!
+> Ave, ave a te, Maria!
+
+=== Ave a te, Maria | عَلَيْكِ السَّلَامُ | maronita | arabo | maria
+> عَلَيْكِ السَّلَامُ بِلَا مَلَلْ
+> يَا نَجْمَةَ البَحْرِ وَالأَمَلْ
+> يَا وَالِدَةَ رَبِّ الأَزَلْ
+> وَهِيَ بَتُولٌ لَمْ تَزَلْ
+
+بِحَقِّ السَّلَامِ الَّذِي تَلَاهُ
+جِبْرِيلُ مِنْ قِبَلِ الإِلَهْ
+أَعِيدِي سَلَامًا فَقَدْنَاهْ
+بِمَا قَدْ فَعَلْنَا مِنَ الزَّلَلْ
+
+> عَلَيْكِ السَّلَامُ بِلَا مَلَلْ
+> يَا نَجْمَةَ البَحْرِ وَالأَمَلْ
+> يَا وَالِدَةَ رَبِّ الأَزَلْ
+> وَهِيَ بَتُولٌ لَمْ تَزَلْ
+
+أَنْتِ الغَنِيَّةُ فِي النِّعَمْ
+نَحْنُ بَنُوكِ فِي عَدَمْ
+فَرِقِّي لَنَا عِنْدَ النَّدَمْ
+فَمَنْ جَاءَكِ نَالَ الأَمَلْ
+
+> عَلَيْكِ السَّلَامُ بِلَا مَلَلْ
+> يَا نَجْمَةَ البَحْرِ وَالأَمَلْ
+> يَا وَالِدَةَ رَبِّ الأَزَلْ
+> وَهِيَ بَتُولٌ لَمْ تَزَلْ
+
+صِرْتِ مَدَى الدَّهْرِ أُمَّنَا
+وَفَضْلُ حَنَانِكِ عَمَّنَا
+لِذَلِكَ نُلْقِي هَمَّنَا
+عَلَيْكِ فَنُصْبِحُ فِي جَذَلْ
+
+> عَلَيْكِ السَّلَامُ بِلَا مَلَلْ
+> يَا نَجْمَةَ البَحْرِ وَالأَمَلْ
+> يَا وَالِدَةَ رَبِّ الأَزَلْ
+> وَهِيَ بَتُولٌ لَمْ تَزَلْ
+
+فَلَا تَقْطَعِي عَنَّا الهِبَاتْ
+حَالًا وَفِي وَقْتِ المَمَاتْ
+يَا أُمَّ مُعْطِينَا الحَيَاةْ
+بَارِي البَرَايَا مِنَ الأَزَلْ
+
+> عَلَيْكِ السَّلَامُ بِلَا مَلَلْ
+> يَا نَجْمَةَ البَحْرِ وَالأَمَلْ
+> يَا وَالِدَةَ رَبِّ الأَزَلْ
+> وَهِيَ بَتُولٌ لَمْ تَزَلْ
+
+--- traduzione
+> Ave a te, senza stancarci,
+> o stella del mare e della speranza,
+> o Madre del Signore eterno,
+> tu che rimani sempre vergine.
+
+Per il saluto che Gabriele
+ti rivolse da parte di Dio,
+ridonaci la pace che abbiamo perduto
+per i peccati che abbiamo commesso.
+
+> Ave a te, senza stancarci,
+> o stella del mare e della speranza,
+> o Madre del Signore eterno,
+> tu che rimani sempre vergine.
+
+Tu sei ricca di grazie,
+noi, tuoi figli, siamo nella miseria:
+abbi pietà di noi quando ci pentiamo,
+perché chi viene a te ottiene speranza.
+
+> Ave a te, senza stancarci,
+> o stella del mare e della speranza,
+> o Madre del Signore eterno,
+> tu che rimani sempre vergine.
+
+Sei diventata per sempre nostra madre
+e la tua tenerezza ci ha ricolmati;
+per questo gettiamo su di te le nostre pene
+e ritroviamo la gioia.
+
+> Ave a te, senza stancarci,
+> o stella del mare e della speranza,
+> o Madre del Signore eterno,
+> tu che rimani sempre vergine.
+
+Non smettere di donarci le tue grazie,
+ora e nell'ora della morte,
+o Madre di colui che ci dà la vita,
+il Creatore di tutte le cose dall'eternità.
+
+> Ave a te, senza stancarci,
+> o stella del mare e della speranza,
+> o Madre del Signore eterno,
+> tu che rimani sempre vergine.
+
+=== La gloria di Maria | مَجْدُ مَرْيَمَ يَتَعَظَّمُ | maronita | arabo | maria
+> مَجْدُ مَرْيَمْ يَتَعَظَّمْ فِي المَشَارِقِ وَالغُرُوبْ
+> كَرَّمُوهَا، عَظَّمُوهَا، مَلَّكُوهَا فِي القُلُوبْ
+
+قَدْ رَآهَا وَاصْطَفَاهَا رَبُّ كُلِّ العَالَمِينْ
+وَوَقَاهَا مُذْ بَرَاهَا كُلَّ مَحْذُورٍ يَشِينْ
+
+> مَجْدُ مَرْيَمْ يَتَعَظَّمْ فِي المَشَارِقِ وَالغُرُوبْ
+> كَرَّمُوهَا، عَظَّمُوهَا، مَلَّكُوهَا فِي القُلُوبْ
+
+قَدْ تَلَالَتْ وَتَعَالَتْ، مَا لِنُورِهَا غُرُوبْ
+وَهِيَ قَالَتْ حِينَ نَالَتْ: فَلْتُطَوِّبْنِي الشُّعُوبْ
+
+> مَجْدُ مَرْيَمْ يَتَعَظَّمْ فِي المَشَارِقِ وَالغُرُوبْ
+> كَرَّمُوهَا، عَظَّمُوهَا، مَلَّكُوهَا فِي القُلُوبْ
+
+هِيَ رَجَاكُمْ فِي شَقَاكُمْ، فَاسْمَعُوا يَا خَاطِئِينْ
+لَا تَخَافُوا أَنْ تُوَافُوا لِحِمَاهَا طَالِبِينْ
+
+> مَجْدُ مَرْيَمْ يَتَعَظَّمْ فِي المَشَارِقِ وَالغُرُوبْ
+> كَرَّمُوهَا، عَظَّمُوهَا، مَلَّكُوهَا فِي القُلُوبْ
+
+اُذْكُرِينَا وَانْظُرِينَا نَظْرَةَ الأُمِّ الحَنُونْ
+أَسْعِدِينَا، سَاعِدِينَا عِنْدَمَا نَلْقَى المَنُونْ
+
+> مَجْدُ مَرْيَمْ يَتَعَظَّمْ فِي المَشَارِقِ وَالغُرُوبْ
+> كَرَّمُوهَا، عَظَّمُوهَا، مَلَّكُوهَا فِي القُلُوبْ
+
+--- traduzione
+> La gloria di Maria si innalza a oriente e a occidente:
+> l'hanno onorata, esaltata, incoronata regina nei cuori.
+
+Il Signore di tutti i mondi l'ha guardata e l'ha scelta,
+e fin da quando l'ha creata l'ha preservata da ogni macchia.
+
+> La gloria di Maria si innalza a oriente e a occidente:
+> l'hanno onorata, esaltata, incoronata regina nei cuori.
+
+Risplende ed è innalzata, la sua luce non tramonta;
+e quando ricevette la grazia disse: «Mi chiameranno beata tutte le genti».
+
+> La gloria di Maria si innalza a oriente e a occidente:
+> l'hanno onorata, esaltata, incoronata regina nei cuori.
+
+Lei è la vostra speranza nella sventura: ascoltate, peccatori!
+Non temete di accorrere sotto la sua protezione a chiedere aiuto.
+
+> La gloria di Maria si innalza a oriente e a occidente:
+> l'hanno onorata, esaltata, incoronata regina nei cuori.
+
+Ricordati di noi e guardaci con lo sguardo della madre tenera;
+rendici felici e aiutaci quando incontreremo la morte.
+
+> La gloria di Maria si innalza a oriente e a occidente:
+> l'hanno onorata, esaltata, incoronata regina nei cuori.
+
+=== Madre di Dio, Madre della vita | يَا أُمَّ اللهِ أُمَّ الحَيَاةِ | maronita | arabo | maria
+يَا أُمَّ اللهِ، أُمَّ الحَيَاةْ
+كُونِي لَنَا خَيْرَ صَلَاةْ
+عِنْدَ الإِلَهِ تَلْقَى رِضَاهْ
+
+إِنَّ ابْنَكِ فَوْقَ الصَّلِيبْ
+شَامَلَكِ سِرًّا عَجِيبْ
+ضَمِيرَكِ أُمَّ الحَبِيبْ
+
+اُنْشُرِي النُّورْ يَا أُمَّ النُّورْ
+فِي دَرْبِنَا، فِي قَلْبِنَا
+كَيْ نَلْقَى النُّورْ فِي رَبِّنَا
+
+--- traduzione
+O Madre di Dio, Madre della vita,
+sii per noi la preghiera più bella
+presso Dio: tu che trovi il suo favore.
+
+Tuo Figlio sulla croce
+ti ha resa partecipe di un mistero meraviglioso,
+te, Madre del discepolo amato.
+
+Diffondi la luce, o Madre della luce,
+sulla nostra strada, nel nostro cuore,
+perché incontriamo la luce nel nostro Signore.
+
+=== Vergine Maria, più splendente del sole | يَا مَرْيَمُ البِكْرُ | maronita | arabo | maria
+يَا مَرْيَمُ البِكْرُ فُقْتِ الشَّمْسَ وَالقَمَرَا
+وَكُلَّ نَجْمٍ بِأَفْلَاكِ السَّمَاءِ سَرَى
+
+يَا أُمَّ يَسُوعَ يَا أُمِّي وَيَا أَمَلِي
+لَا تُهْمِلِينِي مَتَى عَنِّي الخَطَا صَدَرَا
+
+يَا نَجْمَةَ الصُّبْحِ شِعِّي فِي مَعَابِدِنَا
+وَنَوِّرِي عَقْلَنَا وَالسَّمْعَ وَالبَصَرَا
+
+--- traduzione
+O Vergine Maria, hai superato il sole e la luna
+e ogni stella che corre nelle orbite del cielo.
+
+O Madre di Gesù, madre mia e mia speranza,
+non abbandonarmi quando cado nel peccato.
+
+O stella del mattino, risplendi nelle nostre chiese
+e illumina la nostra mente, l'udito e la vista.
