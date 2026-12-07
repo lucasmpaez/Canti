@@ -629,8 +629,8 @@ function renderInniHome(){
   h+=`<div class="today"><div class="lab"><span>Oggi · ${capI(g)}</span><span class="tar">اليوم · ${GIORNI_AR[g]}</span></div>`+
     oggi.map(([o,oa,c])=>`<div class="trow" data-go="i-${c.id}"><span class="o">${AR()?`<span class="oa1">${oa}</span><br><span class="oi">${o}</span>`:`${o}<br><span class="oa">${oa}</span>`}</span><span class="tt">${esc(iTxt(c))}</span><span class="chev">›</span></div>`).join("")+`</div>`;
   h+=`<div class="list">`+IMENU_HOME.map(k=>iBtn(IMENU[k].title,IMENU[k].hint,"inni-"+k,IMENU[k].ar)).join("")+`</div>`;
-  const christe=fcI(c=>c.name==="CHRISTE CUNCTORUM");const ang=tempoPasq(d)?"regina":"angelus";
-  h+=`<div class="list" style="margin-top:12px">`+[`<div class="item ib2" data-go="s-${ang}"><span class="t">${bi(PR[ang].ar,PR[ang].it)}</span><span class="chev">›</span></div>`,christe?iRow(christe):""].join("")+`</div>`;
+  const christe=fcI(c=>c.name==="CHRISTE CUNCTORUM");
+  if(christe)h+=`<div class="list" style="margin-top:12px">${iRow(christe)}</div>`;
   h+=`<div class="sechead">${bi("أخرى","Altro")}</div><div class="list">`+IMENU_ALTRO.map(k=>iBtn(IMENU[k].title,IMENU[k].hint,"inni-"+k,IMENU[k].ar)).join("")+`</div>`;
   h+=`${AR()?`<div class="ifoot" dir="rtl"><a href="https://drive.google.com/drive/folders/1ak3Kv8y1ltFpNXcO46MDwW5sgQFkRUjz" target="_blank" rel="noopener">التَّسْجِيلَاتُ الصَّوْتِيَّةُ (Google Drive)</a><br>النُّصُوصُ مِنْ كُتَيِّبِ «Inni»</div>`:`<div class="ifoot" dir="ltr"><a href="https://drive.google.com/drive/folders/1ak3Kv8y1ltFpNXcO46MDwW5sgQFkRUjz" target="_blank" rel="noopener">File audio (Google Drive)</a><br>Testi dal libretto «Inni»</div>`}`;
   $("#main").innerHTML=h+backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni");
@@ -854,7 +854,7 @@ function openDownload(){
 function renderSong(s){
   const rtl=s.lang==="ar"||/[\u0600-\u06ff]/.test(s.body||""); const hasCh=/\[[^\]]+\]/.test(s.body||"");
   const sAr=s.lang==="ar"||subOf(s)==="arabi";const tl=k=>sAr?(k==="trad"?(S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"):(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione")):t(k);
-  const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.trad_it)tabs.push(["tradit",S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"]); if(s.translit_ar)tabs.push(["translit",tl("translit")]);
+  const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.trad_it)tabs.push(["tradit",S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"]); if(s.translit_ar)tabs.push(["translit",s.lang==="syr"?(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione"):tl("translit")]);
   if(!tabs.some(x=>x[0]===S.tab))S.tab="text";
   let h=`<div class="song"><h1>${biTitle(s)}</h1>${S.lang==="ar"&&s.author_ar?`<div class="author"><span dir="rtl">${esc(s.author_ar)}</span></div>`:s.author?`<div class="author"><span dir="ltr">${esc(s.author)}</span></div>`:""}<div class="meta"><b>№ ${s.n}</b> · ${esc(secName(s))}${s.lang?" · "+esc(t("langs")[s.lang]||s.lang):""}${s.src==="local"?" · "+t("localOnly"):""}</div>`;
   h+=`<div class="tools">
@@ -866,7 +866,8 @@ function renderSong(s){
   if(tabs.length>1)h+=`<div class="tabs">${tabs.map(([k,l])=>`<button class="chip${S.tab===k?" on":""}" data-tab="${k}">${l}</button>`).join("")}</div>`;
   const nb=s.mom?(rtl?"ar":"it"):"";
   if(S.tab==="text") h+=`<div class="body ${rtl?"rtl":"ltr"}${S.chords?"":" nochords"}">${bodyHTML(s.body,S.transpose,S.chords,nb)}</div>`;
-  if(S.tab==="translit") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.translit_ar,0,false)}</div>`;
+  const latTr=sAr||s.lang==="syr";
+  if(S.tab==="translit") h+=`<div class="body ${latTr?"ltr":"rtl"} nochords">${bodyHTML(s.translit_ar,0,false,s.mom?"it":"")}</div>`;
   if(S.tab==="trad") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.trad_ar,0,false,s.mom?(sAr?"it":"ar"):"")}</div>`;
   if(S.tab==="tradit") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_it,0,false,s.mom?"it":"")}</div>`;
   const su=SUB[subOf(s)];
