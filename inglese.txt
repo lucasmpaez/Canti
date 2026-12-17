@@ -1,0 +1,1830 @@
+# TRADUZIONE INGLESE (English translation)
+#
+# Qui ci sono le traduzioni inglesi dei canti del libro (b1, b2…) e degli
+# inni del libretto «Inni» (c1, c2…). Per ogni canto:  === codice | titolo
+# poi il testo inglese. Negli inni: una strofa per ogni strofa del libretto,
+# separate da una riga vuota (la 1ª strofa inglese va con la 1ª del libretto, ecc.).
+# La traduzione inglese dei canti di canti.txt sta invece in canti.txt (--- english).
+# Si può correggere qui direttamente su GitHub: la app la legge all'avvio.
+
+=== b1 | Adeste fideles
+Come, all you faithful,
+joyful and triumphant,
+come, come to Bethlehem.
+See him who is born,
+the King of the angels:
+
+> Come, let us adore him (3 times),
+> the Lord.
+
+See, leaving their flocks,
+to the lowly cradle
+the shepherds who were called are hastening.
+Let us too
+make haste with joyful steps.
+
+Of the eternal Father
+the eternal splendour
+we shall see veiled in flesh:
+God as an infant,
+wrapped in swaddling clothes.
+
+=== b2 | Adoro te devote
+I devoutly adore you, hidden Godhead,
+truly hidden beneath these appearances:
+to you my whole heart submits,
+for in contemplating you it wholly fails.
+
+Sight, touch and taste are deceived in you,
+but hearing alone is safely believed:
+I believe whatever the Son of God has said;
+nothing is truer than this word of truth.
+
+On the cross only the Godhead was hidden,
+but here the humanity is hidden as well:
+yet believing and confessing both,
+I ask for what the repentant thief asked.
+
+I do not see the wounds, as Thomas did,
+yet I confess you to be my God:
+make me believe in you ever more,
+place my hope in you, and love you.
+
+O memorial of the Lord's death,
+living bread that gives life to man,
+grant my mind to live on you
+and always to savour your sweetness.
+
+Loving pelican, Lord Jesus,
+cleanse me, unclean, with your blood,
+one drop of which can save
+the whole world from all its sin.
+
+Jesus, whom I now behold veiled,
+I pray that what I so thirst for may come to pass:
+that seeing you with your face unveiled,
+I may be blessed with the sight of your glory. Amen.
+
+=== b3 | Attende Domine
+> Hear us, O Lord, and have mercy,
+> for we have sinned against you.
+
+To you, highest King, Redeemer of all,
+we lift up our eyes in weeping:
+hear, O Christ, the prayers of those who implore you.
+
+Right hand of the Father, cornerstone,
+way of salvation, gate of heaven,
+wash away the stains of our sin.
+
+We beseech your majesty, O God:
+with your holy ears hear our sighs,
+graciously pardon our offences.
+
+To you we confess the sins we have committed,
+with contrite heart we lay bare what is hidden:
+may your mercy, O Redeemer, forgive.
+
+Innocent, you were seized and led away without resisting,
+condemned by false witnesses for the sake of the wicked:
+keep safe, O Christ, those whom you have redeemed.
+
+=== b4 | Ave maris stella
+Hail, star of the sea,
+loving Mother of God
+and ever virgin,
+happy gate of heaven!
+
+Receiving that "Ave"
+from the mouth of Gabriel,
+establish us in peace,
+reversing the name of "Eva".
+
+Loose the chains of the guilty,
+bring light to the blind,
+drive away our evils,
+ask for every good thing.
+
+Show yourself to be a Mother:
+may he receive our prayer through you
+who, born for us,
+chose to be your Son.
+
+Virgin beyond compare,
+gentle above all others,
+make us, freed from our sins,
+gentle and chaste.
+
+Grant us a pure life,
+prepare a safe journey,
+so that, seeing Jesus,
+we may rejoice together for ever.
+
+Praise be to God the Father,
+glory to Christ most high,
+and to the Holy Spirit,
+one honour to the Three.
+Amen.
+
+=== b5 | Christe cunctorum
+O Christ, gracious Lord of all things,
+begotten from the mind of the supreme Father,
+look kindly upon the voices of those who pray
+and upon their song.
+
+See, O God, how for the beauty of your temple
+your people, in supplication, make the house resound,
+as the feast to be celebrated
+returns each year.
+
+This house rises duly dedicated to you,
+where the people receive the sacred
+Body from the altar, and drink a draught
+of the blessed Blood.
+
+Here the holy waters wash away
+the sins of the guilty and destroy their wrongs;
+here, by the chrism, the unconquered race
+of Christ's followers is created.
+
+Here health is given to the sick, healing to the weary,
+and light to the blind; here, O Christ,
+you free us from guilt; all fear
+and sorrow are driven away.
+
+Here the plunder of the cruel demon perishes:
+the stubborn monster trembles and, abandoning
+the limbs it held, it flees swiftly
+into distant air.
+
+This place is called the hall of the King,
+the heavenly King, and the shining gate
+of heaven, which receives all
+who seek the homeland of life.
+
+No whirlwind shakes it, no roaming winds
+tear it down, no storms break in;
+pitch-black Tartarus, in its gloomy darkness,
+shudders at this house.
+
+So we ask you in our prayers to grant them
+with serene countenance; guide your servants
+who, with highest love, celebrate
+the joys of your temple.
+
+May no storm of life torment us:
+may our days be glad and our nights peaceful;
+when the world passes away, may none of us
+feel the fire.
+
+May this day, on which you behold
+the temple consecrated to you, grant us
+everlasting joy, and may it flourish
+through long ages of time.
+
+Let the praise of heaven resound to the highest Father,
+let praise tune a sweet hymn to the Son of the Father
+and likewise to the Holy Spirit
+for all ages. Amen.
+
+=== b6 | Crux fidelis
+> Faithful cross, among all trees
+> the one noble tree:
+> no forest brings forth its like
+> in leaf, in flower, in bud.
+> Sweet wood, sweet nails,
+> sweet the weight it bears.
+
+Sing, my tongue, of the glorious
+laurel of the battle,
+and over the trophy of the Cross
+tell of the noble triumph:
+how the Redeemer of the world,
+in being sacrificed, conquered.
+
+See, he languishes, given gall to drink:
+thorn, nails and lance
+have pierced his gentle body;
+water flows forth, and blood:
+earth, sea, stars and world,
+by what a river they are washed!
+
+Bend your branches, lofty tree,
+relax your tense fibres,
+and let that rigidity soften
+which nature gave you,
+and stretch the limbs of the heavenly King
+on a gentle trunk.
+
+You alone were found worthy
+to bear the victim of the world,
+and to prepare a harbour, like an ark,
+for the shipwrecked world:
+you, anointed by the sacred blood
+poured from the body of the Lamb.
+
+Everlasting glory be
+to the blessed Trinity:
+equal to the Father and the Son,
+equal honour to the Paraclete:
+let the whole universe praise
+the name of the One and Three.
+
+=== b7 | Dulcis Christe
+Sweet Christ, O good God,
+O my love, O my life,
+O my salvation, O my glory.
+You are the Creator, you are the Saviour of the world.
+I want you, I seek you,
+I adore you, O sweet love,
+I adore you, O dear Jesus.
+
+=== b8 | Exaudi Domine
+Hear, O Lord, my voice
+with which I have cried to you;
+have mercy on me and hear me.
+My heart has spoken to you, my face has sought you.
+Your face, O Lord, I will seek.
+Do not turn your face away from me.
+Do not turn your servant away in anger.
+
+=== b9 | Gaudete
+> Rejoice, rejoice! Christ is born
+> of the Virgin Mary: rejoice!
+
+The time of grace has come, the time we longed for;
+let us devoutly offer songs of joy.
+
+God has become man, while nature marvels;
+the world has been renewed by Christ who reigns.
+
+So let our assembly now sing in purity:
+let it bless the Lord; salvation to our King.
+
+=== b10 | In cordis jubilo
+A child is born in Bethlehem, alleluia:
+and so Jerusalem rejoices, alleluia, alleluia.
+
+> With jubilant hearts
+> let us adore the newborn Christ
+> with a new song.
+
+The Son took on flesh, alleluia,
+the Most High of God the Father, alleluia, alleluia.
+
+Through Gabriel the messenger, alleluia,
+the Virgin conceived a Son, alleluia, alleluia.
+
+Like a bridegroom from his chamber, alleluia,
+he came forth from his Mother's womb, alleluia, alleluia.
+
+Here he lies in the manger, alleluia,
+he who reigns without end, alleluia, alleluia.
+
+And the Angel to the shepherds, alleluia,
+reveals that he is the Lord, alleluia, alleluia.
+
+Kings come from Sheba, alleluia,
+they offer gold, frankincense and myrrh, alleluia, alleluia.
+
+In this joy of his birth, alleluia,
+let us bless the Lord, alleluia, alleluia.
+
+Praised be the holy Trinity, alleluia,
+let us give thanks to God, alleluia, alleluia.
+
+=== b11 | Isti sunt agni novelli
+> These are the new lambs
+> who have proclaimed, alleluia:
+> they have just come to the springs,
+> they are filled with brightness, alleluia, alleluia.
+
+O Queen, whom divine
+grace chose beforehand,
+whose most holy childbearing
+has renewed all things.
+
+O Mary, loving Mother,
+give us your help,
+so that we may conquer and live
+in the land of the living.
+
+To Christians the bread of life
+is given as food;
+to the sorrowful the blood of Christ is given
+as sweet refreshment.
+
+First of all, by your prayers,
+increase our faith,
+and grant that we may imitate you
+by upright deeds.
+
+Make firm in hope our faltering minds,
+strengthen them with love:
+make us of one heart, drive out our filth,
+pardon our misdeeds.
+
+Good Mother, grant us
+your patronage,
+so that we may reign and praise
+your Son for ever.
+
+=== b12 | Jesu dulcis memoria
+Jesus, sweet the memory of you,
+giving true joys to the heart;
+but sweeter than honey and all things
+is his presence.
+
+Nothing sung is more delightful,
+nothing heard is more pleasing,
+nothing thought is sweeter
+than Jesus, the Son of God.
+
+Jesus, hope of the repentant,
+how kind you are to those who ask!
+How good to those who seek you!
+But what to those who find?
+
+No tongue is able to tell,
+no letter to express:
+only one who has known it can believe
+what it is to love Jesus.
+
+Jesus, be our joy,
+you who will be our reward:
+may our glory be in you
+through all ages for ever. Amen.
+
+=== b13 | Jesu tibi vivo
+Jesus, for you I live;
+Jesus, for you I die.
+Jesus, whether I live or die,
+I am yours.
+
+=== b14 | Non nobis
+Not to us, O Lord, O Lord,
+not to us, O Lord,
+but to your name, to your name give glory.
+
+=== b15 | O filii et filiae
+> Alleluia, alleluia, alleluia!
+
+O sons and daughters,
+the King of heaven, the King of glory,
+has risen from death today, alleluia.
+
+And early on the first day of the week
+to the door of the tomb
+the disciples came, alleluia.
+
+And Mary Magdalene,
+and the mother of James, and Salome
+came to anoint the body, alleluia.
+
+An Angel, seated in white,
+foretold to the women:
+the Lord is in Galilee, alleluia.
+
+On this most holy feast
+let there be praise and jubilation;
+let us bless the Lord, alleluia.
+
+For all these things, let us give
+most humble, devout and due
+thanks to God, alleluia.
+
+=== b16 | O spes mea cara
+O my dear hope, glorious Mary,
+from the bitter valley I implore you.
+Hear me as I pray, console me as I cry,
+strengthen me when I falter, and keep me safe.
+
+Through gentle times and hard ones, towards what will not perish,
+O strong one, O pure one, lead me in my weakness.
+While the storm swells and stirs up wars,
+lead the exile to harbour, O star.
+
+Fair Patroness, in the hour of my passing
+pray, Mother, to your Son for me,
+that freely, my sins forgiven, I may be welcomed
+among the blessed hosts of heaven.
+
+=== b17 | Omni die
+Every day, sing to Mary,
+O my soul, her praises;
+honour her feasts,
+her most glorious deeds.
+
+All beautiful, without the mark
+of any stain,
+make me pure and joyful
+to praise you diligently.
+
+That I may be chaste and modest,
+sweet, gentle, sober,
+devout, upright, prudent,
+knowing nothing of rivalry.
+
+Learned and fortified
+by the words of God,
+God-fearing and adorned
+with holy practices.
+
+Holy Virgin, see how many
+temptations we continually
+endure, and sustain us
+so that we may stand firm.
+
+Be the guardian and helper
+of the Christian people;
+grant us peace, so that troublesome
+times may not disturb us.
+Amen.
+
+=== b18 | Polorum regina
+> Queen of all the heavens, our Queen,
+> morning star, wipe away our sins.
+
+Before giving birth, a virgin with child by God,
+you remained for ever inviolate.
+Morning star, wipe away our sins.
+
+And in giving birth, a virgin made fruitful by God,
+you remained for ever inviolate.
+Morning star, wipe away our sins.
+
+And after giving birth, a virgin mother who had brought forth,
+you remained for ever inviolate.
+Morning star, wipe away our sins.
+
+=== b19 | Prosternimus preces
+We pour out our prayers before your face:
+spare us, O Christ,
+
+> and hear us; have mercy on your people who implore you.
+
+You who, by the triumph of your Cross,
+alone saved the world,
+by your blood
+free us from punishment.
+
+You who, by dying, condemn death,
+and by rising, give life,
+you bear for us
+a punishment you did not owe.
+
+Let us celebrate unharmed
+the days of your Passion,
+so that through them your sweetness
+may comfort us.
+
+Do not let those for whom
+you suffered the cross perish,
+but through the cross lead them
+to everlasting life.
+
+=== b20 | Regina coeli
+Queen of heaven, rejoice, alleluia.
+For he whom you were worthy to bear, alleluia,
+has risen, as he said, alleluia.
+Pray for us to God, alleluia.
+
+=== b21 | Resonet in laudibus
+Let Zion with the faithful
+resound in praises
+with joyful applause.
+He has appeared, the one whom Mary bore.
+
+> Rejoice, rejoice, Christ is born today!
+> Rejoice, rejoice, of the Virgin Mary.
+
+Children, sing together,
+make music to the newborn King,
+say with devout voices:
+He has appeared, the one whom Mary bore.
+
+Zion, praise the Lord,
+the Saviour of mankind,
+the one who washes away sins.
+He has appeared, the one whom Mary bore.
+
+=== b22 | Rorate coeli desuper
+> Drop down dew, you heavens, from above,
+> and let the clouds rain down the Just One.
+
+Be not angry, O Lord,
+remember our iniquity no more:
+see, the city of the Holy One has become a desert,
+Zion has become a desert;
+Jerusalem is desolate,
+the house of your holiness and of your glory,
+where our fathers praised you.
+
+We have sinned,
+and we have become like one who is unclean,
+and we have all fallen like a leaf,
+and our iniquities
+have swept us away like the wind;
+you have hidden your face from us
+and crushed us in the grip of our iniquity.
+
+See, O Lord, the affliction of your people,
+and send the one you are to send;
+send forth the Lamb, the ruler of the earth,
+from the rock of the desert to the mountain of the daughter of Zion,
+that he himself may take away the yoke of our captivity.
+
+Be comforted, be comforted, my people,
+your salvation will come quickly;
+why are you consumed with grief,
+why has sorrow come upon you anew?
+I will save you, do not be afraid;
+for I am the Lord your God,
+the Holy One of Israel, your Redeemer.
+
+=== b23 | Salve Regina
+Hail, holy Queen, Mother of mercy;
+our life, our sweetness and our hope, hail.
+To you we cry, poor banished children of Eve;
+to you we send up our sighs, mourning and weeping
+in this valley of tears.
+Turn then, most gracious advocate,
+your eyes of mercy
+towards us.
+And after this our exile show us
+Jesus, the blessed fruit of your womb.
+O clement, O loving,
+O sweet Virgin Mary.
+
+=== b24 | Ubi caritas et amor
+> Where charity and love are, God is there.
+
+The love of Christ has gathered us into one:
+let us exult and rejoice in him.
+Let us fear and love the living God,
+and let us love one another with a sincere heart.
+
+So when we are gathered together as one,
+let us take care not to be divided in mind.
+Let wicked quarrels cease, let disputes end,
+and in our midst be Christ our God.
+
+And with the blessed may we also see
+your face in glory, O Christ our God:
+a joy that is immense and good,
+for endless ages of ages. Amen.
+
+=== b25 | Altissima luce
+> Most high light, with great splendour,
+> in you, sweet love, we find consolation.
+
+Hail, Queen, loving maiden,
+star of the sea that is never hidden,
+divine light, gracious virtue,
+lovely beauty: you are the likeness of God!
+
+Consecrated temple, adorned vessel,
+announced by Saint Gabriel,
+Christ became flesh in your fair womb,
+a new fruit, with great delight.
+
+Fresh riverbank adorned with flowers,
+you are the sphere of every colour:
+guide the band of us sinners,
+so that I may taste your kindness.
+
+=== b26 | Ave donna santissima
+> Hail, most holy Lady,
+> most mighty Queen.
+
+The heavenly power,
+with grace from on high,
+came down upon you, virginal Virgin,
+most graciously.
+
+Our redemption
+took flesh
+in a holy conception
+from you, most pure Mother.
+
+And through your purity,
+upon the world of sorrow
+came the sun of love,
+O most blessed in heaven.
+
+=== b27 | Da ciel venne messo novello
+> From heaven came a new messenger:
+> it was the angel Gabriel.
+
+In the city of Galilee
+that is called Nazareth,
+there where the Virgin was born and lived,
+she was the bride of Joseph.
+
+The angel was sent by God,
+he began well and he ended well:
+wisely, without fault,
+he announced his message:
+
+"Hail Mary, full of grace,
+God save you, serene star!
+God is with you, and he leads you
+into fair paradise."
+
+=== b28 | Da mi conforto, Dio
+> Give me comfort, God, and gladness,
+> and perfect charity and love.
+
+Give me comfort, God, and ardour,
+bind my heart to charity;
+
+let your love not be denied me,
+let no wicked anger have power in me.
+
+Give me happiness, joy and delight,
+and in my heart give tears of comfort;
+
+that I may sigh and sing and be so wise
+that I do not lose your perfect love.
+
+=== b29 | De la crudel morte del Cristo
+> For the cruel death of Christ
+> let everyone weep bitterly.
+
+When the Judeans seized Christ,
+they surrounded him on every side,
+they bound his hands tight
+like a thief, shamefully.
+
+Thirty pieces of silver was the bargain
+that Judas made, and he was paid:
+better for him never to have been born
+than to have sinned so grievously.
+
+At the pillar he was stripped,
+scourged all over his body,
+covered in blood on every side,
+bitterly, as if he were a deceiver.
+
+All cried out with a loud voice:
+"Let the deceiver die, let him die quickly;
+let him be put on the cross at once,
+so that he does not stir up all the people."
+
+His companions abandoned him,
+they all fled and left him;
+he endured a hard and bitter torment
+in his body, for the people's sake.
+
+Holy Mary was full of sorrow
+when she saw her son on the cross;
+with great grief she wept bitterly,
+saying: "Wretched, weary, sorrowful am I."
+
+=== b30 | Gloria 'n cielo
+> Glory in heaven and peace on earth:
+> our Saviour is born!
+
+Christ is born in glory,
+the high and wondrous God;
+the kind Creator, so longed for,
+has become man.
+
+Let peace on earth be sung,
+and glory in heaven, so desired:
+the consecrated maiden
+has given birth to the Saviour.
+
+=== b31 | Laude novella
+> Let a new song of praise be sung
+> to the high Lady, crowned.
+
+Fresh virgin maiden,
+first flower, new rose,
+the whole world calls upon you;
+in a happy hour you were born.
+
+You are a fountain of springing water,
+Mother of the living God;
+you are the light of the peoples,
+exalted above the angels.
+
+You are the rod, you are the flower,
+you are the moon in splendour;
+we have the will and the heart
+to come to you, adorned one.
+
+You are the ark of humility,
+vessel of all holiness:
+the Godhead came into you;
+you were greeted by an angel.
+
+I pray you, my advocate,
+to set us on the right road:
+let this company of ours
+be always entrusted to you.
+
+=== b32 | Ma vïele
+My fiddle wants to play a fair tune
+of the fair one who, above all, has a fair name,
+in whom God once willed to become man,
+of whom in Paradise
+angels and archangels sing on high.
+
+Gate of heaven, plank and bridge to Paradise,
+source of honey, pool and spring of sweetness:
+defend us from hell, which is so deep —
+whoever doubts it has little sense,
+for hell has neither shore nor bottom!
+
+Sweet Lady, with most true intent
+I place body and soul in your protection;
+pray without delay to your sweet Son
+that he may make us all live
+in the land of the living. (Amen.)
+
+=== b33 | Ognun m'entenda
+> Let everyone hear with devotion
+> the lament that sorrowful Mary made
+> for her son, so tender.
+
+O Jesus Christ, my beautiful son,
+O beautiful Jesus, white and crimson,
+O counsel of your grieving Mother,
+now nailed upon the cross.
+
+=== b34 | Omne homo ad alta voce
+> Let everyone with a loud voice
+> praise the true Cross.
+
+How worthy it is of praise
+the heart cannot conceive,
+the tongue cannot tell:
+the true and holy Cross.
+
+This precious wood
+is for us a sign of power:
+it has confounded the enemy
+by the strength of the Cross.
+
+=== b35 | Troppo perde il tempo
+> Whoever does not truly love you wastes too much time,
+> sweet love, Jesus, above every love.
+
+Love, whoever loves you is not idle,
+so sweet does it seem to taste you;
+but lives all the more full of longing
+to love you more closely;
+for the heart is so joyful because of you:
+whoever has not felt it could not say
+how sweet it is to taste your savour.
+
+A savour that has no likeness:
+alas! my heart tastes you so little;
+nothing else is any consolation to me
+if I had the whole world and did not have you.
+O sweet love, Jesus, in whom I hope,
+hold my heart so that it does not fall away from you,
+but ever more holds fast to your sweetness.
+
+Sweetness that takes the force from every bitterness
+and changes everything into your sweetness:
+the saints know this, who experienced it,
+who died a sweet death in bitterness;
+but they were comforted by the sweet balm
+of you, Jesus, which overcame every harshness,
+so gentle were you in their hearts.
+
+A heart that does not feel you may well be sad,
+Jesus, gladness and joy of the people;
+there can be no solace without Christ;
+wretched me, that I do not love you fervently!
+Whoever could gain every other thing
+and does not have you is a loser in all,
+and without you would live in bitterness.
+
+To serve you, Jesus, my beloved,
+is sweeter than any other delight;
+one who is idle towards you cannot know
+how sweet it is to love you with affection:
+the heart never finds any other rest
+except in you, Jesus, perfect love,
+who are the consoler of your servants.
+
+=== b36 | Tutor dicendo
+Always speaking of him, never silent about him,
+praising him in song.
+
+> Jesus, Jesus,
+> Jesus, sweet to love.
+
+I always wait for him, rejoicing in my heart;
+he makes me glad.
+
+I cannot hold back from my great support,
+and I want only to call on him.
+
+I want my sweet life to tell me
+how he will save me.
+
+Beloved love, you are the life of my heart:
+now let me find you!
+
+Draw me to you from this great torment,
+for I live in sorrow!
+
+Let me not lose you through my failing,
+through false temptation.
+
+I live in fear for you, my sweetness:
+how can I do otherwise?
+
+You are my air, I am your creature:
+do not abandon me!
+
+I will have neither poverty nor want,
+and I want to stay with you!
+
+=== b37 | Venite a laudare
+> Come and praise,
+> come and sing for love
+> of the loving Virgin Mary!
+
+Glorious and blessed Mary,
+may you always be greatly praised:
+we pray you to be our advocate
+with your Son, O loving Virgin!
+
+Called upon by all peoples,
+for you this song of praise is sung:
+you are our beloved Mother,
+the most faithful there could ever be.
+
+=== b38 | Voi ch'amate lo Criatore
+> You who love the Creator,
+> consider my sorrow.
+
+For I am Mary, with a sorrowful heart,
+who had Christ for my son:
+my hope and my sweet treasure
+was crucified for sinners.
+
+Beautiful and tender head,
+how I see you bowed down;
+your hair matted with blood
+that streams down to your beard.
+
+Beautiful and tender mouth,
+how I see you closed tight;
+you were given gall and vinegar to drink;
+sad and sorrowful am I within my heart.
+
+=== c1 | L'aurora risplende di luce
+The dawn is radiant with light,
+the sky is clothed in songs,
+the earth joyfully sings its praise
+to Christ, risen from the dead.
+
+Life has destroyed death,
+Love has washed away sin;
+and Christ, splendour of glory,
+illumines our morning.
+
+The night is now wholly past;
+in the new brightness of day,
+with souls full of joy,
+in him we find ourselves brothers.
+
+To us, as once to Magdalene,
+may the risen Christ reveal himself;
+may he meet us and call us by name,
+he who was dead and is alive.
+
+May he return to walk our road,
+and may his Word set us on fire:
+once more, in the broken Bread,
+we shall see his risen face.
+
+To our gathering, of one heart,
+may a new Guest be added:
+may he strengthen our feeble faith
+by showing his glorious wounds.
+
+In this Easter gladness,
+made innocent once again,
+let us sing praise to Christ,
+to the Father and to the Holy Spirit. Amen.
+
+=== c2 | O Trinità infinita
+O infinite Trinity,
+we sing your glory this evening,
+for in Christ you have made us children
+and our hearts are your dwelling place.
+
+Eternal beyond time,
+source of the life that does not die,
+to you creation returns
+in the unceasing flow of Love.
+
+We sing to you, O Immense One,
+in this brief sabbath of time
+that announces the great day without evening
+when we shall see you, living light.
+
+To you be our praise,
+O most sweet and blessed Trinity,
+who ever flow out and ever flow back
+into the quiet sea of your own love. Amen.
+
+=== c3 | Nel primo chiarore del giorno
+In the first glimmer of day,
+clothed in light and silence,
+things awaken from the dark
+as they did at the beginning of the world.
+
+And we who kept watch through the night,
+attentive to the faith of the world,
+reaching out to Christ's return,
+now look towards the light.
+
+O Christ, splendour of the Father,
+most living divine light,
+in you we clothe ourselves with hope,
+we live in joy and love.
+
+Let us sing praise to the Father,
+to the Son, who is light from light,
+and glory to the Holy Spirit,
+who reigns for ever. Amen.
+
+=== c4 | Fu luce la prima parola
+Light was the first word,
+O supreme and sublime Maker,
+and with the light came creation,
+and the course of time began.
+
+To the first gleams of dawn
+the brightness of evening replies;
+and the sky, which you paint with fire,
+proclaims your great glory.
+
+A new longing for life
+swells within all things;
+they rise up seeking the sun
+and then rest in peace.
+
+The truest peace for us
+is only in Christ, your Son,
+who, lifted up high from the earth,
+draws all things to himself.
+
+Eternal shepherd of mankind,
+he guides our steps with sureness,
+in the darkness that hangs over the world,
+to the true pastures of life.
+
+With sincere songs and new hymns,
+for ever glory be to you, Father,
+to the Son whom you have given us,
+and glory to the Holy Spirit. Amen.
+
+=== c5 | Eterno creatore del mondo
+Eternal Creator of the world,
+you alternate night and day,
+and you give man rest
+in the slow changing of the seasons.
+
+The night is almost past,
+silence enfolds all things:
+we rise to sing your praises,
+watchful, we keep vigil in prayer.
+
+These are the heaviest hours:
+may those who suffer find hope again,
+may every evil, every fault be cleansed,
+may the light make us purer.
+
+May the waiting find us brothers,
+united and redeemed by Christ;
+may faith make us stronger
+and hope sing in our hearts.
+
+Let us sing praise to the Father,
+to the Son, who is Light from Light,
+and praise to the Holy Spirit,
+the eternal source of life. Amen.
+
+=== c6 | Dio che di chiara luce
+God, who with clear light
+weave the fabric of the day,
+receive our song
+in the quiet of evening.
+
+See, the sun disappears
+at the far horizon;
+shadow and silence descend
+upon human labours.
+
+Let not the mind grow dim
+in the night of evil,
+but let it serenely reflect
+your face of light.
+
+Let our voice proclaim you,
+let our heart sing to you,
+O God, one and three,
+let our spirit adore you. Amen.
+
+=== c7 | Immersi nel grande mistero
+Immersed in the great mystery
+that gives life to all creation,
+we sing, as the day is born,
+the immense splendour of the Father.
+
+May the light that already transfigures
+the dull darkness of evil
+awaken in us the hope
+of the day of immortal light.
+
+The light clothes all things
+and reveals the life being born,
+the seal of eternal victory
+in Christ, risen from death.
+
+To you, O God, giver of light,
+to the Son, who is light from light,
+be praise, and to the Holy Spirit
+who kindles life with light. Amen.
+
+=== c8 | Veni, Sancte Spíritus
+Come, Holy Spirit,
+and send from heaven
+the ray of your light.
+
+Come, father of the poor,
+come, giver of gifts,
+come, light of hearts.
+
+Best of comforters,
+sweet guest of the soul,
+sweet refreshment.
+
+In labour, rest,
+in heat, coolness,
+in weeping, solace.
+
+O most blessed light,
+fill the inmost hearts
+of your faithful.
+
+Without your divine power
+there is nothing in man,
+nothing that is without harm.
+
+Wash what is soiled,
+water what is dry,
+heal what is wounded.
+
+Bend what is rigid,
+warm what is cold,
+guide what has gone astray.
+
+Give to your faithful,
+who trust in you,
+the sevenfold sacred gift.
+
+Give the reward of virtue,
+give the end of salvation,
+give everlasting joy. Amen.
+
+=== c9 | Prima che sorga l'alba
+Before the dawn rises
+we keep watch in waiting;
+creation is silent, and in silence
+the mystery sings.
+
+Our gaze seeks
+a Face in the night;
+in our hearts our desire
+rises purer towards God.
+
+And while, lightly, the shadow
+gives way to the rising brightness,
+the hope blossoms
+of the Day that does not die.
+
+Soon the dawn in the sky
+will flood us with light;
+may your mercy,
+O Father, give us life.
+
+And may this new day,
+which the dawn opens for us,
+spread throughout the world
+the kingdom of your Son.
+
+To you, O holy Father,
+to your only Word,
+to the infinite Love,
+be praise at all times. Amen.
+
+=== c10 | Iesu, dulcis memoria
+Jesus, sweet the memory of you,
+giving true joys to the heart;
+but sweeter than honey and all things
+is his presence.
+
+Nothing sung is more delightful,
+nothing heard is more pleasing,
+nothing thought is sweeter
+than Jesus, the Son of God.
+
+Jesus, hope of the repentant,
+how kind you are to those who ask!
+How good to those who seek you!
+But what to those who find?
+
+No tongue is able to tell,
+no letter to express:
+only one who has known it can believe
+what it is to love Jesus.
+
+Jesus, be our joy,
+you who will be our reward:
+may our glory be in you
+through all ages for ever. Amen.
+
+=== c11 | O Cristo, splendore divino
+O Christ, divine splendour,
+you wrap in gifts of light
+the world awakening to life,
+lifting it up as an offering to the Father.
+
+May the grace of this morning
+turn the earth into an altar,
+and all the work of man
+become an oblation of praise.
+
+Soon we shall be filled
+by your life-giving sacrament,
+which melts our lives together
+in the mystical Body, your Church.
+
+Before your face of light
+direct the flowing of time,
+and to the day that knows no sunset
+lead your people, O Christ.
+
+To you, true Light of the world,
+to the Father, source of Light,
+to the Fire, which is the light of Love,
+be glory this morning. Amen.
+
+=== c12 | Ti adoro, Redentore
+I adore you, Redeemer,
+crowned with thorns,
+for every sinner
+condemned to death.
+
+I adore you, good Jesus,
+mocked and struck;
+you give your forgiveness
+to those who scourged you.
+
+I adore you, loving Jesus,
+sacrificed on the cross:
+I ponder in my heart
+that you have loved me so much. Amen.
+
+=== c13 | Ave, maris stella
+Hail, star of the sea,
+loving Mother of God
+and ever virgin,
+happy gate of heaven!
+
+Receiving that "Ave"
+from the mouth of Gabriel,
+establish us in peace,
+reversing the name of "Eva".
+
+Loose the chains of the guilty,
+bring light to the blind,
+drive away our evils,
+ask for every good thing.
+
+Show yourself to be a Mother:
+may he receive our prayer through you
+who, born for us,
+chose to be your Son.
+
+Virgin beyond compare,
+gentle above all others,
+make us, freed from our sins,
+gentle and chaste.
+
+Grant us a pure life,
+prepare a safe journey,
+so that, seeing Jesus,
+we may rejoice together for ever.
+
+Praise be to God the Father,
+glory to Christ most high,
+and to the Holy Spirit,
+one honour to the Three. Amen.
+
+=== c14 | O Creatore altissimo
+O most high Creator,
+who rule the universe,
+lavishing light by day,
+and peaceful sleep by night.
+
+Renew our strength,
+grown weak with toil;
+give relief to the soul
+worn down by sorrow.
+
+The evening of the day has come
+and the darkness is falling;
+mindful of your favours,
+we raise a song to you.
+
+May the soul be watchful,
+may our sins be scattered;
+may pure and living faith
+temper the fire of dreams.
+
+We pray to the only Son,
+to the Father and the Holy Spirit:
+O Trinity, keep watch
+over the children who hope in you. Amen.
+
+=== c15 | Eterno Dio immutabile
+Eternal, unchanging God,
+in you is the source of being;
+in your unmoving peace
+you mark the turning of the times.
+
+Give us the true light,
+watch over our lives;
+and in the shining sunset
+may our hearts be immersed in you.
+
+Let us give glory with one voice
+to the Father and to the Only-begotten,
+and glory to the Holy Spirit,
+for ever and ever. Amen.
+
+=== c16 | Omni die
+Every day, sing to Mary,
+O my soul, her praises;
+honour her feasts,
+her most glorious deeds.
+
+All beautiful, without the mark
+of any stain,
+make me pure and joyful
+to praise you diligently.
+
+That I may be chaste and modest,
+sweet, gentle, sober,
+devout, upright, prudent,
+knowing nothing of rivalry.
+
+Learned and fortified
+by the words of God,
+God-fearing and adorned
+with holy practices.
+
+Holy Virgin, see how many
+temptations we continually
+endure, and sustain us
+so that we may stand firm.
+
+Be the guardian and helper
+of the Christian people;
+grant us peace, so that troublesome
+times may not disturb us. Amen.
+
+=== c17 | Del giorno giunti al termine
+Having come to the end of the day,
+O creator of all beings,
+illumine our waiting,
+reveal to us the eternal light.
+
+May your most sweet mercy
+watch over our sleep;
+from the evil that allures us
+set our tired body free.
+
+Almighty One, hear us:
+Christ pleads with you for us,
+he who reigns for ever
+with you and the Holy Spirit. Amen.
+
+=== c18 | O spes mea cara
+O my dear hope, glorious Mary,
+from the bitter valley I implore you.
+Hear me as I pray, console me as I cry,
+strengthen me when I falter, and keep me safe.
+
+Through gentle times and hard ones, towards what will not perish,
+O strong one, O pure one, lead me in my weakness.
+While the storm swells and stirs up wars,
+lead the exile to harbour, O star.
+
+Fair Patroness, in the hour of my passing
+pray, Mother, to your Son for me,
+that freely, my sins forgiven, I may be welcomed
+among the blessed hosts of heaven.
+
+=== c19 | Innalzate nei cieli lo sguardo
+Lift up your eyes to the heavens,
+the salvation of God is near;
+awaken the expectation in your hearts
+to welcome the King of glory.
+
+From the house of David will arise
+the Messiah whom all have called upon;
+he will take a body from a Virgin
+by the power of the Holy Spirit.
+
+Come, O King, messenger of peace,
+bring the smile of God to the world!
+No man has ever seen his face:
+only you can reveal the mystery to us.
+
+Now visit us in faith,
+to give us the life of God:
+you offer us your Body and your Blood
+for the salvation of our sin.
+
+We believe that on the last day
+you will return in power and splendour
+to reward the chosen for ever
+and to punish the wicked with fire.
+
+Grant that then we may look serenely
+upon your face radiant with glory,
+to follow you on high where you reign
+with the Father and the Holy Spirit. Amen.
+
+=== c20 | Raggiante fra tenebre dense
+Radiant amid thick darkness,
+Jesus, the true light, comes among us;
+the nations will walk in his brightness,
+they will turn to him with love.
+
+Let us prepare the way for him,
+we will exult before our God,
+who comes to us as a spring of salvation,
+who comes to us with justice and love.
+
+He came to redeem mankind,
+he draws man to himself with humility and gentleness;
+he shows his faithfulness and grace,
+he will be present in our midst for ever.
+
+To the poor he brings the good news:
+they will be first in the kingdom of heaven;
+they will be called the people of God,
+he will make an everlasting covenant with them.
+
+One day the waiting will end:
+there will be new heavens and a new earth!
+The Lord says: "See, I am coming soon!"
+The bride says: "Yes, come, Lord!" Amen.
+
+=== c21 | Sole che t'alzi
+Sun rising in the shadow of death,
+today you shine high over creation
+and make the original divine image
+shine on all our faces.
+
+Eternal Word, reflecting the Father,
+you are the new man in holy flesh,
+the fulfilment of ancient promises,
+the joy and salvation of the earth.
+
+Gentle Lamb born of Mary,
+in you creation is set free:
+heaven has made peace with earth
+and the universe sings your glory.
+
+Through you, marked with an eternal seal,
+we are now reborn to new life,
+and in the joy of being made children
+we can call God by the name "Father".
+
+Emmanuel, sweet God close to us,
+who pitched your tent among us,
+in you, who are the "yes" without reserve,
+we answer God with our "Amen".
+
+=== c22 | Per Te solo è chiara la notte
+For you alone the night is bright
+and the darkness is like light,
+begotten from the bosom of the Father
+in the eternal splendour of heaven.
+
+O mighty Word of God,
+time is yours, you fill all space,
+through you the world was created,
+you are the alpha and omega of all.
+
+Great, ineffable mystery!
+Let heaven sing and earth exult:
+today you are born of an untouched virgin,
+clothed in mortal flesh.
+
+Like a poor man you come among us
+and announce to us the kingdom of heaven;
+you give the world the life of God,
+you redeem us at the price of your blood.
+
+Blessed for ever be the earth!
+Like dew, forgiveness has come down,
+a new love is poured out upon us:
+let us adore the Mystery in silence!
+
+Through the Son whom you have given us
+in the Spirit, source of life,
+to you, Father, be glory in heaven,
+and peace to men on earth. Amen.
+
+=== c23 | Sempre cantiamo
+We always sing, as the day blossoms anew,
+your praises, almighty God;
+you are the source of goodness, the highest good,
+and merciful in forgiveness.
+
+With open hearts full of trust
+we bow down before you, Lord:
+then humility becomes light
+and opens to us the way to the Truth.
+
+In our nothingness we hope in you alone,
+in you life is found in its fullness:
+you give it to us for ever in your Son,
+who in his great love was sacrificed.
+
+All things will blossom again in him
+on the day of light and glory;
+that day will come, we will celebrate it,
+then we will sing a new song.
+
+O Trinity, in joy we adore you;
+O unfailing and eternal Light,
+with forgiveness give us new life,
+and we will sing your praises for ever. Amen.
+
+=== c24 | Liberati dal giogo del male
+Set free from the yoke of evil,
+baptized in the deep water,
+we reach the land of testing
+where hearts will be made pure.
+
+You brought us out of the land of Egypt,
+and you walk with us in the desert
+to lead us to the holy mountain
+on which the Cross is raised.
+
+You are the water that springs from the rock,
+you are the manna that satisfies hunger,
+you are the cloud that guides the way,
+and you are the law that enlightens hearts.
+
+On you, the rock that rises among us,
+we will find defence and support;
+and we will drink from the spring of life
+that washes us from our sins.
+
+You guide us in the new Exodus
+to the deep joy of Easter:
+passing from death to life,
+we will reach the promised land. Amen.
+
+=== c25 | O notte luminosa
+O night more luminous than the sun,
+O night more shining than light,
+Easter night so long awaited,
+wedding night of the Church and Christ.
+
+You strip the enemy already defeated,
+you shatter the chains of death,
+you regenerate new lives in the font,
+in you the mystery of Love bursts forth.
+
+The Light that in you scatters the darkness
+comes before the origin of the ages;
+it makes all things transparent,
+and renews the whole universe in itself.
+
+Christ, our Passover, has been sacrificed,
+and from his Body, the true paradise,
+the river of Life has sprung forth
+that washes the whole world from its guilt.
+
+Now man, ransomed from sin,
+sings a new song to his Lord;
+and he comes to the table of the Lamb,
+his robes girded, ready for heaven. Amen.
+
+=== c26 | Dal sangue dell'Agnello
+Ransomed by the blood of the Lamb,
+our robes made pure in him,
+saved and made new by love,
+to you, Christ the Lord, we give praise.
+
+With you we have gone up on the Cross,
+with you, in your death, we were baptized;
+in you, O Christ, we are now risen
+and in the bosom of the Father we find life again.
+
+O Christ, your life is an immense spring
+of joy that wells up eternally:
+endless splendour, in you is immersed
+the human littleness of the redeemed.
+
+Our day flows on, declining:
+stay with us, Lord, this evening,
+and may the certainty of our faith
+light up the night that draws near.
+
+Grant that our death may be swallowed up
+by the glorious light of Easter,
+and, having now died your own death,
+may we live in you, who are our life.
+
+O Father of goodness, we ask this of you
+through your Son, who is risen,
+and through the eternal Love that guides us
+towards the sweet light of your face. Amen.
+
+=== c27 | Benedictus
+See, I am with you always,
+to the end of the world.
+Alleluia.
+
+Blessed be the Lord, the God of Israel, who has visited and redeemed his people.
+For us he has raised up a mighty saviour in the house of David his servant,
+as he spoke long ago through the mouth of his holy prophets.
+
+Salvation from our enemies
+and from the hand of all who hate us,
+to show mercy to our fathers
+and to remember his holy covenant.
+
+The oath he swore to Abraham our father, to grant that we, without fear, set free from the hand of our enemies, might serve him in holiness and righteousness before him all our days.
+
+And you, child, will be called
+prophet of the Most High:
+you will go before the Lord
+to prepare his ways.
+
+To make known salvation to his people
+through the forgiveness of their sins,
+by the tender mercy of our God, in which he will visit us,
+the Dawn from on high.
+
+To shine on those who sit in darkness
+and in the shadow of death,
+to guide our feet
+into the way of peace.
+
+Glory be to the Father, to the Son,
+to the Holy Spirit:
+to the one who was, who is and will be
+the Lord for ever.
+
+=== c28 | Magnificat
+You are the light that is never put out,
+dwelling of the One who has no roof,
+Mother and Virgin.
+
+My soul magnifies the Lord and my spirit rejoices in God my Saviour,
+for he has looked on the lowliness of his handmaid,
+and now all the ages will call me blessed;
+
+for the Mighty One has done great things for me,
+and holy is his name;
+and his love is from age to age
+on those who fear him.
+
+He works power with his arm,
+he scatters the proud in the purpose of their hearts;
+he casts down the mighty from their thrones
+and lifts up the lowly;
+
+the hungry he fills with good things,
+and the rich he sends away empty;
+he lifts up Israel, his servant,
+remembering his love.
+
+So he spoke to our fathers,
+to Abraham and his descendants, for ever.
+
+Glory be to the Father almighty,
+to the Son, and to the Holy Spirit. Amen.
+
+=== c29 | Christe cunctorum
+O Christ, gracious Lord of all things,
+begotten from the mind of the supreme Father,
+look kindly upon the voices of those who pray
+and upon their song.
+
+See, O God, how for the beauty of your temple
+your people, in supplication, make the house resound,
+as the feast to be celebrated
+returns each year.
+
+This house rises duly dedicated to you,
+where the people receive the sacred
+Body from the altar, and drink a draught
+of the blessed Blood.
+
+Here the holy waters wash away
+the sins of the guilty and destroy their wrongs;
+here, by the chrism, the unconquered race
+of Christ's followers is created.
+
+Here health is given to the sick, healing to the weary,
+and light to the blind; here, O Christ,
+you free us from guilt; all fear
+and sorrow are driven away.
+
+Here the plunder of the cruel demon perishes:
+the stubborn monster trembles and, abandoning
+the limbs it held, it flees swiftly
+into distant air.
+
+This place is called the hall of the King,
+the heavenly King, and the shining gate
+of heaven, which receives all
+who seek the homeland of life.
+
+No whirlwind shakes it, no roaming winds
+tear it down, no storms break in;
+pitch-black Tartarus, in its gloomy darkness,
+shudders at this house.
+
+So we ask you in our prayers to grant them
+with serene countenance; guide your servants
+who, with highest love, celebrate
+the joys of your temple.
+
+May no storm of life torment us:
+may our days be glad and our nights peaceful;
+when the world passes away, may none of us
+feel the fire.
+
+May this day, on which you behold
+the temple consecrated to you, grant us
+everlasting joy, and may it flourish
+through long ages of time.
+
+Let the praise of heaven resound to the highest Father,
+let praise tune a sweet hymn to the Son of the Father
+and likewise to the Holy Spirit
+for all ages. Amen.
+
+=== c30 | Nati dalla luce
+Born of the light, children of the day,
+we go towards the Lord of the morning;
+his brightness scatters the darkness
+and fills our hearts with gladness.
+
+May our God, Father of life,
+take the darkness from our eyes,
+and reveal to us, at last, what glory
+he gives us in his only-begotten Son.
+
+It is the song of love and joy
+that began in the bosom of the Father,
+and that Jesus Christ, entering the world,
+raises in the name of every creature.
+
+And for us may this song be transformed
+into the Light that illumines creation,
+into the Water that gives birth to life,
+into the Bread that gives new strength.
+
+Honour and glory to God, the Father, for ever,
+through his Son, Jesus Christ,
+and to the Spirit, gift of light,
+who lives for ever and ever.
+Amen.
+
+=== c31 | Acqua di fonte cristallina
+Water from a crystal-clear, pure spring,
+you are innocence and whiteness, O Mother;
+fertile ground, wholly open to the sun,
+the gaze of the Lord rests upon you.
+
+To the greeting the angel brought
+you believed with humility and faith;
+and, the time of waiting now fulfilled,
+untouched virgin, you conceived the Son.
+
+And you hold enclosed within your womb
+the very Immense One who spreads out the heavens,
+to whom the stars answer by name,
+and who weighs the universe in his hand.
+
+In him you are mother of all the living;
+the Church turns towards you,
+and in your love, in your obedience,
+it finds the path to return to God.
+
+The Son is present among us for ever
+and is the bridge between time and eternity.
+Through him be glory to the Father in heaven,
+in the Holy Spirit, source of life. Amen.
+
+=== c32 | Tu nuda radice divelta
+You, bare root torn up
+from the dry, scorched soil,
+show us your face, disfigured
+by long suffering for love.
+
+You alone, O Holy One who suffer,
+take upon yourself our pain
+and make it now, in you,
+fruitful in glory for ever.
+
+From the stony heart of man
+may a spring of tears gush forth:
+may it wash away his secret sins,
+may it make him capable of love.
+
+O Christ, our brother who suffers,
+receive the everlasting praise
+of those who in you can now say
+"Father" to the Holy of Holies. Amen.
+
+=== c33 | Signore, trino ed unico
+Lord, three and one,
+with your shining light,
+as the shadows fall,
+enlighten our minds.
+
+The stars in the sky announce
+that the day has reached its evening.
+Christ shines and frees
+all men from evil.
+
+Filled with the Holy Spirit,
+our hearts then exult
+and, in love, are reborn
+to life, by your grace.
+
+Our voices express,
+in a sweet and joyful song,
+gratitude and jubilation
+for your wonderful gifts.
+
+To you, Jesus, be glory,
+splendour in the darkness,
+to the Father and the Paraclete,
+for endless ages. Amen.
+
+=== c34 | Signor, forza degli esseri
+Lord, strength of all beings,
+who alone remain unchanging,
+and with the light determine
+the turning of the day.
+
+Grant to our evening
+light without limit;
+as the reward of a holy death
+may eternal glory await us.
+
+Jesus pleads with you for us:
+hear us, O most loving One,
+who reign for ever
+with him and the Holy Spirit. Amen.
+
+=== c35 | Risplenda nella notte
+Let a great light shine in the night,
+let the dew come down upon the desert,
+let the withered stump put forth shoots,
+and let the earth bud forth the Saviour.
+
+Exult with gladness, you who weep,
+for your God is about to come to meet you;
+a cry rings out loud in the desert:
+"Prepare the way for the God who comes."
+
+The long desire of the nations
+will be answered by a God made a child,
+and from the womb of a woman will be born
+the One who holds up the whole universe.
+
+The whole world is watchful, waiting
+for the shadow of night to thin;
+lift up your heads and behold:
+on the horizon Christ is already rising.
+
+To him, the true sun of justice,
+let us sing in the advent of life,
+longing for the final return
+that will consume us all in Love. Amen.
