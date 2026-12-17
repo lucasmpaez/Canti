@@ -27,6 +27,7 @@
 # Opcional, después del texto:
 #   --- traduzione     (la traducción de la letra al árabe, estrofa por estrofa)
 #   --- pronuncia      (la pronunciación escrita en letras árabes)
+#   --- english        (la traducción al inglés; no hace falta en los cantos en inglés)
 #   --- spiegazione    (1ª línea: el autor en letras latinas | el autor en árabe
 #                       → aparece bajo el título; después, una explicación breve en árabe)
 #
@@ -132,6 +133,50 @@ Que el río está bravo y estoy cansado para volver
 
 --- spiegazione
 Jorge Fandermole · 2002 | خُورْخِي فَانْدِرْمُولِي · ٢٠٠٢
+
+--- english
+I come from the wild shore of the muddy water and the current
+that flows down, beautiful, through its clay-dark depths.
+I am a serious countryman, one of the people of the Valerio backwater,
+where the sky takes flight above the Paraná.
+
+I have the colour of the river, and in my song I keep its very voice:
+the gentle water and its soft dance within my heart.
+But at times it grows dark and turbulent in its blind depths
+and becomes a gleam on this fisherman's knife.
+
+> Christ of the nets,
+> do not abandon us,
+> and on our fishing lines
+> leave us your gifts.
+
+> Don't think that you have lost us: it is poverty that makes us sad,
+> the blood grows tense and you think of nothing but dying.
+> Water of the old river, carry this song far away, quickly,
+> for day is breaking and we go fishing to live.
+
+I keep my shadow watchful on the scales of the open water
+and in the dizzying stillness of the fishing line
+I dream that I lift the prow and climb to the moon in my canoe,
+and there I rest, my own skin become a quiet backwater.
+
+Comfort of my sorrows, oh Christ of the fishermen,
+tell my beloved, who is waiting for me full of grief,
+that I am thinking of her as I wade among the stars,
+that the river is wild and I am too tired to return.
+
+> Christ of the nets,
+> do not abandon us,
+> and on our fishing lines
+> leave us your gifts.
+
+> Don't think that you have lost us: it is poverty that makes us sad,
+> the blood grows tense and you think of nothing but dying.
+> Water of the old river, carry this song far away, quickly,
+> for day is breaking and we go fishing to live.
+
+> Water of the old river, carry this song far away, quickly,
+> for day is breaking and we go fishing to live.
 
 === A new creation | خَلْقٌ جَدِيدٌ | altre | inglese
 What can I call my home?
@@ -272,6 +317,19 @@ La la...
 Adriana Mascagni | أَدْرِيَانَا مَاسْكَانْيِي
 تَرْنِيمَةٌ مِنْ تَأْلِيفِ أَدْرِيَانَا مَاسْكَانْي، تُعَبِّرُ عَنِ الرَّغْبَةِ فِي لِقَاءِ اللهِ مَعَ بِدَايَةِ كُلِّ يَوْمٍ، وَعَنِ الِاسْتِعْدَادِ لِأَنْ يُشَكِّلَ اللهُ حَيَاتَنَا كَالطِّينِ بَيْنَ يَدَيْهِ.
 
+--- english
+In the morning, Lord, in the morning
+my jar is empty at the spring,
+and in the air that trembles and shines
+I know you can make me great, Lord.
+La la...
+
+And the hours of the day, in the morning,
+are soft clay for your glory.
+My desire has a single riverbed:
+that I may see you, and this is the morning.
+La la...
+
 === Alecrim | إِكْلِيلُ الجَبَلِ | altre | portoghese
 Alecrim, alecrim dourado
 que nasceu no campo sem ser semeado.
@@ -289,6 +347,13 @@ que a flor do campo é o alecrim.
 --- spiegazione
 Canto popolare brasiliano | أُغْنِيَةٌ شَعْبِيَّةٌ بَرَازِيلِيَّةٌ
 أُغْنِيَةٌ شَعْبِيَّةٌ بَرَازِيلِيَّةٌ بِاللُّغَةِ البُرْتُغَالِيَّةِ، تَتَغَنَّى بِإِكْلِيلِ الجَبَلِ الَّذِي يَنْبُتُ وَحْدَهُ فِي الحُقُولِ، وَتَرْبِطُ جَمَالَهُ بِالحُبِّ.
+
+--- english
+Rosemary, golden rosemary,
+that grew in the field without being sown.
+
+Oh, my love, oh my love, who told me so:
+that the flower of the field is the rosemary.
 
 === Amare ancora | أَنْ نُحِبَّ مِنْ جَدِيدٍ | italiano | italiano
 Ma che amarezza, amore mio,
@@ -331,6 +396,25 @@ e liberato!
 --- spiegazione
 Claudio Chieffo / Mauro Neri | كْلَاوْدِيُو كْيِيفُّو / مَاوْرُو نِيرِي
 تُعَبِّرُ هَذِهِ التَّرْنِيمَةُ عَنْ مَرَارَةِ الإِنْسَانِ حِينَ يَنْظُرُ إِلَى الحَيَاةِ بِمَقَايِيسِهِ الخَاصَّةِ وَيَخَافُ أَنْ يَفْقِدَ شَيْئًا، وَتَدْعُوهُ إِلَى أَنْ يَسْتَعِيدَ بَسَاطَةَ الطُّفُولَةِ وَيَتَذَكَّرَ أَنَّ كُلَّ شَيْءٍ عَطِيَّةٌ جَدِيدَةٌ وَحُرَّةٌ.
+
+--- english
+What bitterness, my love,
+to see things the way I see them,
+and to have even forgotten
+that I was not born the way I want,
+the way I want.
+
+What a disappointment, poor love,
+to live life with this heart,
+not wanting to lose anything,
+and to love still, like other people,
+like other people.
+It would be enough just to become
+children again and remember...
+
+And remember that everything is given,
+that everything is new and set free,
+and set free!
 
 === Amazing grace | نِعْمَةٌ عَجِيبَةٌ | altre | inglese
 Amazing grace! How sweet the sound
@@ -438,6 +522,34 @@ Amen.
 Guido Clericetti / Adriana Mascagni | غْوِيدُو كْلِيرِيتْشِيتِّي / أَدْرِيَانَا مَاسْكَانْيِي
 تَرْنِيمَةٌ مَرْيَمِيَّةٌ تَتَوَجَّهُ إِلَى العَذْرَاءِ مَرْيَمَ فِي بِدَايَةِ اليَوْمِ، وَتَطْلُبُ شَفَاعَتَهَا طَوَالَ الحَيَاةِ، وَتَتَأَمَّلُ فِي المَسِيحِ الَّذِي وُلِدَ وَمَاتَ مِنْ أَجْلِنَا لِيُحَرِّرَنَا مِنَ المَوْتِ وَيَقُودَنَا إِلَى الحَيَاةِ وَالسَّلَامِ.
 
+--- english
+Hail Mary,
+star of the morning,
+you who kept watch this night for us,
+pray for us
+as we begin this day,
+pray for us
+for all the days of our life.
+Hail Mary.
+
+Mother of all,
+show us your Son,
+whom you carried in your womb for us,
+born for us
+to free us from death,
+dead for us
+to lead us back into life.
+Hail Mary.
+
+Full of grace,
+mark out the way for us
+to where life is prepared for us.
+Ask for us
+mercy from the Lord,
+ask for us
+that his peace be given to us.
+Amen.
+
 === Avrei voluto essere una banda | كُنْتُ أَوَدُّ أَنْ أَكُونَ فِرْقَةً مُوسِيقِيَّةً | italiano | italiano
 Sì, è vero, ho fatto lo spazzino,
 ma avevo un desiderio dentro al cuore;
@@ -534,6 +646,52 @@ chi lo sapeva che sarebbe crollato!
 Claudio Chieffo / Mauro Neri | كْلَاوْدِيُو كْيِيفُّو / مَاوْرُو نِيرِي
 تَرْوِي الأُغْنِيَةُ بِأُسْلُوبٍ مَرِحٍ قِصَّةَ كَنَّاسٍ كَانَ يَحْلُمُ بِأَنْ يَكُونَ وَحْدَهُ فِرْقَةً مُوسِيقِيَّةً كَامِلَةً، فَيَمُوتُ حِينَ تَنْهَارُ المِنَصَّةُ، وَيَجِدُ نَفْسَهُ أَخِيرًا فِي فِرْقَةِ السَّمَاءِ الكَبِيرَةِ الَّتِي يَقُودُهَا «المُعَلِّمُ». «أَحِبَّنِي يَا أَلْفْرِيدُو!» عِبَارَةٌ مَشْهُورَةٌ مِنْ أُوبِرَا «لَا تْرَافِيَاتَا» لِفِيرْدِي.
 
+--- english
+Yes, it's true, I worked as a street sweeper,
+but I had a longing in my heart,
+and I remember, when I was a child,
+I always asked the Lord for it too.
+
+> I would have liked to be a band,
+> with a conductor to lead it,
+> a little village band,
+> just a few players, nothing grand.
+> But I wanted to be all of it myself,
+> from the bass drum to the clarinet,
+> the trumpet, the trombone, the tenor sax,
+> and the conductor at the same time.
+
+But it was a dream, because I sang out of tune
+and I couldn't keep time!
+To chase the thrill of music
+I went to work cleaning the streets,
+and every band that played in the square
+I listened to, hugging my broom.
+
+> I would have liked to be a band,
+> with a conductor to lead it,
+> a little village band,
+> just a few players, nothing grand.
+> But I wanted to be all of it myself,
+> from the bass drum to the clarinet,
+> the trumpet, the trombone, the tenor sax,
+> and the conductor at the same time.
+
+"Love me, Alfredo!"
+But that evening there was a big crowd
+and at the back I couldn't hear a thing,
+so I went right under the bandstand:
+who could have known it would collapse!
+
+> Now I always play in the band,
+> with the Conductor who leads it,
+> but it's a band of great proportions:
+> there are two million of us just on trumpet!
+> Of course we play very well together,
+> but it's the Conductor who is a true marvel:
+> he's an exceptional fellow, full of flair,
+> and everyone here calls him Maestro!
+
 === Ballata del potere | أُغْنِيَّةُ السُّلْطَةِ | italiano | italiano
 Lo dicevo tutto il giorno:
 questo mondo non è giusto!
@@ -626,6 +784,50 @@ La la la la la...
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تَرْوِي الأُغْنِيَةُ قِصَّةَ إِنْسَانٍ حَاوَلَ تَغْيِيرَ العَالَمِ بِالثَّوْرَةِ وَالِاسْتِيلَاءِ عَلَى السُّلْطَةِ، لَكِنَّهُ اكْتَشَفَ أَنَّ العُنْفَ وَالكَرَاهِيَةَ لَا يَصْنَعَانِ عَالَمًا جَدِيدًا، وَأَنَّ الإِنْسَانَ يَحْتَاجُ إِلَى الغُفْرَانِ وَإِلَى مَنْ يُحَرِّرُهُ مِنَ الشَّرِّ.
 
+--- english
+I used to say it all day long:
+this world is not fair!
+And I thought so even at night:
+this life has no taste!
+And I said: it's all your fault,
+you cursed bourgeois,
+all the bosses' fault,
+and the rest of us, poor wretches!
+And the rest of us at work,
+always there in the factory,
+with no time to think,
+from evening until morning.
+
+> Come on, comrades,
+> let's overturn everything
+> and build
+> a less ugly world!
+
+For a less ugly world,
+how many days and how many months,
+to send to the devil
+those bourgeois carcasses!
+And the comrades were strong
+and they seized power;
+my friends were killed,
+and I saw them fall.
+
+> Now you tell me:
+> how can a man hope
+> who holds everything in his hands
+> but has no forgiveness?
+
+How can a man hope
+when the blood has already been shed,
+when hatred throughout the world
+has triumphed once again?
+We need someone
+to free us from evil,
+because the whole world
+has stayed exactly as it was.
+
+La la la la la...
+
 === Ballata del tempo perduto | أُغْنِيَّةُ الزَّمَنِ الضَّائِعِ | italiano | italiano
 Essere felici nel mondo che ci circonda,
 vivere la vita tra risa false,
@@ -667,6 +869,25 @@ e per saperlo ho speso tutta la mia vita.
 --- spiegazione
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تَرْوِي الأُغْنِيَةُ قِصَّةَ رَجُلٍ أَمْضَى حَيَاتَهُ فِي السَّعْيِ وَرَاءَ المَالِ وَالمَكَانَةِ وَالرَّاحَةِ، ثُمَّ اكْتَشَفَ أَنَّ هَذِهِ الأَشْيَاءَ لَا تُعْطِي الحَيَاةَ مَعْنَاهَا الحَقِيقِيَّ. وَهِيَ تَأَمُّلٌ فِي قِيمَةِ الزَّمَنِ وَفِي خَطَرِ إِضَاعَةِ الحَيَاةِ فِي أُمُورٍ زَائِلَةٍ.
+
+--- english
+To be happy in the world around us,
+to live life among false laughter,
+without a thought, with ice in your heart:
+this is the ballad of a man who grows weary.
+
+> Lost time is never found again,
+> and I, who lost time, have lost my life. (twice)
+
+Earning money, making a career,
+being in good health, having no worries:
+this is the whole meaning of my poor life,
+and now that I know it is nothing, it is too late.
+
+I am a tired old man in a banal world,
+a world that has made me as banal as itself.
+Yes, I am rich, it's true, but money counts for nothing,
+and to learn it I have spent my whole life.
 
 === Ballata dell'amore vero | أُغْنِيَّةُ الحُبِّ الحَقِيقِيِّ | italiano | italiano
 > Io vorrei volerti bene
@@ -729,6 +950,35 @@ che mi dà la libertà che non ho io.
 --- spiegazione
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تُعَبِّرُ هَذِهِ الأُغْنِيَّةُ عَنْ رَغْبَةِ الإِنْسَانِ فِي أَنْ يُحِبَّ الآخَرَ كَمَا يُحِبُّهُ اللهُ، مَعَ إِدْرَاكِهِ ضَعْفَ حُبِّهِ البَشَرِيِّ وَمَحْدُودِيَّتَهُ، وَتَشْكُرُ اللهَ الَّذِي يُعْطِي الإِنْسَانَ الحَنَانَ وَالقُوَّةَ وَالحُرِّيَّةَ الَّتِي لَا يَمْلِكُهَا بِقُوَّتِهِ وَحْدَهُ.
+
+--- english
+> I would like to love you
+> the way God loves you,
+> with the same passion,
+> with the same strength,
+> with the same faithfulness that I do not have.
+
+While my love
+is small as a child
+alone without its mother,
+lost in a garden.
+
+> I would like to love you
+> the way God loves you,
+> with the same tenderness,
+> with the same faith,
+> with the same freedom that I do not have.
+
+While my love
+is fragile as a flower:
+it thirsts for the rain,
+it dies if there is no sun.
+
+I love you
+and I thank God for it,
+who gives me tenderness,
+who gives me strength,
+who gives me the freedom that I do not have.
 
 === Ballata dell'uomo vecchio | أُغْنِيَّةُ الرَّجُلِ العَجُوزِ | italiano | italiano
 La tristezza che c'è in me, l'amore che non c'è
@@ -806,6 +1056,42 @@ ma se tu vorrai mi salverai.
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تُعَبِّرُ هَذِهِ الأُغْنِيَّةُ عَنْ إِنْسَانٍ يَشْعُرُ بِثِقَلِ الحُزْنِ وَالخَوْفِ وَضَعْفِ الإِيمَانِ، وَيَشْتَاقُ إِلَى رُؤْيَةِ اللهِ، فَيَكْتَشِفُ أَنَّ وَجْهَ اللهِ يَظْهَرُ لَهُ فِي وَجْهِ الآخَرِ الَّذِي يَبْقَى مَعَهُ، وَأَنَّ كَلِمَتَهُ الَّتِي حَرَّرَتْهُ تَفْتَحُ لَهُ طَرِيقَ الرَّجَاءِ وَالخَلَاصِ.
 
+--- english
+The sadness that is in me, the love that is not there,
+are a thousand centuries old.
+The pain I give you, the faith I do not have,
+are a thousand centuries old.
+I am old by now, yes, I am old;
+you know this, and yet you stay here.
+
+I would like to see God, I would like to see God,
+but it is not possible.
+He has the face that you have, the features that you have,
+and for me that is terrible.
+I am old by now, yes, I am old;
+you know this, and yet you stay here.
+
+> Listen to me, stay here a little longer,
+> say your word to me once more.
+> Say again to me that word
+> that one day you spoke to me
+> and that set me free.
+
+I would like to see God...
+
+The fear that is in me, the love that is not there,
+are a thousand centuries old.
+All the evil that I know, the faith I do not have,
+are a thousand centuries old.
+I am old by now, yes, I am old;
+but if you want, you will save me.
+
+> Listen to me, stay here a little longer,
+> say your word to me once more.
+> Say again to me that word
+> that one day you spoke to me
+> and that set me free.
+
 === Cantico dei redenti | تَسْبِحَةُ المَفْدِيِّينَ | italiano | italiano
 > Il Signore è la mia salvezza
 > e con lui non temo più,
@@ -863,6 +1149,33 @@ con te è il Signore.
 --- spiegazione
 Alberto Marani | أَلْبِرْتُو مَارَانِي
 تَسْبِحَةٌ مُسْتَوْحَاةٌ مِنْ سِفْرِ إِشَعْيَاءَ (الفَصْلُ ١٢)، تُعَبِّرُ عَنِ الفَرَحِ بِخَلَاصِ اللهِ وَالثِّقَةِ بِحُضُورِهِ، وَتَدْعُو المُؤْمِنِينَ إِلَى إِعْلَانِ أَعْمَالِهِ العَظِيمَةِ بَيْنَ الشُّعُوبِ وَتَسْبِيحِ اسْمِهِ.
+
+--- english
+> The Lord is my salvation,
+> and with him I fear no more,
+> because in my heart I have this certainty:
+> salvation is here with me.
+
+I praise you, Lord, because
+one day you were far from me,
+but now you have come back
+and taken me with you.
+
+With joy you will drink from the springs,
+from the springs of salvation,
+and on that day you will say:
+praise the Lord, call upon his name.
+
+Make known to the peoples
+all that he has done,
+and let them remember for ever,
+remember always that his name is great.
+
+Sing to the one who has done great things,
+and let it be known throughout the world;
+shout aloud your joy,
+you who dwell in Zion, for great
+in your midst is the Lord.
 
 === Canzone degli occhi e del cuore | أُغْنِيَّةُ العُيُونِ وَالقَلْبِ | italiano | italiano
 Anche se un giorno, amico mio,
@@ -976,6 +1289,60 @@ La la la...
 Claudio Chieffo / Stefano Dall'Ora | كْلَاوْدِيُو كْيِيفُّو / سْتِيفَانُو دَالُّورَا
 تَتَحَدَّثُ الأُغْنِيَّةُ عَنْ قُوَّةِ نَظْرَةٍ تَحْمِلُ الغُفْرَانَ وَتُحَرِّرُ الإِنْسَانَ مِنْ ثِقَلِ أَخْطَائِهِ وَحِسَابَاتِهِ. وَيَرْمُزُ القَلْبُ الصَّغِيرُ الَّذِي يَطِيرُ نَحْوَ القَلْبِ العَظِيمِ إِلَى رِحْلَةِ الإِنْسَانِ نَحْوَ مَحَبَّةِ اللهِ، حَيْثُ يُصْبِحُ الغُفْرَانُ بِدَايَةَ حَيَاةٍ جَدِيدَةٍ.
 
+--- english
+Even if one day, my friend,
+I were to forget the words,
+forget the place and the hour,
+or whether it was night or sunny,
+I will never be able to forget
+what your eyes were saying.
+
+> And so, flying, flying,
+> a little heart too was on its way,
+> crossing the sky towards the Great Heart;
+> a heart small and mean,
+> like an unwelcoming land,
+> was flying straight up towards its destiny.
+> And nothing could stop it,
+> not even life's balance sheets,
+> those inventories always drawn up without love.
+
+So I was speaking in a hurry
+so as not to leave anything out,
+not to leave out the evil
+and the workings of the mind,
+and your eyes were telling me
+that I had already been forgiven.
+
+> And so, flying, flying,
+> a little heart too was on its way,
+> crossing the sky towards the Great Heart;
+> a heart small and mean,
+> like an unwelcoming land,
+> was flying straight up towards its destiny.
+> And nothing could stop it,
+> not even life's balance sheets,
+> those inventories always drawn up without love.
+
+And now go back to the one you know,
+to the one who shares everything with you,
+hold your children tight
+and do not hide your face,
+because you can tell from the eyes
+when life begins again.
+
+> And so, flying, flying,
+> a little heart too was on its way,
+> crossing the sky towards the Great Heart;
+> a heart small and mean,
+> like an unwelcoming land,
+> was flying straight up towards its destiny.
+> And nothing could stop it,
+> not even life's balance sheets,
+> those inventories always drawn up without love.
+
+La la la...
+
 === Parsifal (canzone dell'ideale) | بَارْسِيفَالُ (أُغْنِيَّةُ المَثَلِ الأَعْلَى) | italiano | italiano
 > Parsifal, Parsifal non ti fermare e lascia sempre che sia
 > la Voce unica dell'Ideale ad indicarti la via,
@@ -1035,6 +1402,34 @@ Parsifal, Parsifal non ti fermare e lascia sempre che sia...
 --- spiegazione
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تَسْتَلْهِمُ الأُغْنِيَّةُ شَخْصِيَّةَ بَارْسِيفَالَ، الفَارِسِ الَّذِي يَبْحَثُ عَنِ الكَأْسِ المُقَدَّسَةِ، لِتَصِفَ رِحْلَةَ الإِنْسَانِ فِي البَحْثِ عَنِ المَثَلِ الأَعْلَى وَالحَقِيقَةِ، وَتُؤَكِّدُ أَنَّ اللهَ يُرَافِقُ الإِنْسَانَ حَتَّى فِي ضَعْفِهِ وَخِيَانَتِهِ، وَأَنَّ مَحَبَّتَهُ أَقْوَى مِنَ الشَّرِّ وَلَا تَنْطَفِئُ.
+
+--- english
+> Parsifal, Parsifal, do not stop, and always let
+> the one Voice of the Ideal show you the way.
+> I will be with you, I have placed a hand upon your heart,
+> always with you, like a fire within that never dies.
+
+Do not stop at the court of the dwarfish souls
+who repeat the gestures and cannot understand;
+do not climb up to the castle of the righteous youths who worship the sun:
+that sun is the mirror of those who do not want to see themselves.
+
+> Parsifal, Parsifal, you must fight, you must seek where
+> the Fixed Point lies amid the waves of the sea, and this island exists.
+> I will be with you, I have placed a hand upon your heart,
+> always with you, like a fire within that never dies.
+
+I always knew that you would betray,
+a thousand times in a day and then a thousand more,
+but your searching eyes are the eyes of one who is surprised to be wounded,
+and my arm is stronger than evil, greater than the hour.
+
+> Parsifal, Parsifal, do not stop, and always let
+> the one Voice of the Ideal show you the way.
+> I will be with you, I have placed a hand upon your heart,
+> always with you, like a fire within that never dies.
+
+Parsifal, Parsifal, do not stop, and always let...
 
 === Canzone di Maria Chiara | أُغْنِيَّةُ مَارِيَا كْيَارَا | italiano | italiano
 La mia porta sarà chiusa
@@ -1101,6 +1496,37 @@ per chi ha perduto la sua vita.
 --- spiegazione
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تَسْتَوْحِي هَذِهِ الأُغْنِيَّةُ مَعَانِيَهَا مِنَ الإِنْجِيلِ: دَعْوَةِ المَسِيحِ إِلَى أَنْ نَصِيرَ مِثْلَ الأَوْلَادِ، وَمَثَلِ الكَنْزِ المُخْفَى فِي الحَقْلِ، وَتَطْوِيبِ الجِيَاعِ وَالعِطَاشِ إِلَى البِرِّ. وَتُؤَكِّدُ أَنَّ دُخُولَ مَلَكُوتِ اللهِ لَا يَقُومُ عَلَى الغِنَى أَوِ القُوَّةِ أَوِ المَجْدِ، بَلْ عَلَى المَحَبَّةِ وَالتَّوَاضُعِ وَبَذْلِ الحَيَاةِ.
+
+--- english
+My door will be closed
+to the rich and to the strong,
+to all those who have not loved,
+to those who have gambled with death,
+to respectable men,
+to those who seek their own glory,
+to all those who have not loved,
+and to the great ones of history.
+
+> Unless you become like children again,
+> you will never enter. (twice)
+
+There is no room for the man
+who will not sell his house
+to buy the field
+where I have hidden my treasure;
+but for all the hungry,
+for those who thirst for justice,
+I have flung my doors wide open,
+I have prepared my joy.
+
+For those who were persecuted,
+for those who have wept in the night,
+for all those who have loved,
+for those who have lost their life:
+my house will be open,
+my table will be laid,
+for all those who have loved,
+for those who have lost their life.
 
 === Chant de pénitence | تَرْنِيمَةُ التَّوْبَةِ | altre | francese
 > Oh, si tu savais combien je t'aime, tu retournerais, Jérusalem !
@@ -1172,6 +1598,39 @@ nous te retrouvons.
 Maurice Cocagnac | مُورِيس كُوكَانْيَاك
 تَرْنِيمَةُ تَوْبَةٍ تَعْتَرِفُ بِضَعْفِ الإِنْسَانِ وَخَطَايَاهُ، وَتُذَكِّرُ بِخَطَايَا بَنِي إِسْرَائِيلَ وَبِإِنْكَارِ بُطْرُسَ لِلْمَسِيحِ، وَتُؤَكِّدُ أَنَّ مَحَبَّةَ اللهِ وَنِعْمَتَهُ تَفْتَحَانِ طَرِيقَ التَّوْبَةِ وَالمُصَالَحَةِ، وَتُقَرِّبَانِ النَّاسَ بَعْضَهُمْ مِنْ بَعْضٍ رَغْمَ انْقِسَامَاتِهِمْ.
 
+--- english
+> Oh, if you knew how much I love you, you would come back, Jerusalem!
+> And the very weight of your sins would bring you back, Jerusalem.
+
+We are no better than our fathers,
+the children of Israel.
+We are no better than our fathers,
+we are just the same!
+Yes, we have sinned, and we have cheated!
+We have spoiled everything, and we have let you go.
+We are no better than our fathers,
+the children of Israel.
+
+We are no better than Saint Peter
+when the cock crowed.
+We are no better than Saint Peter,
+but he wept over it!
+Yes, we have banished you and we have betrayed you,
+and we have been ashamed to be your friends.
+We are no better than Saint Peter
+when the cock crowed.
+
+We are no better than the others,
+for all our pretensions.
+We are no better than the others,
+though we think we are.
+And yet, when you will it, there passes through our eyes
+a gleam of fire, and it is a radiant day.
+And then we are closer to the others
+in spite of our divisions.
+And then we are closer to the others, and
+we find you again.
+
 === Che siano una sola cosa | لِيَكُونُوا وَاحِدًا | italiano | italiano
 > Che siano una sola cosa perché il mondo veda,
 > che siano un solo amore perché il mondo creda.
@@ -1232,6 +1691,34 @@ ma come Cristo prega:
 Roberto Grotti | رُوبِرْتُو غْرُوتِّي
 تَسْتَلْهِمُ هَذِهِ التَّرْنِيمَةُ صَلَاةَ يَسُوعَ مِنْ أَجْلِ وَحْدَةِ تَلَامِيذِهِ فِي إِنْجِيلِ يُوحَنَّا (١٧: ٢١)، وَتَدْعُو إِلَى المَحَبَّةِ وَالوَحْدَةِ وَالرَّجَاءِ رَغْمَ الشَّرِّ وَالأَنَانِيَّةِ وَالصُّعُوبَاتِ، لِكَيْ يَرَى العَالَمُ وَيُؤْمِنَ.
 
+--- english
+> That they may be one, so that the world may see;
+> that they may be one love, so that the world may believe.
+
+The machinery of the world,
+people's selfishness,
+crush and condemn
+those who are worth nothing;
+faced with these things
+some people curse,
+but the Son of the Almighty,
+Christ, what does he ask?
+
+> That they may be one, so that the world may see;
+> that they may be one love, so that the world may believe.
+
+Let all our evil
+not bring us disappointment:
+we have the promise
+that he will save everything.
+And even if your effort
+seems to change nothing,
+no, do not stop,
+but pray as Christ prays:
+
+> That they may be one, so that the world may see;
+> that they may be one love, so that the world may believe.
+
 === Cielito lindo | يَا سَمَائِي الحُلْوَةَ | altre | spagnolo
 Ay, ese lunar que tienes,
 cielito lindo, junto a la boca,
@@ -1275,6 +1762,26 @@ cielito lindo, de contrabando.
 --- spiegazione
 Quirino Mendoza y Cortés · 1882 | كِيرِينُو مِنْدُوثَا إِي كُورْتِيس · ١٨٨٢
 أُغْنِيَةٌ شَعْبِيَّةٌ مَكْسِيكِيَّةٌ تَحْتَفِي بِالحُبِّ وَالفَرَحِ وَجَمَالِ الحَبِيبَةِ، وَتَدْعُو لَازِمَتُهَا إِلَى الغِنَاءِ بَدَلَ البُكَاءِ، لِأَنَّ الغِنَاءَ يُدْخِلُ البَهْجَةَ إِلَى القُلُوبِ. «Cielito lindo» (حَرْفِيًّا: «يَا سَمَائِي الصَّغِيرَةَ الجَمِيلَةَ») كَلِمَةُ تَحَبُّبٍ لِلْحَبِيبَةِ.
+
+--- english
+Oh, that beauty mark you have,
+my lovely darling, beside your mouth,
+don't give it to anyone, my lovely darling,
+for it belongs to me.
+
+> Ay, ay, ay, ay, sing and don't cry,
+> because singing makes them glad,
+> my lovely darling, our hearts. (twice)
+
+The bird that abandons, my lovely darling,
+its first nest,
+if it finds it taken,
+my lovely darling, it serves it right.
+
+From the Sierra Morena,
+my lovely darling, come down
+a pair of dark eyes,
+my lovely darling, smuggled in.
 
 === Cockles and mussels | مَحَارٌ وَبَلَحُ بَحْرٍ | altre | inglese
 In Dublin's fair city
@@ -1386,6 +1893,27 @@ nasce per vedere il mondo che tu vuoi.
 Roberto Grotti | رُوبِرْتُو غْرُوتِّي
 تَرْنِيمَةٌ تُمَجِّدُ صَلَاحَ اللهِ، وَتَبْدَأُ بِكَلِمَاتِ المَزْمُورِ ٣١، وَتَسْتَخْدِمُ صُوَرَ الرِّيحِ وَالفَجْرِ وَالمَاءِ وَالزَّهْرَةِ لِلتَّعْبِيرِ عَنْ حُضُورِ نِعْمَتِهِ وَرُوحِهِ فِي حَيَاةِ الإِنْسَانِ.
 
+--- english
+How great is your goodness,
+which you keep for those who fear you!
+You do great things for those who take refuge in you,
+you do great things for those who love only you!
+
+Like a silent wind
+you gathered us from the mountains and the sea;
+like a new dawn you came to me,
+the strength of your arm wanted me here with you.
+
+How clear is the water at your spring
+for one who is thirsty and tired of searching:
+surely he has found again the signs of your love
+that had been lost in the hour of sorrow.
+
+Like a flower born among the stones
+reaches for the sky above it,
+so your Grace, your Spirit for us,
+is born to see the world that you desire.
+
 === Como busca | كَمَا يَطْلُبُ الطِّفْلُ | altre | spagnolo
 Como busca el tierno infante
 afligido y pesaroso
@@ -1409,6 +1937,16 @@ tu protección celestial.
 --- spiegazione
 Aguinaldo (Villancico venezolano), raccolto da Vicente Emilio Sojo | تَرْنِيمَةٌ شَعْبِيَّةٌ فِنِزْوِيلِيَّةٌ، جَمَعَهَا فِيسِنْتِي إِمِيلْيُو سُوخُو
 تَرْنِيمَةٌ شَعْبِيَّةٌ فِنِزْوِيلِيَّةٌ، تُشَبِّهُ الإِنْسَانَ الَّذِي يَلْتَجِئُ إِلَى العَذْرَاءِ مَرْيَمَ بِطِفْلٍ يَطْلُبُ الرَّاحَةَ وَالأَمَانَ فِي حِضْنِ أُمِّهِ، وَهِيَ صَلَاةُ ثِقَةٍ وَطَلَبُ حِمَايَةٍ مَعَ بُزُوغِ الفَجْرِ.
+
+--- english
+As the tender infant seeks,
+troubled and full of sorrow,
+rest and repose
+on its mother's breast,
+so I, from the moment
+the white light of dawn shines,
+come to seek, O Lady,
+your heavenly protection.
 
 === Cry no more | لَا تَبْكِ بَعْدَ الآنَ | altre | inglese
 > Cry no more, for what you did and didn't want to,
@@ -1498,6 +2036,18 @@ Que son sus ojos como luceros:
 Canción popular española | أُغْنِيَةٌ شَعْبِيَّةٌ إِسْبَانِيَّةٌ
 تَرْنِيمَةٌ شَعْبِيَّةٌ إِسْبَانِيَّةٌ تُعَبِّرُ عَنْ مَحَبَّةِ المُؤْمِنِ لِلْعَذْرَاءِ مَرْيَمَ: الطَّرِيقُ الصَّاعِدُ إِلَى مَزَارِهَا يَصِيرُ سَهْلًا بِفَضْلِ المَحَبَّةِ، وَطَرِيقُ العَوْدَةِ يَصِيرُ صَعْبًا لِأَنَّهُ يُبْعِدُهُ عَنْهَا. وَيُشَبِّهُ عَيْنَيْهَا بِالنُّجُومِ، وَيَتَمَنَّى أَنْ يَبْقَى دَائِمًا تَحْتَ نَظَرِهَا الحَنُونِ.
 
+--- english
+When I go up to the chapel of my Patroness,
+the uphill road feels downhill to me,
+and when I come down, and when I come down,
+the downhill road feels uphill to me.
+And when...
+
+I don't know, I don't know what my little Virgin has,
+I don't know, I don't know what she has when she looks at me.
+For her eyes are like bright stars:
+oh, if only I could always see myself in them!
+
 === Da font de me anime | مِنْ أَعْمَاقِ نَفْسِي | altre | friulano
 Da font de me anime ‘o gjolt ‘o esulti
 il miôr de me musiche a Diu lu cjanti,
@@ -1543,6 +2093,27 @@ gno popul consoliti che Diu l'è cun te.
 --- spiegazione
 Canto tradizionale friulano | تَرْنِيمَةٌ تَقْلِيدِيَّةٌ مِنْ فْرِيُولِي
 تَرْنِيمَةٌ بِلُغَةِ فْرِيُولِي (شَمَالَ شَرْقِ إِيطَالِيَا)، مُسْتَوْحَاةٌ مِنْ نَشِيدِ مَرْيَمَ العَذْرَاءِ «تُعَظِّمُ نَفْسِي الرَّبَّ» (لُوقَا ١: ٤٦–٥٥)، تُعَبِّرُ عَنْ فَرَحِ مَرْيَمَ بِأَنَّ اللهَ نَظَرَ إِلَى فَقْرِهَا وَاخْتَارَهَا، وَتُسَبِّحُ عَدْلَهُ الَّذِي يُنْزِلُ المُتَكَبِّرِينَ وَيُشْبِعُ الضُّعَفَاءَ، وَأَمَانَتَهُ لِشَعْبِهِ.
+
+--- english
+From the depths of my soul I rejoice and exult,
+I sing to God the finest of my music,
+for, small as I am, he has remembered me;
+from the depths of my soul I sing to the great King.
+
+I was so poor, and he has chosen me,
+because he found me freer in my heart;
+for this every soul will call me blessed:
+I was so poor, and God looked upon me.
+
+The one full of pride God overturns,
+the great one in history he brings down from on high,
+but the weak he fills with every good thing;
+the one full of pride must bow his head.
+
+Take comfort, my people, he will not abandon you,
+for he has promised to defend you;
+the strength of the weak rests in the Lord:
+take comfort, my people, for God is with you.
 
 === Dal profondo | مِنْ أَعْمَاقِ الزَّمَنِ | italiano | italiano
 > Tu ci hai amato Signore
@@ -1599,6 +2170,32 @@ nel profondo del tempo.
 --- spiegazione
 Stefano Pianori | سْتِيفَانُو بِيَانُورِي
 تُعَبِّرُ هَذِهِ التَّرْنِيمَةُ عَنْ مَحَبَّةِ اللهِ الأَزَلِيَّةِ لِلْإِنْسَانِ، المَحَبَّةِ الَّتِي سَبَقَتْ خَلْقَ السَّمَاوَاتِ وَالأَرْضِ، وَتَسْتَحْضِرُ دَعْوَةَ اللهِ لِآدَمَ، وَالسَّلَامَ الَّذِي تَجَدَّدَ بِدَمِ المَسِيحِ، وَتَنْتَهِي بِرَجَاءِ عَوْدَتِهِ فِي نِهَايَةِ العَالَمِ.
+
+--- english
+> You have loved us, Lord,
+> from the depths of time,
+> you have loved us, Lord,
+> in every moment.
+
+Before the Father said:
+"Let there be the heavens and the earth",
+before the Father willed it,
+from the depths of time.
+
+"Adam, do not sin,
+never betray me:
+it is I who have called you
+from the depths of time."
+
+Peace was born again
+from your blood shed for us;
+the road was marked out
+from the depths of time.
+
+The world will end,
+and you will return,
+and you will carry me
+into the depths of time.
 
 === Discendi, Santo Spirito | اِنْزِلْ أَيُّهَا الرُّوحُ القُدُسُ | italiano | italiano
 Discendi, Santo Spirito,
@@ -1665,6 +2262,37 @@ in te, divino Spirito. Amen.
 --- spiegazione
 Enrico Galbiati / Johannes Schweitzer | إِنْرِيكُو غَالْبِيَاتِي / يُوهَانِس شْفَايْتْسِر
 صَلَاةٌ إِلَى الرُّوحِ القُدُسِ، وَهِيَ تَرْجَمَةٌ إِيطَالِيَّةٌ لِلنَّشِيدِ اللَّاتِينِيِّ القَدِيمِ «Veni Creator Spiritus» (هَلُمَّ أَيُّهَا الرُّوحُ الخَالِقُ). يَطْلُبُ فِيهَا المُؤْمِنُونَ أَنْ يُنِيرَ الرُّوحُ عُقُولَهُمْ، وَيَمْنَحَهُمْ مَوَاهِبَهُ السَّبْعَ، وَيُحَرِّرَهُمْ مِنَ الشَّرِّ، وَيَقُودَهُمْ إِلَى مَعْرِفَةِ الآبِ وَالِابْنِ.
+
+--- english
+Come down, Holy Spirit,
+enlighten our minds;
+grant us the grace of heaven,
+you, the Creator of mankind.
+
+You are called the Paraclete
+and gift of the Most High,
+a spring most pure,
+a living flame of love.
+
+Send us the seven gifts,
+almighty Spirit;
+may our trembling lips
+draw wisdom from you.
+
+Enlighten our senses,
+pour fervour into our hearts;
+give new strength to the soul
+in our weak bodies.
+
+Deliver us from evil,
+hasten to us serene peace;
+with you we want to overcome
+every deadly danger.
+
+Reveal to us the Father
+and the Son, the Only-begotten;
+may all believe for ever
+in you, divine Spirit. Amen.
 
 === Down by the riverside | عِنْدَ ضِفَّةِ النَّهْرِ | altre | inglese
 I'm goin' to lay down my burdens,
@@ -1798,6 +2426,46 @@ en medio de su pueblo.
 Juan Antonio Espinosa | خُوَان أَنْطُونْيُو إِسْبِينُوسَا
 تُعَبِّرُ هَذِهِ التَّرْنِيمَةُ عَنْ فَرَحِ شَعْبِ اللهِ بِزَمَنِ الرَّحْمَةِ وَالخَلَاصِ، وَتَسْتَحْضِرُ صُوَرًا كِتَابِيَّةً: بَقِيَّةَ إِسْرَائِيلَ، وَالعَوْدَةَ مِنَ السَّبْيِ، وَالسَّمَاوَاتِ الجَدِيدَةَ، وَالكَهَنُوتَ الَّذِي يَشْتَرِكُ فِيهِ المُؤْمِنُونَ بِالمَسِيحِ البِكْرِ، وَتَبْلُغُ ذُرْوَتَهَا فِي الفَرَحِ لِأَنَّ اللهَ يَسْكُنُ فِي وَسَطِ شَعْبِهِ.
 
+--- english
+> This is the day of the Lord.
+> This is the time of mercy. (twice)
+
+Before your eyes
+we will no longer blush
+because of the ancient
+sin of your people.
+You will tear out by the roots
+the proud heart,
+and you will make a humble people
+with a sincere heart.
+
+In the midst of the nations
+you keep us as a remnant,
+to sing of your works
+and hasten your kingdom.
+We will be a new race
+for the new heavens,
+a priestly lineage
+after your Firstborn.
+
+The oppressors will fall
+and the servants will exult;
+the children of disgrace
+will be your heirs.
+Then you will mark
+the day of return
+for those who ate
+their bread in exile.
+
+Let my inmost being exult!
+Let my people rejoice!
+For the Lord is just,
+he revokes his decrees:
+salvation is proclaimed
+where hell lay in wait,
+for the Lord dwells
+in the midst of his people.
+
 === Favola | حِكَايَةٌ | italiano | italiano
 Non avere paura, piccolo figlio mio,
 ma è la strada più dura che ti porterà là;
@@ -1867,6 +2535,39 @@ non temere perché c'è Qualcuno con te.
 --- spiegazione
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تُصَوِّرُ هَذِهِ الأُغْنِيَةُ الحَيَاةَ رِحْلَةً فِي حِكَايَةٍ: أَبٌ يُشَجِّعُ ابْنَهُ عَلَى سُلُوكِ الطَّرِيقِ الصَّعْبِ دُونَ خَوْفٍ، لِأَنَّ «أَحَدًا» يُرَافِقُهُ وَلَنْ يَتْرُكَهُ أَبَدًا، هُوَ المَسِيحُ. وَالجِسْرُ الأَخِيرُ رَمْزٌ لِلْمَوْتِ وَالعُبُورِ إِلَى الحَيَاةِ الأَبَدِيَّةِ، حَيْثُ تَرْفَعُ يَدُ اللهِ الإِنْسَانَ وَتَسْتَقْبِلُهُ.
+
+--- english
+Don't be afraid, my little son,
+it is the hardest road that will take you there;
+so leave the path, cut across the fields and go,
+go through that wood,
+do not fear, because there is Someone with you.
+
+> There is Someone with you, he will never leave you,
+> don't be afraid, cut across the fields and go...
+> la la la
+
+When you meet the wolf, or the fox and the lion,
+don't be frightened and don't get confused:
+they belong to another story that ends badly;
+they will not be able to touch you,
+don't turn back, because there is Someone with you.
+
+> There is Someone with you, he will never leave you,
+> don't be afraid, don't turn back, and go...
+> la la la
+
+Don't give in to the darkness that devours things:
+now it is night, but day will come again!
+
+So when you reach that last bridge,
+with time behind you and life before you,
+a greater hand will lift you up:
+abandon yourself to it,
+do not fear, because there is Someone with you.
+
+> There is Someone with you, he will never leave you,
+> don't be afraid, don't stop, and go...
 
 === Freedom | الحُرِّيَّةُ | altre | inglese
 Oh freedom, oh freedom,
@@ -2122,6 +2823,46 @@ esser giusto volevo.
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تَتَأَمَّلُ أُغْنِيَةُ «Errore di prospettiva» فِي الْحَيَاةِ مِنْ مَنْظُورِ الْأَبَدِيَّةِ، حِينَ تَنْكَشِفُ حَقِيقَةُ الْأَشْيَاءِ وَتَتَبَدَّدُ الْمَخَاوِفُ وَسُوءُ الْفَهْمِ. يَتَخَيَّلُ الشَّاعِرُ لِقَاءً مَعَ اللهِ يَسُودُهُ الْفَرَحُ وَالْحُرِّيَّةُ، لَكِنَّهُ يَعْتَرِفُ بِأَنَّ الْأَذَى الَّذِي أَرَادَ أَنْ يُلْحِقَهُ بِالآخَرِ لَنْ يَكُونَ أَبَدًا مَوْضُوعًا لِلضَّحِكِ. وَفِي قَلْبِ الْأُغْنِيَةِ تَظْهَرُ الرَّغْبَةُ الْأَعْمَقُ: أَنْ يَسْكُنَ بَيْتَ اللهِ وَيُحَدِّثَهُ بِبَسَاطَةِ الطِّفْلِ. وَيُشِيرُ الْعُنْوَانُ إِلَى أَنَّ الْإِنْسَانَ قَدْ يَخْلِطُ بَيْنَ الْغَضَبِ وَالْحُبِّ، وَبَيْنَ رَغْبَتِهِ فِي أَنْ يَبْدُوَ بَارًّا وَالْبِرِّ الْحَقِيقِيِّ. أَمَّا لِقَاءُ اللهِ فَيُعِيدُ إِلَى كُلِّ شَيْءٍ مَعْنَاهُ الْحَقِيقِيَّ.
 
+--- english
+When we see everything,
+when everything is clear,
+just think what laughter,
+what fears dispelled.
+
+With music inside us,
+with our hearts fuller
+of the joy of times past,
+of a serene morning.
+
+> But there is one thing, you know,
+> I will never be able to laugh at:
+> all the evil that
+> I wanted to do to you.
+
+> If there is one thing I want,
+> if there is one thing that matters,
+> it is to dwell in your house:
+> all the rest is trivial.
+
+> And to talk with you,
+> and to talk with you,
+> about when I was little,
+> about when I was little,
+> and saw things,
+> and saw things
+> with the eyes of a child,
+> with the eyes of a child.
+
+Do you remember that time,
+the anger I had,
+and I thought it was love,
+I wanted to be right.
+
+> But there is one thing, you know,
+> I will never be able to laugh at:
+> all the evil that
+> I wanted to do to you.
+
 === Éste es el día del Señor | هَذَا هُوَ يَوْمُ الرَّبِّ | altre | spagnolo
 > Este es el día del Señor.
 > Este es el tiempo de la misericordia.
@@ -2250,6 +2991,68 @@ en medio de su pueblo.
 Juan Antonio Espinosa | خُوَان أَنْطُونْيُو إِسْبِينُوسَا
 تُعَبِّرُ تَرْنِيمَةُ «Éste es el día del Señor» عَنْ فَرَحِ الشَّعْبِ بِزَمَنِ رَحْمَةِ اللهِ وَخَلَاصِهِ. وَتَسْتَحْضِرُ صُوَرًا كِتَابِيَّةً مِنْ تَارِيخِ شَعْبِ إِسْرَائِيلَ، مِثْلَ الْمَنْفَى وَالرُّجُوعِ، وَالْبَقِيَّةِ الْأَمِينَةِ، وَالْعَهْدِ الْجَدِيدِ. يَعِدُ اللهُ بِأَنْ يَنْزِعَ الْكِبْرِيَاءَ مِنْ قُلُوبِ النَّاسِ وَأَنْ يُكَوِّنَ شَعْبًا مُتَوَاضِعًا وَصَادِقًا. وَتَجِدُ هَذِهِ الْوُعُودُ تَحَقُّقَهَا فِي يَسُوعَ الْمَسِيحِ، الِابْنِ الْبِكْرِ، الَّذِي بِهِ يَصِيرُ الْمُؤْمِنُونَ شَعْبًا جَدِيدًا وَوَرَثَةً لِلْمَلَكُوتِ. وَتَبْلُغُ التَّرْنِيمَةُ ذُرْوَتَهَا فِي إِعْلَانِ الْفَرَحِ، لِأَنَّ اللهَ لَا يَتْرُكُ شَعْبَهُ، بَلْ يَسْكُنُ فِي وَسَطِهِ وَيَفْتَحُ لَهُ طَرِيقَ الْخَلَاصِ.
 
+--- english
+> This is the day of the Lord.
+> This is the time of mercy.
+> This is the day of the Lord.
+> This is the time of mercy.
+
+Before your eyes
+we will no longer blush
+because of the ancient
+sin of your people.
+You will tear out by the roots
+the proud heart,
+and you will make a humble people
+with a sincere heart.
+
+> This is the day of the Lord.
+> This is the time of mercy.
+> This is the day of the Lord.
+> This is the time of mercy.
+
+In the midst of the nations
+you keep us as a remnant,
+to sing of your works
+and hasten your kingdom.
+We will be a new race
+for the new heavens,
+a priestly lineage
+after your Firstborn.
+
+> This is the day of the Lord.
+> This is the time of mercy.
+> This is the day of the Lord.
+> This is the time of mercy.
+
+The oppressors will fall
+and the servants will exult;
+the children of disgrace
+will be your heirs.
+Then you will mark
+the day of return
+for those who ate
+their bread in exile.
+
+> This is the day of the Lord.
+> This is the time of mercy.
+> This is the day of the Lord.
+> This is the time of mercy.
+
+Let my inmost being exult!
+Let my people rejoice!
+For the Lord is just,
+he revokes his decrees:
+salvation is proclaimed
+where hell lay in wait,
+for the Lord dwells
+in the midst of his people.
+
+> This is the day of the Lord.
+> This is the time of mercy.
+> This is the day of the Lord.
+> This is the time of mercy.
+
 === Ho abbandonato | تَرَكْتُ وَرَائِي | italiano | italiano
 > Ho abbandonato dietro di me
 > ogni paura, ogni dubbio perché
@@ -2310,6 +3113,34 @@ a tutti io dirò:
 Aldo e Giorgio Roscio / Alberto e Giuseppe Agape | أَلْدُو وَجُورْجُو رُوشُّو / أَلْبِرْتُو وَجُوزِبِّي أَغَابِي
 تُعَبِّرُ هَذِهِ التَّرْنِيمَةُ عَنِ الْفَرَحِ وَالثِّقَةِ اللَّذَيْنِ يَنْبُعَانِ مِنَ الْإِيمَانِ بِصَلَاحِ اللهِ وَمَحَبَّتِهِ. فَالْإِنْسَانُ الَّذِي يَكْتَشِفُ أَنَّ الرَّبَّ يُحِبُّهُ يَسْتَطِيعُ أَنْ يَتْرُكَ وَرَاءَهُ الْخَوْفَ وَالشَّكَّ وَالْحُزْنَ. وَتَدْعُونَا التَّرْنِيمَةُ إِلَى التَّأَمُّلِ فِي جَمَالِ الْخَلِيقَةِ، مَعَ الِاعْتِرَافِ بِأَنَّ أَعْظَمَ عَطِيَّةٍ هِيَ الْحَيَاةُ وَمَحَبَّةُ اللهِ. وَمِنْ هَذَا الِامْتِنَانِ تَنْشَأُ الرَّغْبَةُ فِي الشَّهَادَةِ أَمَامَ الْآخَرِينَ، وَفِي السَّيْرِ حَيْثُمَا يَدْعُونَا الرَّبُّ، وَاثِقِينَ بِأَنَّ مَحَبَّتَهُ قَادِرَةٌ عَلَى تَغْيِيرِ الْعَالَمِ.
 
+--- english
+> I have left behind me
+> every fear, every doubt, because
+> I feel a great joy in my heart
+> when I think how good my Lord is.
+
+He made the heavens above me,
+he made the sun, the sea, the flowers;
+but the most beautiful gift
+the Lord has given me
+was life and his love.
+
+> I have left behind me
+> every sadness, every sorrow,
+> and I still believe in a world that
+> will be different because of his love.
+
+And if one day he calls me,
+I will make a long journey;
+over mountains and valleys then
+I will tell everyone:
+"Know that my Lord is good."
+
+> I have left behind me
+> every fear, every doubt, because
+> I feel a great joy in my heart
+> when I think how good my Lord is.
+
 === Hombres nuevos | أُنَاسٌ جُدُدٌ | altre | spagnolo
 > Danos un corazón grande para amar.
 > Danos un corazón fuerte para luchar.
@@ -2369,6 +3200,34 @@ compartiendo con ellos techo y pan.
 --- spiegazione
 Juan Antonio Espinosa | خُوَان أَنْطُونْيُو إِسْبِينُوسَا
 تَدْعُو هَذِهِ التَّرْنِيمَةُ إِلَى وِلَادَةِ إِنْسَانٍ جَدِيدٍ، يَمْتَلِئُ قَلْبُهُ بِالْمَحَبَّةِ وَالشَّجَاعَةِ وَالرَّجَاءِ. فَالْإِنْسَانُ الْجَدِيدُ لَا يَكْتَفِي بِمُرَاقَبَةِ التَّارِيخِ، بَلْ يُسَاهِمُ فِي صُنْعِهِ وَفِي بِنَاءِ عَالَمٍ أَكْثَرَ إِنْسَانِيَّةً. وَهُوَ يَبْحَثُ عَنِ الْحَقِّ، وَيُدَافِعُ عَنِ الْحُرِّيَّةِ، وَيَتَجَاوَزُ الْحَوَاجِزَ الَّتِي تُفَرِّقُ بَيْنَ النَّاسِ. وَتُؤَكِّدُ التَّرْنِيمَةُ أَنَّ الْمَحَبَّةَ الْحَقِيقِيَّةَ تَتَجَسَّدُ فِي التَّضَامُنِ مَعَ الْفُقَرَاءِ وَمُقَاسَمَتِهِمْ حَيَاتَهُمْ وَاحْتِيَاجَاتِهِمْ، لِأَنَّ بِنَاءَ إِنْسَانِيَّةٍ جَدِيدَةٍ يَبْدَأُ مِنَ الْمَحَبَّةِ الَّتِي تَصِيرُ عَمَلًا.
+
+--- english
+> Give us a great heart to love.
+> Give us a strong heart to fight.
+
+New men, creators of history,
+builders of a new humanity.
+New men who live their existence
+as the risk of a long journey.
+
+> Give us a great heart to love.
+> Give us a strong heart to fight.
+
+New men, fighting in hope,
+wayfarers thirsting for truth.
+New men without bridles or chains,
+free men who demand freedom.
+
+> Give us a great heart to love.
+> Give us a strong heart to fight.
+
+New men, loving without borders,
+above race and place.
+New men, at the side of the poor,
+sharing with them roof and bread.
+
+> Give us a great heart to love.
+> Give us a strong heart to fight.
 
 === I cieli | السَّمَاوَاتُ | italiano | italiano
 Non so proprio come far
@@ -2455,6 +3314,47 @@ con tanta gioia dentro al cuor.
 --- spiegazione
 Claudio Chieffo | كْلَاوْدِيُو كْيِيفُّو
 تُعَبِّرُ هَذِهِ التَّرْنِيمَةُ عَنِ الشُّكْرِ وَالْفَرَحِ بِعَطَايَا اللهِ، الَّذِي وَهَبَنَا السَّمَاوَاتِ وَالْعَالَمَ وَالْقُدْرَةَ عَلَى التَّرْنِيمِ وَالْمَحَبَّةِ. وَلَكِنَّ أَعْظَمَ عَطِيَّةٍ هِيَ أَنَّ اللهَ انْحَنَى عَلَى الْإِنْسَانِ وَنَزَلَ مِنَ السَّمَاءِ لِيَسْكُنَ بَيْنَنَا وَيُخَلِّصَنَا. وَتَخْتَتِمُ التَّرْنِيمَةُ بِرَجَاءِ الْحَيَاةِ الْأَبَدِيَّةِ، حَيْثُ يَجْتَمِعُ الْمُؤْمِنُونَ مَعَ الرَّبِّ فِي بَيْتِهِ، وَتَمْتَلِئُ قُلُوبُهُمْ بِفَرَحٍ لَا يَزُولُ. وَهَكَذَا تَرْبِطُ التَّرْنِيمَةُ بَيْنَ جَمَالِ الْخَلِيقَةِ وَسِرِّ التَّجَسُّدِ وَرَجَاءِ اللِّقَاءِ النِّهَائِيِّ بِالْمَسِيحِ.
+
+--- english
+I really don't know what to do
+to thank my Lord:
+he has given me the heavens to gaze at
+and so much joy in my heart.
+
+> He has given me the heavens to gaze at,
+> he has given me a mouth to sing,
+> he has given me the world to love
+> and so much joy in my heart.
+
+He bent down over me
+and came down from heaven
+to dwell among us
+and to save us all.
+
+> He has given me the heavens to gaze at,
+> he has given me a mouth to sing,
+> he has given me the world to love
+> and so much joy in my heart.
+
+When one day I am with him,
+I will live in his house,
+in his house all of gold,
+with so much joy in my heart.
+
+> He has given me the heavens to gaze at,
+> he has given me a mouth to sing,
+> he has given me the world to love
+> and so much joy in my heart.
+
+When one day we are with him,
+we will live in his house,
+in his house all of gold,
+with so much joy in our hearts.
+
+> He has given me the heavens to gaze at,
+> he has given me a mouth to sing,
+> he has given me the world to love
+> and so much joy in my heart.
 
 === Agni Parthene | عَذْرَاءُ يَا أُمَّ الْإِلَهِ | arabo | arabo
 عَذْرَاءُ يَا أُمَّ الْإِلَهِ، يَا طَاهِرَةً نَقِيَّةً
@@ -2751,6 +3651,103 @@ wa-hdīnī min baعdi l-mamāt ḥayātan abadiyyah
 San Nettario di Egina | الْقِدِّيسُ نِكْتَارِيُوسُ الْعَجَائِبِيُّ
 هَذِهِ التَّرْنِيمَةُ الْمَرْيَمِيَّةُ، الْمَعْرُوفَةُ بِاسْمِهَا الْيُونَانِيِّ «أَغْنِي بَارْثِينِي»، نَظَمَهَا الْقِدِّيسُ نِكْتَارِيُوسُ أُسْقُفُ الْمُدُنِ الْخَمْسِ (١٨٤٦–١٩٢٠). وَهِيَ تَسْبِيحَةٌ لِوَالِدَةِ الْإِلَهِ، تُمَجِّدُ طَهَارَتَهَا وَبَتُولِيَّتَهَا وَمَكَانَتَهَا فِي التَّقْلِيدِ الْمَسِيحِيِّ الشَّرْقِيِّ. وَتَسْتَخْدِمُ صُوَرًا كِتَابِيَّةً وَرُمُوزًا لِيتُورْجِيَّةً، مِثْلَ الْجَزَّةِ النَّدِيَّةِ وَالزَّهْرَةِ الَّتِي لَا تَفْسُدُ وَمِينَاءِ الْخَلَاصِ. وَيَتَوَجَّهُ الْمُرَنِّمُ إِلَى الْعَذْرَاءِ مَرْيَمَ طَالِبًا شَفَاعَتَهَا وَمَعُونَتَهَا فِي مُوَاجَهَةِ الْخَطِيئَةِ وَالْمَوْتِ، وَرَاجِيًا الْحَيَاةَ الْأَبَدِيَّةَ مَعَ الْمَسِيحِ.
 
+--- english
+O Virgin, Mother of God, pure and immaculate,
+
+> Rejoice, O Bride unwedded!
+
+pray to your Son, who is God, and have mercy on me.
+
+> Rejoice, O Bride unwedded!
+
+Do not abandon me in life, if I sink into sin,
+
+> Rejoice, O Bride unwedded!
+
+but come to save me and have mercy on me.
+
+> Rejoice, O Bride unwedded!
+
+O Mother of the Lord of all creatures and of the heavenly hosts,
+
+> Rejoice, O Bride unwedded!
+
+O joy of all monks and of pure souls.
+
+> Rejoice, O Bride unwedded!
+
+Lady of the whole world, ever-Virgin,
+
+> Rejoice, O Bride unwedded!
+
+O all-holy one, fulfilment of virginity.
+
+> Rejoice, O Bride unwedded!
+
+O you, higher than the angels and than mankind,
+
+> Rejoice, O Bride unwedded!
+
+praise of all the cherubim and royal acclaim.
+
+> Rejoice, O Bride unwedded!
+
+O song of the seraphim, spirits of heaven,
+
+> Rejoice, O Bride unwedded!
+
+and of the archangels, hosts on high.
+
+> Rejoice, O Bride unwedded!
+
+You are the Virgin Queen and the fleece wet with dew,
+
+> Rejoice, O Bride unwedded!
+
+flower of incorruption and bridal chamber of virginity.
+
+> Rejoice, O Bride unwedded!
+
+You are the harbour of salvation and the joy of mankind,
+
+> Rejoice, O Bride unwedded!
+
+higher than the heavens, radiant and resplendent.
+
+> Rejoice, O Bride unwedded!
+
+Rejoice, O river of delights and everlasting flower,
+
+> Rejoice, O Bride unwedded!
+
+fountain of immortality and branch full of life.
+
+> Rejoice, O Bride unwedded!
+
+I kneel before you in supplication, O temple of holiness:
+
+> Rejoice, O Bride unwedded!
+
+save me, O Virgin, from wicked evils.
+
+> Rejoice, O Bride unwedded!
+
+Hear the voice of my supplication from my afflicted soul,
+
+> Rejoice, O Bride unwedded!
+
+accept from me this hymn and its heartfelt melody.
+
+> Rejoice, O Bride unwedded!
+
+I persist in my supplication: receive me as one close to you,
+
+> Rejoice, O Bride unwedded!
+
+and guide me, after death, to eternal life.
+
+> Rejoice, O Bride unwedded!
+
 === Torna a me, pecorella mia | عُودِي إِلَيَّ يَا خِرَافِي | arabo | arabo
 عُودِي إِلَيَّ يَا خِرَافِي
 عُودِي بِعَزْمٍ لَا تَخَافِي
@@ -2821,6 +3818,28 @@ bidūni khawfin wa-ḍṭirāb
 Fadi Naous | فَادِي نَعُّوس
 هَذِهِ التَّرْنِيمَةُ مِنْ كَلِمَاتِ وَأَلْحَانِ فَادِي نَعُّوس، وَتَسْتَخْدِمُ صُورَةَ الرَّاعِي الَّذِي يُنَادِي خَرُوفَهُ الضَّالَّ لِيَعُودَ إِلَيْهِ. يُعَبِّرُ النَّصُّ عَنْ مَحَبَّةِ اللهِ لِلْإِنْسَانِ وَحُزْنِهِ عَلَى ابْتِعَادِهِ عَنْهُ، وَيُؤَكِّدُ أَنَّ اللهَ لَمْ يَخْلُقِ الْإِنْسَانَ لِلْعَذَابِ وَلَا لِلتُّرَابِ، بَلْ لِلْحَيَاةِ وَالْحُرِّيَّةِ وَالشَّرِكَةِ مَعَهُ. وَتُذَكِّرُنَا التَّرْنِيمَةُ بِالرَّاعِي الصَّالِحِ الَّذِي يَبْحَثُ عَنْ خِرَافِهِ وَيَدْعُوهَا إِلَى الرُّجُوعِ، فَهِيَ دَعْوَةٌ إِلَى التَّوْبَةِ وَالثِّقَةِ بِمَحَبَّةِ اللهِ.
 
+--- english
+Come back to me, my little lamb,
+come back with resolve, do not be afraid;
+go ahead and shed tears in the cold:
+the tears of the eyes are warm.
+Since you went away from my home
+the grass has left my riverbanks.
+
+Why did you want to go far from me?
+Why, when you came from me?
+You forget my design,
+you forget my sorrow:
+in creation I willed
+that you should exist, so that you might sing.
+
+I did not create for torment,
+I did not create you for the dust;
+I brought you into being to live with you,
+with no distance and no exile;
+I made you free in the universe,
+without fear or turmoil.
+
 === Santo | قُدُّوسٌ | arabo | arabo
 قُدُّوسٌ قُدُّوسٌ قُدُّوسٌ
 أَنْتَ الرَّبُّ الْقَوِيُّ
@@ -2860,6 +3879,18 @@ Mubārakuni l-ātī bi-smi r-Rabbi
 --- spiegazione
 Anonimo | مَجْهُول
 تَرْنِيمَةُ «قُدُّوسٌ» جُزْءٌ مِنَ الْقُدَّاسِ الْإِلَهِيِّ. تُرَنَّمُ فِي بِدَايَةِ الصَّلَاةِ الْإِفْخَارِسْتِيَّةِ، وَتُعَبِّرُ عَنْ قَدَاسَةِ اللهِ وَمَجْدِهِ. وَتَتَضَمَّنُ هُتَافَ «هُوشَعْنَا فِي الْأَعَالِي».
+
+--- english
+Holy, holy, holy,
+you are the mighty Lord.
+Heaven and earth
+are full of your immense glory.
+
+> Hosanna in the highest.
+
+Blessed is he who comes in the name of the Lord.
+
+> Hosanna in the highest.
 
 === Padre nostro | أَبَانَا الَّذِي فِي السَّمَاوَاتِ | arabo | arabo
 أَبَانَا الَّذِي فِي السَّمَاوَاتِ
@@ -2906,6 +3937,20 @@ Lākin najjinā mina sh-shirrīri
 --- spiegazione
 A. Attieh (melodia), A. Pierucci OFM (arrangiamento) | أ. عَطِيَّة (اللَّحْن)، أ. بِيرُوتْشِي (التَّوْزِيع)
 صَلَاةُ «أَبَانَا» هِيَ الصَّلَاةُ الَّتِي عَلَّمَهَا يَسُوعُ الْمَسِيحُ لِتَلَامِيذِهِ. تُرَتَّلُ فِي الْقُدَّاسِ وَفِي الصَّلَوَاتِ الْجَمَاعِيَّةِ، وَتُعَبِّرُ عَنْ ثِقَةِ الْمُؤْمِنِينَ بِاللهِ الْآبِ وَطَلَبِ مَغْفِرَتِهِ وَحِمَايَتِهِ.
+
+--- english
+Our Father, who art in heaven,
+hallowed be thy name,
+thy kingdom come,
+thy will be done,
+on earth as it is in heaven.
+
+Give us this day our daily bread,
+and forgive us our sins,
+as we forgive those who sin against us.
+
+And lead us not into temptation,
+but deliver us from the evil one.
 
 === Signore, tu sei la mia via | رَبِّي أَنْتَ طَرِيقِي | arabo | arabo | ringraziamento
 رَبِّي أَنْتَ طَرِيقِي فِي مَعَاثِرِ الْحَيَاةِ
@@ -3022,6 +4067,43 @@ Anta r-rūḥu l-quddūsu anta waḥdaka ilāhun
 Anonimo | مَجْهُول
 تَرْنِيمَةٌ تُرَنَّمُ خَاصَّةً أَثْنَاءَ الْمُنَاوَلَةِ الْمُقَدَّسَةِ. تُعَبِّرُ عَنِ الثِّقَةِ بِيَسُوعَ الْمَسِيحِ وَالرَّجَاءِ فِيهِ فِي الْحَيَاةِ وَعِنْدَ الْمَوْتِ، وَتَطْلُبُ مِنْهُ أَنْ يُعِينَ الْمُتَأَلِّمِينَ وَالْيَائِسِينَ وَالْجَائِعِينَ وَالْخَاطِئِينَ.
 
+--- english
+Lord, you are my way among the stumbling blocks of life,
+Lord, you are my companion at the hour of death.
+
+> You alone have I called upon, O Jesus,
+> in you alone have I hoped, O Jesus.
+> You are the goal of every desire, my God,
+> you are the source of joy.
+> Alleluia, alleluia, alleluia, alleluia.
+
+You are fire for my heart, you are also a breeze,
+you are guidance for my path, you are my beautiful dawn.
+
+> You alone have I called upon, O Jesus,
+> in you alone have I hoped, O Jesus.
+> You are the goal of every desire, my God,
+> you are the source of joy.
+> Alleluia, alleluia, alleluia, alleluia.
+
+Support the suffering, help those who have lost hope,
+feed the hungry, bring sinners back.
+
+> You alone have I called upon, O Jesus,
+> in you alone have I hoped, O Jesus.
+> You are the goal of every desire, my God,
+> you are the source of joy.
+> Alleluia, alleluia, alleluia, alleluia.
+
+You are the light of my path, you are the truth and the life,
+you are the Holy Spirit, you alone are God.
+
+> You alone have I called upon, O Jesus,
+> in you alone have I hoped, O Jesus.
+> You are the goal of every desire, my God,
+> you are the source of joy.
+> Alleluia, alleluia, alleluia, alleluia.
+
 === Ti ringrazio | أَنَا بَاشْكُرَكْ | arabo | arabo
 أَنَا مِتْبَارِكْ بِإِخْوَاتِي وَشَايِفْ صُورْتَكْ جُوَّاهُمْ
 فَرْحَانْ بِوُجُودْهُمْ فِي حَيَاتِي فَرْحَانْ بِوُجُودِي وَيَّاهُمْ
@@ -3110,6 +4192,34 @@ Wa-riḍāk yishbaعnā w-yirfaعnā nishعur bi-ḥalāwa
 Anonimo | مَجْهُول
 تَرْنِيمَةٌ بِاللَّهْجَةِ الْمِصْرِيَّةِ تُعَبِّرُ عَنِ الشُّكْرِ لِلَّهِ عَلَى نِعْمَةِ الْإِخْوَةِ وَالْجَمَاعَةِ. تُؤَكِّدُ أَنَّ الْمُؤْمِنِينَ جَسَدٌ وَاحِدٌ فِي الْمَسِيحِ، وَأَنَّ لِكُلِّ شَخْصٍ قِيمَةً فَرِيدَةً. تُرَنَّمُ عِنْدَ الْمُنَاوَلَةِ.
 
+--- english
+I am blessed by my brothers and sisters, and I see your image in them,
+happy that they are in my life, happy to be with them.
+
+> I thank you, I thank you, I thank you for the one body,
+> I thank you, I thank you for every hand held out to help.
+> I thank you, I thank you
+> for the need that made us feel
+> how much we need one another and how much each one is worth.
+
+Your welcome dwells in our life, your encouragement sows encouragement;
+we see one another with your gaze, and love warms everyone.
+
+> I thank you, I thank you, I thank you for the one body,
+> I thank you, I thank you for every hand held out to help.
+> I thank you, I thank you
+> for the need that made us feel
+> how much we need one another and how much each one is worth.
+
+Love covers our weaknesses and we see the perfection of Christ;
+your favour fills us and lifts us up: we taste its sweetness.
+
+> I thank you, I thank you, I thank you for the one body,
+> I thank you, I thank you for every hand held out to help.
+> I thank you, I thank you
+> for the need that made us feel
+> how much we need one another and how much each one is worth.
+
 === O Maria, Madre di Dio | يَا مَرْيَمْ يَا أُمَّ اللَّهْ | arabo | arabo
 يَا مَرْيَمْ يَا أُمَّ اللَّهْ
 إِبْنِكْ بِالْمَجْدْ تَجَلَّى
@@ -3176,6 +4286,27 @@ Nitlāqā fīki nshallā
 --- spiegazione
 Anonimo | مَجْهُول
 تَرْنِيمَةٌ مَرْيَمِيَّةٌ بِاللَّهْجَةِ الْعَامِّيَّةِ، تُرَنَّمُ فِي خِتَامِ الْقُدَّاسِ. تُمَجِّدُ مَرْيَمَ الْعَذْرَاءَ أُمَّ اللهِ، وَتَطْلُبُ شَفَاعَتَهَا وَإِرْشَادَهَا فِي طُرُقِ الْمَحَبَّةِ، وَتُعَبِّرُ عَنِ الرَّجَاءِ بِاللِّقَاءِ مَعَهَا فِي الْمَجْدِ السَّمَاوِيِّ.
+
+--- english
+O Mary, Mother of God,
+your Son has been revealed in glory.
+Mother of the Redeemer and Mother of creation,
+Mother of all the earth.
+
+O Mary, do not forget us,
+guide us along the ways of love.
+We pray to you with our eyes:
+intercede for those who have prayed.
+
+O Mary, your love is a spring
+of love, and you help those who suffer.
+Pray to your Son Jesus,
+who does not abandon his people.
+
+O Mary, your love is precious,
+O my mother and mother of my children:
+God willing, in the glory of heaven
+we will meet again in you, God willing.
 
 === Quanto sei grande, Signore | مَا أَعْظَمَكْ | arabo | arabo
 يَا سَيِّدِي لَمَّا أَرَى نُجُومَكْ وَكُلَّ مَا يَدُورُ فِي الْأَفْلَاكْ
@@ -3268,6 +4399,35 @@ Lahu muraddidan mā aعẓamak
 Carl Boberg · 1885 | كَارْل بُوبِرْغ · ١٨٨٥
 تَرْجَمَةٌ عَرَبِيَّةٌ لِلتَّرْنِيمَةِ السُّوِيدِيَّةِ الْمَعْرُوفَةِ بِالْإِنْكِلِيزِيَّةِ «How Great Thou Art». تُمَجِّدُ عَظَمَةَ اللهِ فِي الْخَلِيقَةِ وَفِي مَحَبَّتِهِ الَّتِي ظَهَرَتْ فِي بَذْلِ ابْنِهِ، وَتُعَبِّرُ عَنِ الرَّجَاءِ بِمَجِيءِ الْمَسِيحِ وَاللِّقَاءِ بِهِ فِي الْمَجْدِ. تُرَنَّمُ فِي بِدَايَةِ الْقُدَّاسِ.
 
+--- english
+O Lord, when I gaze upon your stars and all that moves in the heavens,
+when I hear the voice of the thunder among your clouds,
+all this your hands have made.
+
+> My soul sings: my Saviour, how great you are, how great you are!
+> My soul sings: my Saviour, how great you are, how great you are!
+
+And when I walk in the woods and hear the birds singing in the branches,
+the water gathers from the mountains
+and its murmur joins in the melodies.
+
+> My soul sings: my Saviour, how great you are, how great you are!
+> My soul sings: my Saviour, how great you are, how great you are!
+
+And whenever I remember how my Lord gave his Son for sinners,
+by his death he took away all my sin
+and brought me back to walk in his grace.
+
+> My soul sings: my Saviour, how great you are, how great you are!
+> My soul sings: my Saviour, how great you are, how great you are!
+
+When Christ appears in victory and takes me with him up to heaven,
+full of joy I will bow down in adoration
+before him, repeating: how great you are!
+
+> My soul sings: my Saviour, how great you are, how great you are!
+> My soul sings: my Saviour, how great you are, how great you are!
+
 === Maranathà, vieni Gesù | مَارَانَاثَا، تَعَا يَسُوعْ | arabo | arabo
 > مَارَانَاثَا، تَعَا يَسُوعْ،
 > مَلِّي الدِّنِي مَجْدَ السَّمَا
@@ -3349,6 +4509,32 @@ qām Yasūع al-ḥabīb.
 --- spiegazione
 Anonimo | مَجْهُول
 تَرْنِيمَةٌ بِاللَّهْجَةِ الشَّامِيَّةِ لِزَمَنِ الْمَجِيءِ وَالْمِيلَادِ. «مَارَانَاثَا» كَلِمَةٌ آرَامِيَّةٌ مَعْنَاهَا «تَعَالَ أَيُّهَا الرَّبُّ». تَطْلُبُ مَجِيءَ يَسُوعَ، وَتَتَأَمَّلُ فِي مِيلَادِهِ لِلْأَطْفَالِ وَالْمَجُوسِ وَالرُّعَاةِ وَالْفُقَرَاءِ، وَفِي مَوْتِهِ عَلَى الصَّلِيبِ وَقِيَامَتِهِ، وَالْجَوَابُ دَائِمًا: «بِحُبٍّ كَثِيرٍ».
+
+--- english
+> Maranatha, come, Jesus,
+> fill the world with the glory of heaven.
+> The Spirit says: "Jesus is coming";
+> the feast is near, the wedding of heaven.
+
+You came, and a light lit up the house on Christmas night;
+a voice says: "I love you so much."
+You came for the children, for the Magi, for the shepherds,
+you came for the poor.
+
+> Maranatha, come, Jesus,
+> fill the world with the glory of heaven.
+> The Spirit says: "Jesus is coming";
+> the feast is near, the wedding of heaven.
+
+Why did the King of glory choose to die on the cross?
+A voice answers: "I love you so much."
+So he conquered evil, poured out the Spirit, obeyed the Father,
+and Jesus, the Beloved, is risen.
+
+> Maranatha, come, Jesus,
+> fill the world with the glory of heaven.
+> The Spirit says: "Jesus is coming";
+> the feast is near, the wedding of heaven.
 
 === Luntane, cchiù luntane | بَعِيدًا، أَبْعَدَ فَأَبْعَدَ | altre | abruzzese
 Pe cantà sta chiarità
@@ -3441,6 +4627,35 @@ con questi sospiri tu devi venire.
 Luigi Illuminati / Antonio Di Jorio | لُوِيجِي إِلُّومِينَاتِي / أَنْطُونْيُو دِي يُورْيُو
 أُغْنِيَةٌ شَعْبِيَّةٌ بِلَهْجَةِ مِنْطَقَةِ أَبْرُوتْسُو (وَسَطَ إِيطَالِيَا)، كَتَبَ كَلِمَاتِهَا لُوِيجِي إِلُّومِينَاتِي وَلَحَّنَهَا أَنْطُونْيُو دِي يُورْيُو. يَتَأَمَّلُ الْمُغَنِّي السَّمَاءَ الْمُرَصَّعَةَ بِالنُّجُومِ وَالْبَحْرَ فِي اللَّيْلِ، فَيَنْبَعِثُ مِنْ قَلْبِهِ نَشِيدٌ لَا يُمْكِنُ كَبْتُهُ، وَيَشْتَاقُ إِلَى نُورٍ أَجْمَلَ وَأَبْعَدَ مِنَ النُّجُومِ. وَ«الْبَارَانْزَا» قَارِبُ صَيْدٍ تَقْلِيدِيٌّ عَلَى سَاحِلِ الْبَحْرِ الْأَدْرِيَاتِيكِيِّ.
 
+--- english
+To sing of this brightness
+I feel my heart tremble!
+All this starry sky,
+all this sea that makes me dream.
+But for you, only for you,
+there rises from my soul,
+in the midst of this sky, this sea,
+a song that cannot be held back.
+
+> Far away, farther away
+> than the faraway stars,
+> shines the most beautiful light
+> that makes my heart sing.
+
+Sailor, we must row
+through all this brightness;
+the sail sings in the wind
+a great song that goes far away:
+you know where this soul
+wants to go so as not to die.
+Beautiful fishing boat, far away,
+with these sighs you must come.
+
+> Far away, farther away
+> than the faraway stars,
+> shines the most beautiful light
+> that makes my heart sing.
+
 === All'ombra della tua protezione | فِي ظِلِّ حِمَايَتِكِ | arabo | arabo | maria
 > فِي ظِلِّ حِمَايَتِكِ نَلْتَجِئُ يَا مَرْيَمْ
 > لَا تَرُدِّي طِلْبَتَنَا عِنْدَمَا نَدْعُوكِ
@@ -3511,6 +4726,28 @@ Yabghūna l-mazīdā minki kulla ḥīn
 Anonimo | مَجْهُول
 تَرْنِيمَةٌ مَرْيَمِيَّةٌ مُسْتَوْحَاةٌ مِنْ أَقْدَمِ صَلَاةٍ إِلَى الْعَذْرَاءِ، «تَحْتَ ذَيْلِ حِمَايَتِكِ» (Sub tuum praesidium). نَلْجَأُ فِيهَا إِلَى حِمَايَةِ مَرْيَمَ، وَنُنَادِيهَا بِأَلْقَابِهَا: بَابُ السَّمَاءِ، وَأُمُّ الْفِدَاءِ، وَيَنْبُوعُ الرَّجَاءِ، وَنُورُ الْهُدَى، وَنَطْلُبُ رَحْمَتَهَا وَشَفَاعَتَهَا.
 
+--- english
+> In the shadow of your protection we take refuge, O Mary:
+> do not reject our plea when we call upon you.
+
+O pride of all creation, O best of all,
+O sea of gifts flowing through the world.
+
+> In the shadow of your protection we take refuge, O Mary:
+> do not reject our plea when we call upon you.
+
+O gate of heaven, O Mother of redemption,
+O spring of hope, O guiding light.
+
+> In the shadow of your protection we take refuge, O Mary:
+> do not reject our plea when we call upon you.
+
+Have mercy on your servants who have stayed faithful,
+who long for more of you always, at every moment.
+
+> In the shadow of your protection we take refuge, O Mary:
+> do not reject our plea when we call upon you.
+
 === Il Signore è il mio pastore | الرَّبُّ رَاعِيَّ | arabo | arabo
 > الرَّبُّ رَاعِيَّ فَلَا يُعْوِزُنِي شَيْءْ
 > فِي مَرَاعٍ خَصِيبَةٍ يُقِيلُنِي
@@ -3571,6 +4808,25 @@ Li-annaka maعī, عaṣāka wa-عukkāzuka humā yuعazziyāninī
 --- spiegazione
 Salmo 23 (22) | الْمَزْمُورُ ٢٣
 تَرْنِيمَةٌ عَلَى كَلِمَاتِ الْمَزْمُورِ الثَّالِثِ وَالْعِشْرِينَ، «الرَّبُّ رَاعِيَّ». يُصَوِّرُ الْمُرَنِّمُ اللهَ رَاعِيًا صَالِحًا يَقُودُ خِرَافَهُ إِلَى الْمَرَاعِي وَالْمِيَاهِ، وَيَحْمِيهَا حَتَّى فِي وَادِي ظِلَالِ الْمَوْتِ، فَلَا تَخَافُ لِأَنَّهُ مَعَهَا.
+
+--- english
+> The Lord is my shepherd: I lack nothing.
+> In green pastures he makes me lie down,
+> to still waters he leads me.
+
+He restores my soul, he leads me
+along paths of righteousness for his name's sake.
+
+> The Lord is my shepherd: I lack nothing.
+> In green pastures he makes me lie down,
+> to still waters he leads me.
+
+Even though I walk through a dark valley, I fear no evil,
+for you are with me; your rod and your staff give me comfort.
+
+> The Lord is my shepherd: I lack nothing.
+> In green pastures he makes me lie down,
+> to still waters he leads me.
 
 === I wonder as I wander | أَتَعَجَّبُ وَأَنَا أَسِيرُ | altre | inglese
 I wonder as I wander, out under the sky,
@@ -3681,6 +4937,32 @@ Guido Clericetti / Adriana Mascagni | غْوِيدُو كْلِيرِيتْشِ�
 
 # ===================== CANTI DEL RITO MARONITA =====================
 
+--- english
+> There is no one who loves the moon
+> like the stars of the sky!
+> There is no one who loves the shore
+> like the waves of the sea!
+
+How much I love you, you know:
+I would like to stay with you for ever...
+And instead I must leave:
+but love must not end.
+
+> There is no one who loves the moon
+> like the stars of the sky!
+> There is no one who loves the shore
+> like the waves of the sea!
+
+I love you too, you know:
+I would like to stay with you for ever...
+even if you go away,
+we will stay together, because
+
+> when the moon sets far away,
+> the waiting remains in the sky;
+> when the shore disappears far away,
+> the waiting remains on the sea!
+
 === È sorta la luce | أَشْرَقَ النُّورُ | maronita | arabo | ingresso
 > أَشْرَقَ النُّورُ عَلَى الأَبْرَارْ
 > وَالفَرَحُ عَلَى مُسْتَقِيمِي القُلُوبْ
@@ -3737,6 +5019,25 @@ Wa-anāra عuyūnanā l-muẓlima
 Waṣaعida ilā abīhi l-عaliyyi
 Wa-innahu ātin bimajdin عaẓīmin
 Yunīru l-عuyūna llatī ntaẓarathu
+
+--- english
+> Light has dawned upon the righteous
+> and joy upon the upright of heart.
+
+Jesus Christ, our Lord, has risen
+for us from the bosom of the Father:
+he came and saved us from darkness,
+and with his burning light he has enlightened us.
+
+Day has poured out upon mankind
+and the power of the night has been defeated;
+from his light a light has dawned upon us
+that has enlightened our darkened eyes.
+
+He has accomplished salvation and given us life,
+and has ascended to his Father, the Most High;
+and he will come in great glory
+to enlighten the eyes that have waited for him.
 
 === Sulla croce | فَوْقَ الصَّلِيبِ | maronita | arabo | ingresso
 فَوْقَ الصَّلِيبْ، مَاتَ رَبُّ الأَكْوَانْ
@@ -3800,6 +5101,26 @@ Qad suqīta khallan wamurran,
 Waraḍīta bi-ṣ-ṣalbi ḥurran
 Ḍummanā biyadayka, wa-jtadhibnā ilayk
 
+--- english
+On the cross the Lord of the universe has died:
+a fearful mystery, the mystery of man's Redeemer.
+His love is blood poured out,
+his heart is water gushing forth:
+oh, unheard-of love, wondrous love of the Redeemer!
+
+Mystery of salvation, how could they fail to know you?
+Lord of life, how could they fail to adore you?
+You are the truth:
+fill our hearts;
+light of truth, illumine our path;
+in life and in death grant us to stand firm.
+
+My Lord Jesus, you are the beloved Redeemer,
+you are lifted up on the wood of the cross;
+they gave you vinegar and gall to drink,
+and freely you accepted the cross:
+hold us in your hands and draw us to you.
+
 === Maria Vergine | مَرْيَمُ العَذْرَاءُ | maronita | arabo | offertorio
 مَرْيَمُ العَذْرَاءُ، نَسْمَةُ الأَرْجَاءِ
 يَا نَجْمًا ظَهَرَ فَوْقَ الشَّمْسِ وَالقَمَرِ
@@ -3821,6 +5142,12 @@ Yakshifu wajha s-samāʾi,
 Yansuju laḥna r-rajāʾi
 Min عumqi sirri l-fidāʾi,
 Yarsumu khalāṣa l-bashari
+
+--- english
+Virgin Mary, breath that fills every place,
+O star that appeared above the sun and the moon,
+unveiling the face of heaven and weaving the song of hope:
+from the depths of the mystery of redemption she traces the salvation of mankind.
 
 === Lyoldat Aloho (Alla Madre di Dio) | لِيِلْدَتْ أَلُّهُ | maronita | siriaco | offertorio
 لِيِلْدَتْ أَلُّهُ نْهُو دُوخْرُنُا
@@ -3849,6 +5176,13 @@ Lyeldat Allōh nehwē dukhrōnō
 B-arbaع fenyōtā, oy em mlīt raḥmē
 Nbiyyē w-shlīḥē w-sohdē w-zaddīqē عam qaddīshē
 W-kulhun tegmē w-sharbōtā netlūn lah ṭūb b-عeddعīdah
+
+--- english
+Let the Mother of God be remembered
+in the four corners of the earth:
+O Mother full of mercy!
+Prophets and apostles, martyrs and the righteous, together with the saints,
+and all the hosts and generations, call her blessed on her feast.
 
 === Beati gli operatori di pace | طُوبَى لِفَاعِلِي السَّلَامِ | maronita | arabo | pace
 > طُوبَى لِفَاعِلِي السَّلَامِ
@@ -3890,6 +5224,20 @@ Salāmu l-masīḥi yuṭaععimu l-ḥayāta khulūd
 Salāmu l-masīḥi yabdaʾu bidarbi ṣ-ṣalībi
 Salāmu l-masīḥi yantahī biluqyā l-ḥabībi
 
+--- english
+> Blessed are the peacemakers,
+> for they shall be called children of God.
+
+A peace has come to us, and its name was Jesus;
+a peace has come to us,
+and our eyes have said goodbye to tears.
+
+The peace of Christ turns thorns into roses;
+the peace of Christ grafts eternity into life.
+
+The peace of Christ begins on the way of the cross;
+the peace of Christ ends in the meeting with the Beloved.
+
 === Davanti al tuo calice | أَمَامَ كَأْسِكَ | maronita | arabo | frazione
 أَمَامَ كَأْسِكَ تَنْحَنِي الرُّؤُوسُ،
 تَخْفُقُ القُلُوبُ
@@ -3918,6 +5266,15 @@ Binūrika l-muḍīʾi
 Amāma kaʾsika nahtifu bi-d-duعāʾi
 Nadعū bismika, nuḥāwiru s-samāʾa
 Fa-stajib lanā
+
+--- english
+Before your chalice heads bow, hearts beat,
+lips murmur and eyes dream
+of your shining light.
+
+Before your chalice we raise our prayer,
+we call upon your name, we converse with heaven:
+hear us.
 
 === Mio Dio, a te ho innalzato | إِلَهِي رَفَعْتُ إِلَيْكَ | maronita | arabo | frazione
 > إِلَهِي رَفَعْتُ إِلَيْكَ يَدَيَّ
@@ -3959,6 +5316,19 @@ Ilāhī, hādhā jasaduka,
 Hādhā damuka ṭ-ṭāhiru
 Fa-ghsil yā rabbī khaṭāyā l-عālam
 Litaḥyā birūḥika anfusunā
+
+--- english
+> My God, to you I have lifted up my hands
+> that carry the Body: receive it;
+> and the chalice, in which the Blood is blessed.
+
+My God, this is the sign of the world's redemption:
+in it there is joy, in it there is truth
+and peace of heart.
+
+My God, this is your Body, this is your pure Blood:
+wash away, my Lord, the sins of the world,
+so that our souls may live by your Spirit.
 
 === Io sono il chicco di grano | إِنِّي حَبَّةُ القَمْحِ | maronita | arabo | comunione
 إِنِّي حَبَّةُ القَمْحِ،
@@ -4016,6 +5386,25 @@ Bi-l-majdi yawmī ātin,
 Fī khafqi naṣrin ḥayyin
 Yaعlū hāmāti d-duhūr
 Idh innī nūrun min nūr
+
+--- english
+I am the grain of wheat:
+I have tasted death in order to live;
+my heart, pierced by the spear,
+has quenched the world's thirst with its love,
+living spiritual food.
+
+The Lord said to the apostles:
+"Why are you sad?
+Do not grieve, do not be troubled:
+there is no power in the world
+that can overcome one who loves.
+
+My day is coming in glory,
+rising from a sea of light,
+in the pulse of a living victory that towers over the summits of the ages,
+
+for I am light from light."
 
 === Convertitevi al Signore | تُوبُوا إِلَى الرَّبِّ | maronita | arabo | comunione
 > تُوبُوا إِلَى الرَّبِّ،
@@ -4076,6 +5465,23 @@ Aw abkama l-عāru famī
 Nabaḍātu ḥubbika faltazal,
 Ḥattā n-nihāyati fī damī
 
+--- english
+> Turn to the Lord, for the Kingdom is near;
+> return to love: whoever leaves it is a stranger.
+
+From the depths of my sins I have cried out:
+hear the voice of my prayer;
+I have hoped for nothing but your face:
+to meet it is the banquet of my hope.
+
+Give a drop of your tenderness,
+and the desert becomes a promise;
+or give my eyes a tear:
+in its hollow I will become a child again.
+
+And if shame overwhelms me or disgrace silences my mouth,
+may the heartbeats of your love remain in my blood until the end.
+
 === Beati gli invitati | طُوبَى لِلْمَدْعُوِّينَ | maronita | arabo | comunione
 > طُوبَى لِلْمَدْعُوِّينَ
 > إِلَى وَلِيمَةِ الحَمَلِ
@@ -4133,6 +5539,23 @@ Ilā mawāniʾi l-jiyāعi l-mahjūrati,
 Daعnī atعabu ka-d-dawālī
 Min fayḍi l-maḥabbati
 
+--- english
+> Blessed are those invited to the banquet of the Lamb!
+> Come, hasten to the great supper of God.
+> Blessed are those invited to the banquet of the Lamb!
+
+The grape harvest does not end:
+the harvest of life;
+the reaping does not end:
+the reaping of love;
+the crops do not end:
+the crops of mercy.
+
+Come, wash me and I shall be clean, eternal spring,
+ships laden with the wheat of peace
+bound for the forsaken harbours of the hungry, wheat of peace.
+Let me grow weary like the vines from the overflowing of love.
+
 === Lascia ogni cosa | اُتْرُكْ كُلَّ شَيْءٍ | maronita | arabo | ringraziamento
 > اُتْرُكْ كُلَّ شَيْءٍ وَاتْبَعْنِي
 > وَأَنَا أَكُونُ لَكَ نَصِيبًا
@@ -4189,6 +5612,25 @@ Naẓartu fī عaynayka wa-aḥbabtuka
 عaraftu mā fī qalbika, taعāl
 Arḍuka l-عaṭshā li-l-ḥubbi wa-s-salām
 Taṣrukhu ilayka, taعāl
+
+--- english
+> Leave everything and follow me,
+> and I will be your inheritance.
+
+Leave everything: everything will be given to you;
+take up the cross: come!
+You will find rest and peace;
+you will not be disappointed: come!
+
+Wherever you dwell, I dwell too;
+my face will not be hidden: come!
+I have chosen you as my helper;
+the Most High calls you: come!
+
+I looked into your eyes and I loved you;
+I have known what is in your heart: come!
+Your land, thirsting for love and peace,
+cries out to you: come!
 
 === Pietà, Signore dell'universo | حَنَانَكَ يَا رَبَّ الأَكْوَانِ | maronita | arabo | ringraziamento
 > حَنَانَكَ يَا رَبَّ الأَكْوَانِ،
@@ -4286,6 +5728,36 @@ Ladayka wakulla rajāʾī
 Fa-anta malādhī wamaʾālī,
 Ladayka wafīka najātī
 
+--- english
+> Have mercy, Lord of the universe:
+> to you I have lifted up my prayer;
+> if I live,
+> it is thanks to faith that my life has meaning and dignity.
+
+I heard your call, my Lord,
+resounding in my depths,
+an echo answering in my heart to the melody that throbs there;
+so I have walked my road led by you,
+with the thirst of one who longs
+for your clear, sweet spring
+to quench my desires.
+
+The roar of the sea and the rumble of thunder frighten me,
+but at dawn I find comfort in you,
+in the fullness of your goodness;
+O Creator of the universe, who knows,
+if not you, the mystery of existence?
+How many mysteries are in you, Lord, and how many wondrous signs!
+
+My God, if I call upon you,
+no one answers my cry but you;
+and when I am crushed by my burdens,
+my consolation is that you welcome me.
+I have laid before you my desires,
+my expectations and all my hope:
+you are my refuge and my goal;
+with you and in you is my salvation.
+
 === Ho mangiato il tuo Corpo | قَدْ أَكَلْتُ جَسَدَكَ | maronita | arabo | ringraziamento
 قَدْ أَكَلْتُ جَسَدَكَ المُقَدَّسْ،
 لَا تَأْكُلْنِي النَّارْ
@@ -4320,6 +5792,17 @@ Walā tūqifnī maعa l-jidāʾi
 Fī l-jānibi l-aysari
 Bal maعa l-khirāfi āli l-yamīni,
 Usabbiḥuka madā l-adhāri
+
+--- english
+I have eaten your holy Body:
+let not the fire consume me;
+and may my eye, which has been touched by it,
+see your mercy.
+Here I have not been a stranger to your mysteries:
+do not leave me outside your presence;
+do not set me with the goats on the left,
+but with the sheep, those on the right,
+and I will praise you for ever and ever.
 
 === La notte di Natale | لَيْلَةُ المِيلَادِ | maronita | arabo | ringraziamento
 > لَيْلَةَ المِيلَادْ يُمْحَى البُغْضُ
@@ -4396,6 +5879,31 @@ Akūnu fī l-mīlād
 عindamā tadhūbu nafsī fī kayāni llāhi
 Akūnu fī l-mīlād
 
+--- english
+> On Christmas night hatred is wiped away,
+> on Christmas night the earth blossoms,
+> on Christmas night war is buried,
+> on Christmas night love springs up.
+
+When we give the thirsty a glass of water,
+we are in Christmas;
+when we clothe the naked with a garment of love,
+we are in Christmas;
+when we wipe the tears from people's eyes,
+we are in Christmas;
+when we spread hope over hearts,
+we are in Christmas.
+
+When I embrace my companion without deceit,
+I am in Christmas;
+when the spirit of revenge dies in me,
+I am in Christmas.
+
+When the hardness in my heart turns to ashes,
+I am in Christmas;
+when my soul melts into the being of God,
+I am in Christmas.
+
 === Signore, fa' di me uno strumento della tua pace | يَا رَبِّ اسْتَعْمِلْنِي لِسَلَامِكَ | maronita | arabo | ringraziamento
 يَا رَبِّ، اسْتَعْمِلْنِي لِسَلَامِكَ
 فَأَضَعَ الحُبَّ حَيْثُ البُغْضْ
@@ -4428,6 +5936,17 @@ Wa-l-īmāna ḥaythu sh-shakk
 Wa-r-rajāʾa ḥaythu l-yaʾs
 Wa-n-nūra ḥaythu ẓ-ẓulma
 Wa-l-faraḥa ḥaythu l-kaʾāba
+
+--- english
+Lord, make me an instrument of your peace:
+where there is hatred, let me bring love,
+where there is injury, pardon,
+where there is discord, union,
+where there is error, truth,
+where there is doubt, faith,
+where there is despair, hope,
+where there is darkness, light,
+where there is sadness, joy.
 
 === O Cristo, venuto come luce | يَا مَسِيحًا | maronita | arabo | ringraziamento
 > يَا مَسِيحًا جِئْتَ نُورًا
@@ -4488,6 +6007,23 @@ Wasmuka ṣ-ṣāfī maḥabba
 Faعurifnā bi-ḍ-ḍiyāʾi,
 Bismika, ash-shaعba l-amīn
 
+--- english
+> O Christ, you came as light to enlighten the world;
+> you came as love, as forgiveness,
+> as comfort for the wretched.
+
+You came to lift oppression from us,
+from the toiling peoples,
+so that love may reign in us, if we stand firm and faithful.
+
+You, Lord of heaven, wanted us as a people for glory,
+and we were clothed in splendour on the day you came to earth as Lord.
+
+Receive us in hope:
+your pure seal is love;
+so we have been recognised in the light,
+in your name, as the faithful people.
+
 === A te le rose, Maria | إِلَيْكِ الوَرْدُ يَا مَرْيَمُ | maronita | arabo | maria
 > إِلَيْكِ الوَرْدُ يَا مَرْيَمْ
 > يُهْدَى مِنْ أَيَادِينَا
@@ -4541,6 +6077,22 @@ Waḍīqun عanhu lā narḍā
 Ghadawnā kullunā marḍā
 Walaysa fīnā siwāki
 Man yudāwīnā
+
+--- english
+> To you, Mary, the roses
+> offered by our hands:
+> come and receive from us
+> the pledge of a sincere love, with our good wishes.
+
+At the doors there are children
+with so many hopes in life;
+the heart melts when they say:
+"Have pity on us, hunger is consuming us."
+
+Wars fill the earth,
+and an anguish we cannot accept;
+we have all become sick,
+and among us there is no one who can heal us but you.
 
 === L'anima mia magnifica il Signore | تُعَظِّمُ نَفْسِي الرَّبَّ | maronita | arabo | maria
 > تُعَظِّمُ نَفْسِي الرَّبَّ،
@@ -4604,6 +6156,24 @@ Warafaعa l-mutawāḍiعīna
 Ashbaعa l-jiyāعa khayran,
 Wa-l-aghniyāʾa arsalahum fārighīna
 
+--- english
+> My soul magnifies the Lord, and my spirit rejoices in God
+> my Saviour,
+> for he has looked upon the lowliness of his handmaid.
+> From now on all generations will call me blessed:
+> the Almighty has done great things for me,
+> great things he has done for me.
+
+And holy is his name:
+his mercy is from generation to generation on those who fear him.
+
+He has shown the strength of his arm,
+he has scattered the proud in the thoughts of their hearts.
+
+He has cast down the mighty from their thrones and lifted up the lowly;
+he has filled the hungry with good things
+and sent the rich away empty.
+
 === Il tuo amore, Maria | حُبُّكِ يَا مَرْيَمُ | maronita | arabo | maria
 > حُبُّكِ يَا مَرْيَمْ غَايَةُ المُنَى
 > يَا أُمَّ المُعَظَّمْ، كُونِي أُمَّنَا
@@ -4666,6 +6236,27 @@ Yawman fī jahannam mithla l-kāfirīn
 
 Man mithluki yarḥam bayna l-ummahāt?
 Lā tansaynā Maryam fī waqti l-mamāt
+
+--- english
+> Your love, Mary, is our greatest desire;
+> Mother of the glorified God, be our mother.
+> Hail, hail to you, Mary!
+> Hail, hail to you, Mary!
+
+Your Son on the cross entrusted us to you,
+he gave you to us in the person of the beloved disciple.
+
+As to a tender mother we run to you:
+show your help to your children.
+
+We ask you for protection from every evil;
+redouble your care at the hour of death.
+
+Never, Mary, may it be the lot of one who worships God
+to end in hell like one who does not believe.
+
+Who among mothers is as merciful as you?
+Do not forget us, Mary, at the hour of death.
 
 === Ave a te, Maria | عَلَيْكِ السَّلَامُ | maronita | arabo | maria
 > عَلَيْكِ السَّلَامُ بِلَا مَلَلْ
@@ -4745,6 +6336,32 @@ Falā taqṭaعī عannā l-hibāt
 Yā umma muعṭīnā l-ḥayāh
 Bārī l-barāyā mina l-azal
 
+--- english
+> Hail to you, we never tire of saying,
+> O star of the sea and of hope,
+> O Mother of the eternal Lord,
+> you who remain ever virgin.
+
+By the greeting that Gabriel
+addressed to you on God's behalf,
+give us back the peace we have lost
+through the sins we have committed.
+
+You are rich in graces,
+we, your children, are in misery:
+have mercy on us when we repent,
+for whoever comes to you obtains hope.
+
+You have become our mother for ever,
+and your tenderness has filled us;
+so we cast our sorrows upon you
+and find joy again.
+
+Do not cease to give us your graces,
+now and at the hour of death,
+O Mother of the one who gives us life,
+the Creator of all things from eternity.
+
 === La gloria di Maria | مَجْدُ مَرْيَمَ يَتَعَظَّمُ | maronita | arabo | maria
 > مَجْدُ مَرْيَمْ يَتَعَظَّمْ
 > فِي المَشَارِقِ وَالغُرُوبْ
@@ -4815,6 +6432,24 @@ Naẓrata l-ummi l-ḥanūn
 Asعidīnā, sāعidīnā
 عindamā nalqā l-manūn
 
+--- english
+> The glory of Mary rises in the east and in the west:
+> they have honoured her, exalted her, crowned her queen in their hearts.
+
+The Lord of all the worlds looked upon her and chose her,
+and from the moment he created her he preserved her from every stain.
+
+She shines and is lifted high, her light never sets;
+and when she received grace she said:
+"All nations will call me blessed."
+
+She is your hope in misfortune:
+listen, sinners!
+Do not be afraid to run beneath her protection and ask for help.
+
+Remember us and look on us with the gaze of a tender mother;
+make us happy and help us when we come to meet death.
+
 === Madre di Dio, Madre della vita | يَا أُمَّ اللهِ أُمَّ الحَيَاةِ | maronita | arabo | maria
 يَا أُمَّ اللهِ، أُمَّ الحَيَاةْ
 كُونِي لَنَا خَيْرَ صَلَاةْ
@@ -4853,6 +6488,19 @@ Sallamaki sirran عajīb
 Unshurī n-nūr yā umma n-nūr
 Fī darbinā, fī qalbinā
 Kay nalqā n-nūr fī rabbinā
+
+--- english
+O Mother of God, Mother of life,
+be for us the most beautiful prayer
+before God, so that we may find his favour.
+
+Your Son on the cross
+entrusted to you a wonderful mystery:
+he made you Mother of the beloved disciple.
+
+Spread the light, O Mother of light,
+on our road, in our hearts,
+so that we may meet the light in our Lord.
 
 === Vergine Maria, più splendente del sole | يَا مَرْيَمُ البِكْرُ | maronita | arabo | maria
 يَا مَرْيَمُ البِكْرُ
@@ -4895,6 +6543,16 @@ Yā najmata ṣ-ṣubḥi
 Shiععī fī maعābidinā
 Wanawwirī عaqlanā
 Wa-s-samعa wa-l-baṣarā
+
+--- english
+O Virgin Mary, you have surpassed the sun and the moon
+and every star that runs in the orbits of the sky.
+
+O Mother of Jesus, my mother and my hope,
+do not abandon me when I fall into sin.
+
+O morning star, shine in our churches
+and enlighten our minds, our hearing and our sight.
 
 === The things that I see | مَا أَرَاهُ | altre | inglese
 > The things that I see
@@ -5140,3 +6798,21 @@ Fa-matā taعrifu dhātī kunha dhātī? Lastu adrī!
 --- spiegazione
 Elia Abu Madi · Abdel Halim Hafez · Mohammed Abdel Wahab | إِيلِيَّا أَبُو مَاضِي · عَبْدُ الْحَلِيمِ حَافِظ · مُحَمَّد عَبْدُ الْوَهَّاب
 مَقَاطِعُ مِنْ قَصِيدَةِ «الطَّلَاسِمِ» لِلشَّاعِرِ إِيلِيَّا أَبِي مَاضِي، غَنَّاهَا عَبْدُ الْحَلِيمِ حَافِظ بِلَحْنِ مُحَمَّد عَبْدِ الْوَهَّاب. يَتَسَاءَلُ فِيهَا الْإِنْسَانُ عَنْ أَصْلِهِ وَطَرِيقِهِ وَذَاتِهِ، وَيَخْتِمُ كُلَّ مَقْطَعٍ بِقَوْلِهِ: «لَسْتُ أَدْرِي».
+
+--- english
+I came, I know not from where, but I came,
+and I saw a road before me in the world, and I walked.
+And I will go on walking, whether I want to or not.
+How did I come? How did I see my road? I do not know!
+
+Where are my laughter and my tears, from when I was a little child?
+Where are my ignorance and my playfulness, from when I was a branch in blossom?
+Where are my dreams, which came with me wherever I went?
+They have all been lost, but how were they lost? I do not know!
+
+I remember nothing of my past life,
+I know nothing of my life to come.
+I remember nothing of my past life,
+I know nothing of my life to come.
+I have a self, but I do not know what it is:
+when will my self know the essence of my self? I do not know!

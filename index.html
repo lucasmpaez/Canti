@@ -557,19 +557,25 @@ function parseCanti(txt){
       const secK=(f[2]||"").toLowerCase(), lgK=(f[3]||"").toLowerCase();
       const lang=LANGMAP[lgK]||(SECMAP[secK]==="arabi"?"ar":SECMAP[secK]==="ita"?"it":"xx");
       let id=slugT(title);if(seen[id])id+="-"+(++seen[id]);else seen[id]=1;
-      cur={id,title,title_ar:f[1]||"",sec:SECMAP[secK]||(lang==="ar"?"arabi":lang==="it"?"ita":"altre"),lang,mom:MOMMAP[(f[4]||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")]||"",body:"",translit_ar:"",trad_ar:"",trad_it:"",note_ar:"",order:5000+out.length};part="body";continue}
+      cur={id,title,title_ar:f[1]||"",sec:SECMAP[secK]||(lang==="ar"?"arabi":lang==="it"?"ita":"altre"),lang,mom:MOMMAP[(f[4]||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")]||"",body:"",translit_ar:"",trad_ar:"",trad_it:"",trad_en:"",note_ar:"",order:5000+out.length};part="body";continue}
     if(!cur)continue;
     const m=l.match(/^---\s*(pronuncia|pronunciación|نطق|traslitterazione|spiegazione|explicación|nota|شرح)\s*-*$/i);
     const mt=l.match(/^---\s*(traduzione|traducción|traduccion|ترجمة|الترجمة)\s*-*$/i);if(mt){part="trad_ar";continue}
     if(/^---\s*(italiano|traduzione italiana|إيطالي|الإيطالية)\s*-*$/i.test(l)){part="trad_it";continue}
+    if(/^---\s*(english|inglese|inglés|ingles|traduzione inglese|إنجليزي|الإنجليزية)\s*-*$/i.test(l)){part="trad_en";continue}
     if(m){part=/spieg|explic|nota|شرح/i.test(m[1])?"note_ar":"translit_ar";continue}
     cur[part]+=(cur[part]?"\n":"")+l;
   }
   if(cur)out.push(cur);
   return out.map(s=>{let n=s.note_ar.trim(),author="",author_ar="";const ls=n.split("\n");if(ls[0]&&/[A-Za-zÀ-ÿ]/.test(ls[0])){const ap=ls[0].split("|");author=ap[0].trim();author_ar=(ap[1]||"").trim();n=ls.slice(1).join("\n").trim()}
-    return {...s,author,author_ar,body:s.body.trim(),translit_ar:s.translit_ar.trim(),trad_ar:s.trad_ar.trim(),trad_it:s.trad_it.trim(),note_ar:n}}).filter(s=>s.body);
+    return {...s,author,author_ar,body:s.body.trim(),translit_ar:s.translit_ar.trim(),trad_ar:s.trad_ar.trim(),trad_it:s.trad_it.trim(),trad_en:s.trad_en.trim(),note_ar:n}}).filter(s=>s.body);
 }
 if(HOSTED){fetch("canti.txt",{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{fileSongs=parseCanti(t);if(fileSongs.length)render()}).catch(()=>{})}
+/* ---------- traduzioni inglesi (inglese.txt: canti del libro b1… e inni c1…) ---------- */
+let EN={};
+function parseEn(t){const o={};let id=null,buf=[];const fl=()=>{if(id)o[id]=buf.join("\n").trim()};
+  for(const l of String(t).replace(/\r/g,"").split("\n")){if(/^#/.test(l))continue;const m=l.match(/^===\s*([^\s|]+)/);if(m){fl();id=m[1];buf=[];continue}if(id)buf.push(l.replace(/\s+$/,""))}fl();return o}
+if(HOSTED){fetch("inglese.txt",{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{if(t){EN=parseEn(t);addInniAr();render()}}).catch(()=>{})}
 
 /* ---------- Inni (dal libretto «Inni»: dati in inni/inni.json, spartiti in inni/img) ---------- */
 let INNI=null, IBY={}, lastInni="inni";
@@ -681,7 +687,10 @@ function renderInno(c){
   const arb=st.length?main.map(b=>b.head?{head:{"Antifona":"الأَنْتِيفُونَا"}[b.head]||b.head}:Object.assign({},b,{lines:(st[si++]||"").split("\n").map((t,j)=>({t,rub:((b.lines||[])[j]||{}).rub}))})):[];
   const tabs=[];const tA=["arabo",AR()?"العربية · Arabo":"Arabo · العربية"],tT=["testo",AR()?"الأصل · Testo":"Testo · النص"];
   if(arb.length&&AR())tabs.push(tA);tabs.push(tT);if(arb.length&&!AR())tabs.push(tA);
-  if(trad.length)tabs.push(["traduzione","Traduzione · الترجمة"]);if(c.pdfpages&&c.pdfpages.length)tabs.push(["spartito","Spartito · النوتة"]);
+  if(trad.length)tabs.push(["traduzione","Traduzione · الترجمة"]);
+  const est=EN[c.id]?EN[c.id].split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean):[];let ei=0;
+  const enb=est.length?main.map(b=>b.head?{head:{"Antifona":"Antiphon"}[b.head]||b.head}:Object.assign({},b,{lines:(est[ei++]||"").split("\n").map((t,j)=>({t,rub:((b.lines||[])[j]||{}).rub}))})):[];
+  if(enb.length)tabs.push(["english",AR()?"بالإنجليزية · English":"English"]);if(c.pdfpages&&c.pdfpages.length)tabs.push(["spartito","Spartito · النوتة"]);
   const iView=AR()?iViewAr:iViewIt;
   const v=tabs.some(x=>x[0]===iView)?iView:tabs[0][0];
   const i=INNI.indexOf(c),prev=INNI[i-1],next=INNI[i+1];
@@ -689,7 +698,7 @@ function renderInno(c){
    :`<div class="song inno" dir="ltr">${c.sub?`<div class="isub">${esc(c.sub)}</div>`:""}<h1 class="ititle">${esc(c.title)}</h1><div class="meta">${esc(c.sec)} · pag. ${c.page}</div>`;
   h+=`<div class="tools"><button class="ib" data-act="fs-">A−</button><button class="ib" data-act="fs+">A+</button></div>`;
   if(tabs.length>1)h+=`<div class="tabs">${tabs.map(([k,l])=>`<button class="chip${v===k?" on":""}" data-iv="${k}">${l}</button>`).join("")}</div>`;
-  h+=`<div class="itext ar ipane" data-p="arabo">${arb.map(iBlock).join("")}</div><div class="itext ipane" data-p="testo">${main.map(iBlock).join("")}</div><div class="itext ipane" data-p="traduzione">${trad.map(iBlock).join("")}</div><div class="ipages ipane" data-p="spartito" id="ivs"></div>`;
+  h+=`<div class="itext ar ipane" data-p="arabo">${arb.map(iBlock).join("")}</div><div class="itext ipane" data-p="testo">${main.map(iBlock).join("")}</div><div class="itext ipane" data-p="traduzione">${trad.map(iBlock).join("")}</div><div class="itext ipane" data-p="english">${enb.map(iBlock).join("")}</div><div class="ipages ipane" data-p="spartito" id="ivs"></div>`;
   h+=`<div class="inav">${prev?`<div class="ib2n" data-go="i-${prev.id}"><div class="k">${AR()?"‹ السابق":"‹ Precedente"}</div><div class="v">${esc(iTxt(prev))}</div></div>`:"<span></span>"}${next?`<div class="ib2n nx" data-go="i-${next.id}"><div class="k">${AR()?"التالي ›":"Successivo ›"}</div><div class="v">${esc(iTxt(next))}</div></div>`:"<span></span>"}</div>`;
   const lm=lastInni.startsWith("inni-")?IMENU[lastInni.slice(5)]:null;
   h+=backBtns(lm?[lm.ar?"العودة إلى "+lm.ar:"العودة",`Torna a: ${lm.title}`]:["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],lastInni)+`</div>`;
@@ -702,13 +711,13 @@ function renderInno(c){
 let IAR={};
 function parseInniAr(t){const o={};let id=null,buf=[];const fl=()=>{if(id)o[id]=buf.join("\n").trim().split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean)};
   for(const l of t.split(/\r?\n/)){if(/^#/.test(l))continue;const m=l.match(/^===\s*(\S+)/);if(m){fl();id=m[1];buf=[];continue}if(id)buf.push(l)}fl();return o}
-function addInniAr(){if(!INNI)return;INNI.forEach(c=>{const a=IAR[c.id];if(a&&!c._arn){c._arn=1;c._n+="\n"+norm(a.join("\n"))}})}
+function addInniAr(){if(!INNI)return;INNI.forEach(c=>{const a=IAR[c.id];if(a&&!c._arn){c._arn=1;c._n+="\n"+norm(a.join("\n"))}if(EN[c.id]&&!c._enn){c._enn=1;c._n+="\n"+norm(EN[c.id])}})}
 if(HOSTED){fetch("inni/inni.json").then(r=>r.ok?r.json():null).then(a=>{if(a){prepInni(a);addInniAr();buildIMenu();render()}}).catch(()=>{});
   fetch("inni/inni-arabo.txt",{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{if(t){IAR=parseInniAr(t);addInniAr();if(location.hash.startsWith("#i-"))render()}}).catch(()=>{})}
 function allSongs(){
   const m = new Map();
-  BUILTIN.forEach(b=>m.set(b.id,{...b,trad_ar:b.trad_ar||TRAD_B[b.id]||"",src:"book"}));
-  fileSongs.forEach(b=>m.set(b.id,{...b,src:"book"}));
+  BUILTIN.forEach(b=>m.set(b.id,{...b,trad_ar:b.trad_ar||TRAD_B[b.id]||"",trad_en:b.trad_en||EN[b.id]||"",src:"book"}));
+  fileSongs.forEach(b=>m.set(b.id,{...b,trad_en:b.trad_en||EN[b.id]||"",src:"book"}));
   Object.values(remote).forEach(r=>m.set(r.id,{...(m.get(r.id)||{}),...r,src:m.has(r.id)?"book+":"shared"}));
   Object.values(local).forEach(r=>m.set(r.id,{...(m.get(r.id)||{}),...r,src:m.has(r.id)&&!r.mine?"book+":"local"}));
   const all=[...m.values()].filter(s=>!s.removed);
@@ -838,7 +847,7 @@ function renderList(sec){
       if(S.filter==="fav"&&!favs.has(s.id))return false;
       if(S.filter==="local"&&s.src!=="local")return false;
       if(qn)return s.n===qn;
-      if(q&&!norm(s.title+" "+(s.title_ar||"")+" "+s.body+" "+(s.translit_ar||"")+" "+(s.trad_ar||"")+" "+(s.trad_it||"")+" "+(s.note_ar||"")+" "+(s.author||"")+" "+(s.author_ar||"")).includes(q))return false;
+      if(q&&!norm(s.title+" "+(s.title_ar||"")+" "+s.body+" "+(s.translit_ar||"")+" "+(s.trad_ar||"")+" "+(s.trad_it||"")+" "+(s.trad_en||"")+" "+(s.note_ar||"")+" "+(s.author||"")+" "+(s.author_ar||"")).includes(q))return false;
       return true});
     if(sec){const u=SUB[sec];h+=`<div class="sectitle"><h1>${biSub(u)}</h1></div>`}
     if(q&&!qn){
@@ -878,7 +887,7 @@ function openDownload(){
 function renderSong(s){
   const rtl=s.lang==="ar"||/[\u0600-\u06ff]/.test(s.body||""); const hasCh=/\[[^\]]+\]/.test(s.body||"");
   const sAr=s.lang==="ar"||subOf(s)==="arabi";const tl=k=>sAr?(k==="trad"?(S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"):(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione")):t(k);
-  const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.trad_it)tabs.push(["tradit",S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"]); if(s.translit_ar)tabs.push(["translit",s.lang==="syr"?(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione"):tl("translit")]);
+  const tabs=[["text",t("text")]]; if(s.trad_ar)tabs.push(["trad",tl("trad")]); if(s.trad_it)tabs.push(["tradit",S.lang==="ar"?"الترجمة بالإيطالية":"Traduzione in italiano"]); if(s.trad_en&&s.lang!=="en")tabs.push(["traden",S.lang==="ar"?"بالإنجليزية · English":"English"]); if(s.translit_ar)tabs.push(["translit",s.lang==="syr"?(S.lang==="ar"?"بالحروف اللاتينية":"Traslitterazione"):tl("translit")]);
   if(!tabs.some(x=>x[0]===S.tab))S.tab="text";
   let h=`<div class="song"><h1>${biTitle(s)}</h1>${S.lang==="ar"&&s.author_ar?`<div class="author"><span dir="rtl">${esc(s.author_ar)}</span></div>`:s.author?`<div class="author"><span dir="ltr">${esc(s.author)}</span></div>`:""}<div class="meta"><b>№ ${s.n}</b> · ${esc(secName(s))}${s.lang?" · "+esc(t("langs")[s.lang]||s.lang):""}${s.src==="local"?" · "+t("localOnly"):""}</div>`;
   h+=`<div class="tools">
@@ -894,6 +903,7 @@ function renderSong(s){
   if(S.tab==="translit") h+=`<div class="body ${latTr?"ltr":"rtl"} nochords">${bodyHTML(s.translit_ar,0,false,s.mom?"it":"")}</div>`;
   if(S.tab==="trad") h+=`<div class="body ${sAr?"ltr":"rtl"} nochords">${bodyHTML(s.trad_ar,0,false,s.mom?(sAr?"it":"ar"):"")}</div>`;
   if(S.tab==="tradit") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_it,0,false,s.mom?"it":"")}</div>`;
+  if(S.tab==="traden") h+=`<div class="body ltr nochords">${bodyHTML(s.trad_en,0,false,s.mom?"it":"")}</div>`;
   const su=SUB[subOf(s)];
   $("#main").innerHTML=h+(S.q?backBtns(["العودة إلى الترانيم","Torna ai canti"],"canti"):(su.id==="maro"?backBtns(["العودة إلى "+MESSA_T[0],"Torna ai "+MESSA_T[1]],"inni-maro"):backBtns(["العودة إلى "+su.ar,"Torna a: "+su.it],"sec-"+su.id)))+"</div>"; window.scrollTo(0,0);
 }
