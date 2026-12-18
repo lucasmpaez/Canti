@@ -335,6 +335,9 @@ html:not(.dark) .search{border:2px solid #d9b25c}
 header .lgp .ib{min-width:34px;padding:0 7px;border-radius:0}
 header .lgp .ib:first-child{border-start-start-radius:10px;border-end-start-radius:10px;border-inline-end-width:0}
 header .lgp .ib:last-child{border-start-end-radius:10px;border-end-end-radius:10px}
+header .brand{flex:1 1 0;min-width:0;overflow:hidden}.eyebox{display:inline-flex;flex:none}
+html.hb1 header .brand span{display:none}html.hb1 header .bar{gap:4px}html.hb1 header .ib{min-width:32px;padding:0 5px}html.hb1 header .lgp .ib{min-width:28px;padding:0 4px}
+html.hb2 header .brand{display:none}html.hb3 header .bar{flex-wrap:wrap;row-gap:6px;justify-content:center}html.hb2 header .ib{min-width:29px;padding:0 3px;font-size:13px}html.hb2 header .lgp .ib{min-width:26px;padding:0 3px}
 @media (max-width:400px){header .bar{gap:5px}header .ib{min-width:34px;padding:0 6px}header .lgp .ib{min-width:30px;padding:0 5px}header .brand{gap:6px}}
 </style>
 </head>
@@ -342,7 +345,7 @@ header .lgp .ib:last-child{border-start-end-radius:10px;border-end-end-radius:10
 <header>
   <div class="bar">
     <button class="ib hidden" id="back" aria-label="back">‹</button>
-    <div class="brand" id="brand"></div>
+    <div class="brand" id="brand"></div><span id="eyebox" class="eyebox"></span>
     <div class="lgp"><button class="ib lgb" id="lang">IT</button><button class="ib lgb" id="lang2">EN</button></div>
     <button class="ib zbtn" id="zoom" dir="ltr" aria-label="zoom"><span class="z1">A</span><span class="z2">A</span></button>
     <button class="ib" id="dark" aria-label="dark">◐</button>
@@ -795,14 +798,18 @@ function hidBar(){const hb=$("#hidebar");if(!hb)return;const on=S.lang!=="ar"&&h
   const o=[["tr","Traslitterazione","التَّرْجَمَةُ الصَّوْتِيَّةُ"],["it",ENG()?"Translation":"Italiano","الإِيطَالِيَّةُ"],["ar","Arabo","العَرَبِيَّةُ"]];
   hb.innerHTML=`<span class="hbl">${I("Nascondi:")}</span>`+o.map(([k,a,b])=>`<button class="hbo${hid[k]?" on":""}" data-h="${k}">${hid[k]?"☑":"☐"} ${I(a)}</button>`).join("");
   hb.querySelectorAll("[data-h]").forEach(x=>x.onclick=()=>{const k=x.dataset.h;hid[k]=!hid[k];if(hid.it&&hid.ar&&hid.tr)hid[k==="ar"?"it":"ar"]=false;store.set("hid",hid);render()})}
+function fitBar(){const b=document.querySelector("header .bar");if(!b)return;const de=document.documentElement;de.classList.remove("hb1","hb2","hb3");const br=$("#brand");
+  const over=()=>b.scrollWidth>b.clientWidth+1||(br.offsetWidth>0&&br.scrollWidth>br.clientWidth+1);
+  if(over())de.classList.add("hb1");if(over())de.classList.add("hb2");if(over())de.classList.add("hb3")}
+addEventListener("resize",()=>fitBar());
 function setChrome(){
   {const it=S.lang!=="ar",de=document.documentElement;de.classList.toggle("noit",(!it&&noIt)||(it&&hid.it));de.classList.toggle("hidetr",it&&hid.tr);de.classList.toggle("hidear",it&&hid.ar);}
   document.documentElement.lang=S.lang; document.documentElement.dir=S.lang==="ar"?"rtl":"ltr";
   document.body.classList.toggle("ltr",S.lang!=="ar"); document.body.classList.toggle("dark",dark);
   document.documentElement.classList.toggle("dark",dark);
-  $("#brand").innerHTML=S.lang==="ar"?`<img src="${LOGO}" alt=""><span>ترانيم</span><button class="ib noitb${noIt?" on":""}" id="noitb" aria-label="إخفاء الإيطالية" title="Nascondi l’italiano">${EYE(noIt)}</button>`:`<img src="${LOGO}" alt=""><span>${t("brand")}</span><button class="ib noitb${(hid.tr||hid.it||hid.ar)?" on":""}" id="noitb" aria-label="${I("Nascondi")}" title="${I("Nascondi")}">${EYE(hid.tr||hid.it||hid.ar)}</button>`;
+  {const bh=S.lang==="ar"?`<img src="${LOGO}" alt=""><span>ترانيم</span><!--E--><button class="ib noitb${noIt?" on":""}" id="noitb" aria-label="إخفاء الإيطالية" title="Nascondi l’italiano">${EYE(noIt)}</button>`:`<img src="${LOGO}" alt=""><span>${t("brand")}</span><!--E--><button class="ib noitb${(hid.tr||hid.it||hid.ar)?" on":""}" id="noitb" aria-label="${I("Nascondi")}" title="${I("Nascondi")}">${EYE(hid.tr||hid.it||hid.ar)}</button>`;const[b0,b1]=bh.split("<!--E-->");$("#brand").innerHTML=b0;$("#eyebox").innerHTML=b1;}
   {const nb=$("#noitb");if(nb)nb.onclick=e=>{e.stopPropagation();if(S.lang==="ar"){noIt=!noIt;store.set("noit",noIt);render()}else{hidOpen=!hidOpen;hidBar()}}}
-  hidBar(); $("#q").placeholder=t("search"); {const ot=["ar","it","en"].filter(x=>x!==S.lang),LB={ar:"ع",it:"IT",en:"EN"};$("#lang").textContent=LB[ot[0]];$("#lang").dataset.l=ot[0];$("#lang2").textContent=LB[ot[1]];$("#lang2").dataset.l=ot[1];}
+  hidBar(); fitBar(); $("#q").placeholder=t("search"); {const ot=["ar","it","en"].filter(x=>x!==S.lang),LB={ar:"ع",it:"IT",en:"EN"};$("#lang").textContent=LB[ot[0]];$("#lang").dataset.l=ot[0];$("#lang2").textContent=LB[ot[1]];$("#lang2").dataset.l=ot[1];}
   document.documentElement.style.setProperty("--fs",fs+"px");
   document.body.style.zoom=zoom===1?"":String(zoom); $("#zoom").classList.toggle("on",zoom!==1);
 }
