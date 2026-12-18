@@ -28,6 +28,7 @@
 #   --- traduzione     (la traducción de la letra al árabe, estrofa por estrofa)
 #   --- pronuncia      (la pronunciación escrita en letras árabes)
 #   --- english        (la traducción al inglés; no hace falta en los cantos en inglés)
+#                       (opcional, 1ª línea «title: …» = título en inglés, para la app en inglés)
 #   --- spiegazione    (1ª línea: el autor en letras latinas | el autor en árabe
 #                       → aparece bajo el título; después, una explicación breve en árabe)
 #
@@ -3652,6 +3653,7 @@ San Nettario di Egina | الْقِدِّيسُ نِكْتَارِيُوسُ ال
 هَذِهِ التَّرْنِيمَةُ الْمَرْيَمِيَّةُ، الْمَعْرُوفَةُ بِاسْمِهَا الْيُونَانِيِّ «أَغْنِي بَارْثِينِي»، نَظَمَهَا الْقِدِّيسُ نِكْتَارِيُوسُ أُسْقُفُ الْمُدُنِ الْخَمْسِ (١٨٤٦–١٩٢٠). وَهِيَ تَسْبِيحَةٌ لِوَالِدَةِ الْإِلَهِ، تُمَجِّدُ طَهَارَتَهَا وَبَتُولِيَّتَهَا وَمَكَانَتَهَا فِي التَّقْلِيدِ الْمَسِيحِيِّ الشَّرْقِيِّ. وَتَسْتَخْدِمُ صُوَرًا كِتَابِيَّةً وَرُمُوزًا لِيتُورْجِيَّةً، مِثْلَ الْجَزَّةِ النَّدِيَّةِ وَالزَّهْرَةِ الَّتِي لَا تَفْسُدُ وَمِينَاءِ الْخَلَاصِ. وَيَتَوَجَّهُ الْمُرَنِّمُ إِلَى الْعَذْرَاءِ مَرْيَمَ طَالِبًا شَفَاعَتَهَا وَمَعُونَتَهَا فِي مُوَاجَهَةِ الْخَطِيئَةِ وَالْمَوْتِ، وَرَاجِيًا الْحَيَاةَ الْأَبَدِيَّةَ مَعَ الْمَسِيحِ.
 
 --- english
+title: Agni Parthene (O Pure Virgin)
 O Virgin, Mother of God, pure and immaculate,
 
 > Rejoice, O Bride unwedded!
@@ -3819,6 +3821,7 @@ Fadi Naous | فَادِي نَعُّوس
 هَذِهِ التَّرْنِيمَةُ مِنْ كَلِمَاتِ وَأَلْحَانِ فَادِي نَعُّوس، وَتَسْتَخْدِمُ صُورَةَ الرَّاعِي الَّذِي يُنَادِي خَرُوفَهُ الضَّالَّ لِيَعُودَ إِلَيْهِ. يُعَبِّرُ النَّصُّ عَنْ مَحَبَّةِ اللهِ لِلْإِنْسَانِ وَحُزْنِهِ عَلَى ابْتِعَادِهِ عَنْهُ، وَيُؤَكِّدُ أَنَّ اللهَ لَمْ يَخْلُقِ الْإِنْسَانَ لِلْعَذَابِ وَلَا لِلتُّرَابِ، بَلْ لِلْحَيَاةِ وَالْحُرِّيَّةِ وَالشَّرِكَةِ مَعَهُ. وَتُذَكِّرُنَا التَّرْنِيمَةُ بِالرَّاعِي الصَّالِحِ الَّذِي يَبْحَثُ عَنْ خِرَافِهِ وَيَدْعُوهَا إِلَى الرُّجُوعِ، فَهِيَ دَعْوَةٌ إِلَى التَّوْبَةِ وَالثِّقَةِ بِمَحَبَّةِ اللهِ.
 
 --- english
+title: Come back to me, my little lamb
 Come back to me, my little lamb,
 come back with resolve, do not be afraid;
 go ahead and shed tears in the cold:
@@ -3881,6 +3884,7 @@ Anonimo | مَجْهُول
 تَرْنِيمَةُ «قُدُّوسٌ» جُزْءٌ مِنَ الْقُدَّاسِ الْإِلَهِيِّ. تُرَنَّمُ فِي بِدَايَةِ الصَّلَاةِ الْإِفْخَارِسْتِيَّةِ، وَتُعَبِّرُ عَنْ قَدَاسَةِ اللهِ وَمَجْدِهِ. وَتَتَضَمَّنُ هُتَافَ «هُوشَعْنَا فِي الْأَعَالِي».
 
 --- english
+title: Holy
 Holy, holy, holy,
 you are the mighty Lord.
 Heaven and earth
@@ -3939,6 +3943,7 @@ A. Attieh (melodia), A. Pierucci OFM (arrangiamento) | أ. عَطِيَّة (ا�
 صَلَاةُ «أَبَانَا» هِيَ الصَّلَاةُ الَّتِي عَلَّمَهَا يَسُوعُ الْمَسِيحُ لِتَلَامِيذِهِ. تُرَتَّلُ فِي الْقُدَّاسِ وَفِي الصَّلَوَاتِ الْجَمَاعِيَّةِ، وَتُعَبِّرُ عَنْ ثِقَةِ الْمُؤْمِنِينَ بِاللهِ الْآبِ وَطَلَبِ مَغْفِرَتِهِ وَحِمَايَتِهِ.
 
 --- english
+title: Our Father
 Our Father, who art in heaven,
 hallowed be thy name,
 thy kingdom come,
@@ -4068,6 +4073,7 @@ Anonimo | مَجْهُول
 تَرْنِيمَةٌ تُرَنَّمُ خَاصَّةً أَثْنَاءَ الْمُنَاوَلَةِ الْمُقَدَّسَةِ. تُعَبِّرُ عَنِ الثِّقَةِ بِيَسُوعَ الْمَسِيحِ وَالرَّجَاءِ فِيهِ فِي الْحَيَاةِ وَعِنْدَ الْمَوْتِ، وَتَطْلُبُ مِنْهُ أَنْ يُعِينَ الْمُتَأَلِّمِينَ وَالْيَائِسِينَ وَالْجَائِعِينَ وَالْخَاطِئِينَ.
 
 --- english
+title: Lord, you are my way
 Lord, you are my way among the stumbling blocks of life,
 Lord, you are my companion at the hour of death.
 
@@ -4193,6 +4199,7 @@ Anonimo | مَجْهُول
 تَرْنِيمَةٌ بِاللَّهْجَةِ الْمِصْرِيَّةِ تُعَبِّرُ عَنِ الشُّكْرِ لِلَّهِ عَلَى نِعْمَةِ الْإِخْوَةِ وَالْجَمَاعَةِ. تُؤَكِّدُ أَنَّ الْمُؤْمِنِينَ جَسَدٌ وَاحِدٌ فِي الْمَسِيحِ، وَأَنَّ لِكُلِّ شَخْصٍ قِيمَةً فَرِيدَةً. تُرَنَّمُ عِنْدَ الْمُنَاوَلَةِ.
 
 --- english
+title: I thank you
 I am blessed by my brothers and sisters, and I see your image in them,
 happy that they are in my life, happy to be with them.
 
@@ -4288,6 +4295,7 @@ Anonimo | مَجْهُول
 تَرْنِيمَةٌ مَرْيَمِيَّةٌ بِاللَّهْجَةِ الْعَامِّيَّةِ، تُرَنَّمُ فِي خِتَامِ الْقُدَّاسِ. تُمَجِّدُ مَرْيَمَ الْعَذْرَاءَ أُمَّ اللهِ، وَتَطْلُبُ شَفَاعَتَهَا وَإِرْشَادَهَا فِي طُرُقِ الْمَحَبَّةِ، وَتُعَبِّرُ عَنِ الرَّجَاءِ بِاللِّقَاءِ مَعَهَا فِي الْمَجْدِ السَّمَاوِيِّ.
 
 --- english
+title: O Mary, Mother of God
 O Mary, Mother of God,
 your Son has been revealed in glory.
 Mother of the Redeemer and Mother of creation,
@@ -4400,6 +4408,7 @@ Carl Boberg · 1885 | كَارْل بُوبِرْغ · ١٨٨٥
 تَرْجَمَةٌ عَرَبِيَّةٌ لِلتَّرْنِيمَةِ السُّوِيدِيَّةِ الْمَعْرُوفَةِ بِالْإِنْكِلِيزِيَّةِ «How Great Thou Art». تُمَجِّدُ عَظَمَةَ اللهِ فِي الْخَلِيقَةِ وَفِي مَحَبَّتِهِ الَّتِي ظَهَرَتْ فِي بَذْلِ ابْنِهِ، وَتُعَبِّرُ عَنِ الرَّجَاءِ بِمَجِيءِ الْمَسِيحِ وَاللِّقَاءِ بِهِ فِي الْمَجْدِ. تُرَنَّمُ فِي بِدَايَةِ الْقُدَّاسِ.
 
 --- english
+title: How great you are, Lord
 O Lord, when I gaze upon your stars and all that moves in the heavens,
 when I hear the voice of the thunder among your clouds,
 all this your hands have made.
@@ -4511,6 +4520,7 @@ Anonimo | مَجْهُول
 تَرْنِيمَةٌ بِاللَّهْجَةِ الشَّامِيَّةِ لِزَمَنِ الْمَجِيءِ وَالْمِيلَادِ. «مَارَانَاثَا» كَلِمَةٌ آرَامِيَّةٌ مَعْنَاهَا «تَعَالَ أَيُّهَا الرَّبُّ». تَطْلُبُ مَجِيءَ يَسُوعَ، وَتَتَأَمَّلُ فِي مِيلَادِهِ لِلْأَطْفَالِ وَالْمَجُوسِ وَالرُّعَاةِ وَالْفُقَرَاءِ، وَفِي مَوْتِهِ عَلَى الصَّلِيبِ وَقِيَامَتِهِ، وَالْجَوَابُ دَائِمًا: «بِحُبٍّ كَثِيرٍ».
 
 --- english
+title: Maranatha, come, Jesus
 > Maranatha, come, Jesus,
 > fill the world with the glory of heaven.
 > The Spirit says: "Jesus is coming";
@@ -4727,6 +4737,7 @@ Anonimo | مَجْهُول
 تَرْنِيمَةٌ مَرْيَمِيَّةٌ مُسْتَوْحَاةٌ مِنْ أَقْدَمِ صَلَاةٍ إِلَى الْعَذْرَاءِ، «تَحْتَ ذَيْلِ حِمَايَتِكِ» (Sub tuum praesidium). نَلْجَأُ فِيهَا إِلَى حِمَايَةِ مَرْيَمَ، وَنُنَادِيهَا بِأَلْقَابِهَا: بَابُ السَّمَاءِ، وَأُمُّ الْفِدَاءِ، وَيَنْبُوعُ الرَّجَاءِ، وَنُورُ الْهُدَى، وَنَطْلُبُ رَحْمَتَهَا وَشَفَاعَتَهَا.
 
 --- english
+title: In the shadow of your protection
 > In the shadow of your protection we take refuge, O Mary:
 > do not reject our plea when we call upon you.
 
@@ -4810,6 +4821,7 @@ Salmo 23 (22) | الْمَزْمُورُ ٢٣
 تَرْنِيمَةٌ عَلَى كَلِمَاتِ الْمَزْمُورِ الثَّالِثِ وَالْعِشْرِينَ، «الرَّبُّ رَاعِيَّ». يُصَوِّرُ الْمُرَنِّمُ اللهَ رَاعِيًا صَالِحًا يَقُودُ خِرَافَهُ إِلَى الْمَرَاعِي وَالْمِيَاهِ، وَيَحْمِيهَا حَتَّى فِي وَادِي ظِلَالِ الْمَوْتِ، فَلَا تَخَافُ لِأَنَّهُ مَعَهَا.
 
 --- english
+title: The Lord is my shepherd
 > The Lord is my shepherd: I lack nothing.
 > In green pastures he makes me lie down,
 > to still waters he leads me.
@@ -5021,6 +5033,7 @@ Wa-innahu ātin bimajdin عaẓīmin
 Yunīru l-عuyūna llatī ntaẓarathu
 
 --- english
+title: The light has dawned
 > Light has dawned upon the righteous
 > and joy upon the upright of heart.
 
@@ -5102,6 +5115,7 @@ Waraḍīta bi-ṣ-ṣalbi ḥurran
 Ḍummanā biyadayka, wa-jtadhibnā ilayk
 
 --- english
+title: On the cross
 On the cross the Lord of the universe has died:
 a fearful mystery, the mystery of man's Redeemer.
 His love is blood poured out,
@@ -5144,6 +5158,7 @@ Min عumqi sirri l-fidāʾi,
 Yarsumu khalāṣa l-bashari
 
 --- english
+title: Virgin Mary
 Virgin Mary, breath that fills every place,
 O star that appeared above the sun and the moon,
 unveiling the face of heaven and weaving the song of hope:
@@ -5178,6 +5193,7 @@ Nbiyyē w-shlīḥē w-sohdē w-zaddīqē عam qaddīshē
 W-kulhun tegmē w-sharbōtā netlūn lah ṭūb b-عeddعīdah
 
 --- english
+title: Lyoldat Aloho (To the Mother of God)
 Let the Mother of God be remembered
 in the four corners of the earth:
 O Mother full of mercy!
@@ -5225,6 +5241,7 @@ Salāmu l-masīḥi yabdaʾu bidarbi ṣ-ṣalībi
 Salāmu l-masīḥi yantahī biluqyā l-ḥabībi
 
 --- english
+title: Blessed are the peacemakers
 > Blessed are the peacemakers,
 > for they shall be called children of God.
 
@@ -5268,6 +5285,7 @@ Nadعū bismika, nuḥāwiru s-samāʾa
 Fa-stajib lanā
 
 --- english
+title: Before your chalice
 Before your chalice heads bow, hearts beat,
 lips murmur and eyes dream
 of your shining light.
@@ -5318,6 +5336,7 @@ Fa-ghsil yā rabbī khaṭāyā l-عālam
 Litaḥyā birūḥika anfusunā
 
 --- english
+title: My God, to you I have lifted up
 > My God, to you I have lifted up my hands
 > that carry the Body: receive it;
 > and the chalice, in which the Blood is blessed.
@@ -5388,6 +5407,7 @@ Yaعlū hāmāti d-duhūr
 Idh innī nūrun min nūr
 
 --- english
+title: I am the grain of wheat
 I am the grain of wheat:
 I have tasted death in order to live;
 my heart, pierced by the spear,
@@ -5466,6 +5486,7 @@ Nabaḍātu ḥubbika faltazal,
 Ḥattā n-nihāyati fī damī
 
 --- english
+title: Turn back to the Lord
 > Turn to the Lord, for the Kingdom is near;
 > return to love: whoever leaves it is a stranger.
 
@@ -5540,6 +5561,7 @@ Daعnī atعabu ka-d-dawālī
 Min fayḍi l-maḥabbati
 
 --- english
+title: Blessed are those who are invited
 > Blessed are those invited to the banquet of the Lamb!
 > Come, hasten to the great supper of God.
 > Blessed are those invited to the banquet of the Lamb!
@@ -5614,6 +5636,7 @@ Arḍuka l-عaṭshā li-l-ḥubbi wa-s-salām
 Taṣrukhu ilayka, taعāl
 
 --- english
+title: Leave everything
 > Leave everything and follow me,
 > and I will be your inheritance.
 
@@ -5729,6 +5752,7 @@ Fa-anta malādhī wamaʾālī,
 Ladayka wafīka najātī
 
 --- english
+title: Have mercy, Lord of the universe
 > Have mercy, Lord of the universe:
 > to you I have lifted up my prayer;
 > if I live,
@@ -5794,6 +5818,7 @@ Bal maعa l-khirāfi āli l-yamīni,
 Usabbiḥuka madā l-adhāri
 
 --- english
+title: I have eaten your Body
 I have eaten your holy Body:
 let not the fire consume me;
 and may my eye, which has been touched by it,
@@ -5880,6 +5905,7 @@ Akūnu fī l-mīlād
 Akūnu fī l-mīlād
 
 --- english
+title: Christmas night
 > On Christmas night hatred is wiped away,
 > on Christmas night the earth blossoms,
 > on Christmas night war is buried,
@@ -5938,6 +5964,7 @@ Wa-n-nūra ḥaythu ẓ-ẓulma
 Wa-l-faraḥa ḥaythu l-kaʾāba
 
 --- english
+title: Lord, make me an instrument of your peace
 Lord, make me an instrument of your peace:
 where there is hatred, let me bring love,
 where there is injury, pardon,
@@ -6008,6 +6035,7 @@ Faعurifnā bi-ḍ-ḍiyāʾi,
 Bismika, ash-shaعba l-amīn
 
 --- english
+title: O Christ, who came as light
 > O Christ, you came as light to enlighten the world;
 > you came as love, as forgiveness,
 > as comfort for the wretched.
@@ -6079,6 +6107,7 @@ Walaysa fīnā siwāki
 Man yudāwīnā
 
 --- english
+title: Roses for you, Mary
 > To you, Mary, the roses
 > offered by our hands:
 > come and receive from us
@@ -6157,6 +6186,7 @@ Ashbaعa l-jiyāعa khayran,
 Wa-l-aghniyāʾa arsalahum fārighīna
 
 --- english
+title: My soul magnifies the Lord
 > My soul magnifies the Lord, and my spirit rejoices in God
 > my Saviour,
 > for he has looked upon the lowliness of his handmaid.
@@ -6238,6 +6268,7 @@ Man mithluki yarḥam bayna l-ummahāt?
 Lā tansaynā Maryam fī waqti l-mamāt
 
 --- english
+title: Your love, Mary
 > Your love, Mary, is our greatest desire;
 > Mother of the glorified God, be our mother.
 > Hail, hail to you, Mary!
@@ -6337,6 +6368,7 @@ Yā umma muعṭīnā l-ḥayāh
 Bārī l-barāyā mina l-azal
 
 --- english
+title: Hail to you, Mary
 > Hail to you, we never tire of saying,
 > O star of the sea and of hope,
 > O Mother of the eternal Lord,
@@ -6433,6 +6465,7 @@ Asعidīnā, sāعidīnā
 عindamā nalqā l-manūn
 
 --- english
+title: The glory of Mary
 > The glory of Mary rises in the east and in the west:
 > they have honoured her, exalted her, crowned her queen in their hearts.
 
@@ -6490,6 +6523,7 @@ Fī darbinā, fī qalbinā
 Kay nalqā n-nūr fī rabbinā
 
 --- english
+title: Mother of God, Mother of life
 O Mother of God, Mother of life,
 be for us the most beautiful prayer
 before God, so that we may find his favour.
@@ -6545,6 +6579,7 @@ Wanawwirī عaqlanā
 Wa-s-samعa wa-l-baṣarā
 
 --- english
+title: Virgin Mary, brighter than the sun
 O Virgin Mary, you have surpassed the sun and the moon
 and every star that runs in the orbits of the sky.
 
@@ -6800,6 +6835,7 @@ Elia Abu Madi · Abdel Halim Hafez · Mohammed Abdel Wahab | إِيلِيَّا 
 مَقَاطِعُ مِنْ قَصِيدَةِ «الطَّلَاسِمِ» لِلشَّاعِرِ إِيلِيَّا أَبِي مَاضِي، غَنَّاهَا عَبْدُ الْحَلِيمِ حَافِظ بِلَحْنِ مُحَمَّد عَبْدِ الْوَهَّاب. يَتَسَاءَلُ فِيهَا الْإِنْسَانُ عَنْ أَصْلِهِ وَطَرِيقِهِ وَذَاتِهِ، وَيَخْتِمُ كُلَّ مَقْطَعٍ بِقَوْلِهِ: «لَسْتُ أَدْرِي».
 
 --- english
+title: I do not know
 I came, I know not from where, but I came,
 and I saw a road before me in the world, and I walked.
 And I will go on walking, whether I want to or not.
