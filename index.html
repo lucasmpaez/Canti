@@ -144,6 +144,7 @@ textarea.ltrf{direction:ltr;text-align:left;font-family:Lora,serif}
 .pv .am{display:none}
 .who{display:flex;gap:10px;align-items:baseline;justify-content:space-between;margin:14px 0 0;color:var(--red);font-weight:700;font-size:.78em;letter-spacing:.02em}.who .wa{font-family:'Noto Naskh Arabic',serif;font-size:1.15em}.who .wi{font-family:Lora,serif;font-style:italic}
 .lit .pv .n,.lit .pv .am{display:none!important}
+.tomenu.nextsec{background:linear-gradient(135deg,#b8860b,#8a5a00);color:#fff;margin-top:22px}
 .lit .pv.cel{font-size:.86em}.lit .pv.cel .a,.lit .pv.cel .tr{color:#6b5a48}html.dark .lit .pv.cel .a,html.dark .lit .pv.cel .tr{color:#b9a993}
 .lit .pv:not(.cel) .a{font-weight:600}.who.wS{color:var(--accent)}.lit .who+.pv{padding-top:2px}
 html[dir=rtl] .pv .am{display:inline-flex;align-items:baseline;gap:.35em;margin-inline-end:.45em;min-width:2.2em}
@@ -459,7 +460,7 @@ function renderPrayer(p){
   let pre="";const rb=sessionStorage.getItem("rosBack");
   if(p.grp==="ros"){sessionStorage.removeItem("rosBack");if(p.id!=="apertura")pre=`<button class="tomenu" data-back="s-apertura">${bbi("العودة إلى بَدْءِ الوَرْدِيَّة","Torna all’inizio del Rosario")}</button>`}
   else if(rb){const q=PRAYERS.find(x=>x.id===rb);if(q)pre=`<button class="tomenu" data-back="s-${rb}">${bbi("العودة إلى الوردية: "+esc(q.ar),"Torna al Rosario: "+esc(PT(q)))}</button>`}
-  $("#main").innerHTML=h+prLines(p.lines)+pre+(p.rito?backBtns(ritoBack(p.rito),"pg-rito-"+p.rito):backBtns(p.grp==="ros"?["العودة إلى قائمة الوردية","Torna all’elenco del Rosario"]:pgBack(p.grp),p.grp?"pg-"+p.grp:"preghiere"))+"</div>"; window.scrollTo(0,0);
+  $("#main").innerHTML=h+prLines(p.lines)+pre+(p.rito?nextSec(p)+backBtns(ritoBack(p.rito),"pg-rito-"+p.rito):backBtns(p.grp==="ros"?["العودة إلى قائمة الوردية","Torna all’elenco del Rosario"]:pgBack(p.grp),p.grp?"pg-"+p.grp:"preghiere"))+"</div>"; window.scrollTo(0,0);
 }
 function prayerRows(list,bar){return `<div class="list prl">`+list.map(p=>`<div class="item pr" data-id="${esc(p.id)}"><span class="t">${bi(p.ar,PT(p))}<span class="ptr">${trH(p.tr)}</span></span><span class="chev">›</span></div>`).join("")+(bar?`<div class="item prbar" data-pl="1"><span class="ic">❧</span><span class="t">${bi("صَلَوَات","Preghiere")}</span><span class="count">${PRAYERS.length-1}</span><span class="chev">›</span></div>`+(INNI?`<div class="item prbar" data-go="inni"><span class="ic">♪</span><span class="t">${bi("تَرَانِيمُ وَأَنَاشِيدُ لِلْقُدَّاس","Canti e inni per la messa")}</span><span class="count">${INNI.length}</span><span class="chev">›</span></div>`:""):"")+`</div>`}
 function rubLinks(l){if(!l.links)return "";return `<div class="plinks">`+l.links.map(id=>{const q=PRAYERS.find(x=>x.id===id);if(!q)return "";const th=null;return `<div class="item plink" data-id="${id}" dir="ltr">${th?`<img src="${th}" alt="">`:""}<span>${S.lang==="ar"?`<b dir="rtl">${esc(q.ar)}</b>`:`<b>${esc(IT(q))}</b>`}</span><span class="chev">›</span></div>`}).join("")+`</div>`}
@@ -468,6 +469,8 @@ function prRow(p,big){const th=null;
 const RITI=[["caldeo","Rito caldeo","الطَّقْسُ الكَلْدَانِيُّ","Chaldean rite"]];
 const WHO={K:["الكَاهِنُ","Sacerdote","Priest"],S:["الشَّعْبُ","Popolo","People"],D:["الشَّمَّاسُ","Diacono","Deacon"]};
 function whoH(w){const q=WHO[w];if(!q)return "";return `<div class="who w${w}" dir="ltr"><span class="wa" dir="rtl">${q[0]}</span><span class="wi">${PEN()?q[2]:q[1]}</span></div>`}
+function nextSec(p){const ps=PRAYERS.filter(x=>x.rito===p.rito),nx=ps[ps.indexOf(p)+1];if(!nx)return "";
+  return `<button class="tomenu nextsec" data-back="s-${esc(nx.id)}">${bbi("التَّالِي: "+esc(nx.ar)+" ◂",(ENG()?"Next: ":"Continua: ")+esc(PT(nx))+" ▸")}</button>`}
 function ritoBack(r){const q=RITI.find(x=>x[0]===r)||RITI[0];return ["العودة إلى "+q[2],"Torna a: "+q[1]]}
 function pgInfo(g){return PGRP.find(x=>x[0]===g)}
 function pgBack(g){const q=g&&pgInfo(g);return q?["العودة إلى "+q[2],"Torna a: "+q[1]]:["العودة إلى الصلوات","Torna alle preghiere"]}
