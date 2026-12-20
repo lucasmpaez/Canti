@@ -466,7 +466,7 @@ function prayerRows(list,bar){return `<div class="list prl">`+list.map(p=>`<div 
 function rubLinks(l){if(!l.links)return "";return `<div class="plinks">`+l.links.map(id=>{const q=PRAYERS.find(x=>x.id===id);if(!q)return "";const th=null;return `<div class="item plink" data-id="${id}" dir="ltr">${th?`<img src="${th}" alt="">`:""}<span>${S.lang==="ar"?`<b dir="rtl">${esc(q.ar)}</b>`:`<b>${esc(IT(q))}</b>`}</span><span class="chev">›</span></div>`}).join("")+`</div>`}
 function prRow(p,big){const th=null;
   return `<div class="prow item pr${th?" hasth":""}${big?" big":""}" data-id="${esc(p.id)}" dir="ltr">${th?`<img class="th" src="${th}" alt="">`:""}<span class="t">${bi(p.ar,PT(p))}${S.lang!=="ar"?`<span class="ptr">${trH(p.tr)}</span>`:""}</span><span class="chev">›</span></div>`}
-const RITI=[["caldeo","Rito caldeo","الطَّقْسُ الكَلْدَانِيُّ","Chaldean rite"]];
+const RITI=[["caldeo","Rito caldeo","الطَّقْسُ الكَلْدَانِيُّ","Chaldean rite","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari"]];
 const WHO={K:["الكَاهِنُ","Sacerdote","Priest"],S:["الشَّعْبُ","Popolo","People"],D:["الشَّمَّاسُ","Diacono","Deacon"]};
 function whoH(w){const q=WHO[w];if(!q)return "";return `<div class="who w${w}" dir="ltr"><span class="wa" dir="rtl">${q[0]}</span><span class="wi">${PEN()?q[2]:q[1]}</span></div>`}
 function nextSec(p){const ps=PRAYERS.filter(x=>x.rito===p.rito),nx=ps[ps.indexOf(p)+1];if(!nx)return "";
@@ -503,7 +503,7 @@ function renderPrayerGroup(g){
     const extra=PRAYERS.filter(p=>p.grp==="ore"&&!/^(lodi|media|vespri)-(lun|mar|mer|gio|ven|sab|dom)$|^compieta$/.test(p.id));
     if(extra.length)h+=`<div class="plist2" style="margin-top:14px">`+extra.map(p=>prRow(p)).join("")+`</div>`;
   } else if(g==="liturgia"){
-    h+=`<div class="pmenu">`+RITI.filter(([r])=>PRAYERS.some(p=>p.rito===r)).map(([r,rit,rar,ren])=>`<div class="pgrp pbtn rbtn" dir="ltr" data-go="pg-rito-${r}" role="button"><div class="band"></div><img class="lau l" src="${PIMG.laurel}" alt=""><img class="lau r" src="${PIMG.laurel}" alt=""><div class="mid"><div class="a" dir="rtl">${rar}</div><div class="b">${ENG()?ren:I(rit)}</div></div></div>`).join("")+`</div>`;
+    h+=`<div class="plist2">`+RITI.filter(([r])=>PRAYERS.some(p=>p.rito===r)).map(([r,rit,rar,ren,sar,sit,sen])=>`<div class="prow item big" dir="ltr" data-go="pg-rito-${r}" role="button"><span class="t">${bi(rar,ENG()?ren:rit)}<span class="ptr">${S.lang==="ar"?`<span dir="rtl">${sar}</span>`:ENG()?sen:sit}</span></span><span class="chev">›</span></div>`).join("")+`</div>`;
   } else h+=`<div class="plist2">`+PRAYERS.filter(p=>p.grp===g).map(p=>prRow(p)).join("")+`</div>`;
   $("#main").innerHTML=h+backBtns(["العودة إلى الصلوات","Torna alle preghiere"],"preghiere"); window.scrollTo(0,0); if(S.scrollTo){const el=document.getElementById(S.scrollTo);S.scrollTo=null;if(el)el.scrollIntoView({block:"start"})}
 }
