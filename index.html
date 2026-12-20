@@ -146,7 +146,8 @@ textarea.ltrf{direction:ltr;text-align:left;font-family:Lora,serif}
 .lit .pv .n,.lit .pv .am{display:none!important}
 .tomenu.nextsec{background:linear-gradient(135deg,#b8860b,#8a5a00);color:#fff;margin-top:22px}
 .lit .pv.cel{font-size:.86em}.lit .pv.cel .a,.lit .pv.cel .tr{color:#6b5a48}html.dark .lit .pv.cel .a,html.dark .lit .pv.cel .tr{color:#b9a993}
-.lit .pv:not(.cel) .a{font-weight:600}.who.wS{color:var(--accent)}.lit .who+.pv{padding-top:2px}
+.lit .pv:not(.cel) .a{font-weight:600}.who.wS{color:var(--accent)}
+.lit .pv.wK .a,.lit .pv.wK .tr{color:var(--red)}html.dark .lit .pv.wK .a,html.dark .lit .pv.wK .tr{color:#ef8a80}.tref.aram{margin:14px 0 6px;cursor:pointer}.lit .who+.pv{padding-top:2px}
 html[dir=rtl] .pv .am{display:inline-flex;align-items:baseline;gap:.35em;margin-inline-end:.45em;min-width:2.2em}
 html[dir=rtl] .pv .an{font-family:Lora,serif;color:var(--muted);font-size:.62em;font-weight:600}
 html[dir=rtl] .pv .amk{font-family:Lora,serif;color:var(--accent);font-weight:600;font-size:.85em}
@@ -398,12 +399,14 @@ function prLines(lines){let n=0;return lines.map((l,i)=>{
   if(l.r==="days")return `<div class="days"><span>${esc(IT(l))}</span><span class="dar">${esc(l.ar)}</span><span class="dtr">${trH(l.tr)}</span></div>`;
   if(l.r==="myst")return `<div class="pv myst"><div class="mh"><span>${esc(PEN()&&l.hen?l.hen:l.h)}</span><span class="mha">${esc(l.ha)}</span></div><div class="a" lang="ar">${esc(l.ar)}</div><div class="tr"><span>${trH(l.tr)}</span></div><div class="i${PEN()?" en":""}"><span>${esc(IT(l))} <span class="ref">(${esc(PEN()&&l.refen?l.refen:l.ref)})</span></span></div></div>`;
   if(l.r==="rubav")return `<div class="pv short"><div class="a" lang="ar">${esc(l.ar)}</div><div class="tr"><span class="sp"></span><span>${trH(l.tr)}</span></div><div class="i${PEN()?" en":""}"><span class="sp"></span><span>${esc(IT(l))}</span></div></div>`;
+  if(l.r==="inc"&&prLines.lit){const sv=prLines.cur;const inner=prLines(l.lines);prLines.cur=sv;
+    return `<div class="tref tog aram" data-tog="1"><span class="ti">${esc(IT(l))}</span><span class="ta">${esc(l.ar)}</span><span class="tch">▾</span></div><div class="inc exp hidden">${inner}<div class="expc" data-tog="1">▴ <span dir="rtl">إِغْلَاق</span> · <span dir="ltr">${esc(IT(l))}</span></div></div>`}
   if(l.r==="inc")return `<div class="inc"><div class="ih"><span class="r" dir="rtl" lang="ar">${esc(l.ar)}</span><span class="l" dir="ltr">${esc(IT(l))}</span></div>${prLines(l.lines)}</div>`;
   const wh=l.w?whoH(l.w):"";if(l.w)prLines.cur=l.w;const cel=prLines.cur&&prLines.cur!=="S";
   const c=l.r==="C",nx=lines[i+1],hc=nx&&nx.r==="C";const mk={V:"℣",R:"℟"}[l.r]||"";if(!c)n++;
   const lead=c?`<span class="sp"></span><span class="sp2"></span>`:`<span class="n">${n}</span>${mk?`<span class="m">${mk}</span>`:""}`;
   const ilead=`<span class="sp"></span>${mk||c?`<span class="sp2"></span>`:""}`;
-  return wh+`<div class="pv${c?" cont":""}${hc?" hascont":""}${cel?" cel":""}"><div class="a" lang="ar">${c?"":`<span class="am"><span class="an">${n}</span>${mk?`<span class="amk">${mk}</span>`:""}</span>`}<span class="at">${esc(l.ar)}</span></div><div class="tr">${lead}<span>${trH(l.tr)}</span></div><div class="i${PEN()?" en":""}">${ilead}<span>${esc(IT(l))}</span></div></div>`}).join("")}
+  return wh+`<div class="pv${c?" cont":""}${hc?" hascont":""}${cel?" cel w"+prLines.cur:""}"><div class="a" lang="ar">${c?"":`<span class="am"><span class="an">${n}</span>${mk?`<span class="amk">${mk}</span>`:""}</span>`}<span class="at">${esc(l.ar)}</span></div><div class="tr">${lead}<span>${trH(l.tr)}</span></div><div class="i${PEN()?" en":""}">${ilead}<span>${esc(IT(l))}</span></div></div>`}).join("")}
 function backBtns(lab,target){
   const menu=`<button class="tomenu${lab?" tsec":""}" data-menu="1">${bbi("العودة إلى القائمة","Torna al menù")}</button>`;
   return lab?`<button class="tomenu" data-back="${esc(target)}">${bbi(esc(lab[0]),esc(lab[1]))}</button>`+menu:menu}
@@ -452,7 +455,7 @@ document.addEventListener("selectionchange",()=>{const sl=getSelection(),tx=Stri
   selTxt=tx;if(!b){b=document.createElement("button");b.id="selrep";b.className="selrep";b.innerHTML="⚑ "+(S.lang==="ar"?"الإِبْلَاغُ عَنْ خَطَأٍ":I("Segnala un errore"));
     b.addEventListener("pointerdown",e=>e.preventDefault());b.onclick=()=>{b.remove();const t0=selTxt;try{getSelection().removeAllRanges()}catch(e){}openReport(t0)};document.body.appendChild(b)}});
 function renderPrayer(p){
-  prLines.cur=null;let h=`<div class="song prayer${p.grp==="liturgia"?" lit":""}"><h1>${bi(p.ar,IT(p))}</h1><div class="meta ptrm" dir="ltr" style="font-family:Lora,serif;font-style:italic;text-align:start">${trH(p.tr)}</div>`;
+  prLines.cur=null;prLines.lit=p.grp==="liturgia";let h=`<div class="song prayer${p.grp==="liturgia"?" lit":""}"><h1>${bi(p.ar,IT(p))}</h1><div class="meta ptrm" dir="ltr" style="font-family:Lora,serif;font-style:italic;text-align:start">${trH(p.tr)}</div>`;
   h+=`<div class="tools"><button class="ib" dir="ltr" data-act="fs-" aria-label="${t("size")}">A−</button><button class="ib" dir="ltr" data-act="fs+" aria-label="${t("size")}">A+</button></div>`;
   {const nt=S.lang==="ar"?(p.note_ar?[0,p.note_ar]:NOTE_AR.find(([k])=>p.note&&p.note.startsWith(k))):null;
    if(nt)h+=`<div class="pnote" dir="rtl" style="font-family:'Noto Naskh Arabic',serif;font-style:normal;text-align:right">${esc(nt[1])}</div>`;else if(p.note&&S.lang!=="ar")h+=`<div class="pnote">${esc(PEN()&&p.note_en?p.note_en:p.note)}</div>`;}
