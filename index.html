@@ -572,7 +572,7 @@ const T = {
 const S = {lang:"ar", tab:"text", transpose:0, chords:true, filter:"all", q:"", confirmDel:false};
 const store = {get(k,d){try{const v=localStorage.getItem("canti:"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
                set(k,v){try{localStorage.setItem("canti:"+k,JSON.stringify(v))}catch(e){}}};
-S.lang = store.get("lang","ar"); if(!["ar","it","en"].includes(S.lang))S.lang="ar"; let dark = store.get("dark",false); let fs = store.get("fs",18); let zoom = store.get("zoom",1); let noIt = store.get("noit",false); let pEn = store.get("pen",false); let pEnE = store.get("pen_en",true); let hid = store.get("hid",{tr:false,it:false,ar:false}); let hidOpen=false;
+S.lang = store.get("lang","ar"); if(!["ar","it","en"].includes(S.lang))S.lang="ar"; let dark = store.get("dark",false); let fs = store.get("fs",18); let zoom = store.get("zoom",1); let noIt = store.get("noit",false); let pEn = false, pEnE = true; /* preghiere: in IT si apre sempre in italiano, in EN in inglese (la scelta vale solo finché l’app resta aperta) */ let hid = store.get("hid",{tr:false,it:false,ar:false}); let hidOpen=false;
 let favs = new Set(store.get("favs",[])); let local = store.get("local",{});
 let remote = {}; let db=null, canEdit=false, dbState="wait";
 const $ = s=>document.querySelector(s);
@@ -1067,7 +1067,7 @@ $("#main").onclick=e=>{
   const go=e.target.closest("[data-go]");if(go){if(go.dataset.go.startsWith("s-")&&route().inni)S.from=location.hash.slice(1);location.hash=go.dataset.go;return}
   const sc=e.target.closest("[data-sec]");if(sc){location.hash="sec-"+sc.dataset.sec;return}
   const it=e.target.closest(".item");if(it&&it.classList.contains("off"))return;if(it){if(it.classList.contains("plink")){const cur=location.hash.slice(3);const cp=PRAYERS.find(x=>x.id===cur);if(cp&&cp.grp==="ros")sessionStorage.setItem("rosBack",cur)}S.transpose=0;S.tab="text";location.hash="s-"+it.dataset.id;return}
-  const pt=e.target.closest("[data-ptab]");if(pt){if(ENG()){pEnE=pt.dataset.ptab==="1";store.set("pen_en",pEnE)}else{pEn=pt.dataset.ptab==="1"?!pEn:false;store.set("pen",pEn)}const y=scrollY;render();scrollTo(0,y);return}
+  const pt=e.target.closest("[data-ptab]");if(pt){if(ENG())pEnE=pt.dataset.ptab==="1";else pEn=pt.dataset.ptab==="1";const y=scrollY;render();scrollTo(0,y);return}
   const tb=e.target.closest("[data-tab]");if(tb){S.tab=tb.dataset.tab;render();return}
   const a=e.target.closest("[data-act]");if(!a)return;const id=route().song;const s=allSongs().find(x=>x.id===id);
   switch(a.dataset.act){
