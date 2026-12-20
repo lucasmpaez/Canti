@@ -142,7 +142,7 @@ textarea.ltrf{direction:ltr;text-align:left;font-family:Lora,serif}
 .pv.myst .mha{font-family:"Noto Naskh Arabic",serif;text-transform:none;letter-spacing:0;font-size:1.2em}
 .pv .ref{font-style:normal;opacity:.8}
 .pv .am{display:none}
-.who{display:flex;gap:10px;align-items:baseline;justify-content:space-between;margin:14px 0 0;color:var(--red);font-weight:700;font-size:.78em;letter-spacing:.02em}.who .wa{font-family:'Noto Naskh Arabic',serif;font-size:1.15em}.who .wi{font-family:Lora,serif;font-style:italic}
+.who{display:flex;gap:10px;align-items:baseline;justify-content:space-between;margin:14px 0 0;color:var(--red);font-weight:700;font-size:.78em;letter-spacing:.02em}.who .wa{font-family:system-ui,'Segoe UI','Noto Sans Arabic',sans-serif;font-size:1.1em;font-weight:700}.who .wi{font-family:system-ui,'Segoe UI',Roboto,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.08em;font-size:.92em}
 .lit .pv .n,.lit .pv .am{display:none!important}
 .tomenu.nextsec{background:linear-gradient(135deg,#b8860b,#8a5a00);color:#fff;margin-top:22px}
 .lit .pv.cel{font-size:.86em}.lit .pv.cel .a,.lit .pv.cel .tr{color:#6b5a48}html.dark .lit .pv.cel .a,html.dark .lit .pv.cel .tr{color:#b9a993}
@@ -471,7 +471,7 @@ function prRow(p,big){const th=null;
   return `<div class="prow item pr${th?" hasth":""}${big?" big":""}" data-id="${esc(p.id)}" dir="ltr">${th?`<img class="th" src="${th}" alt="">`:""}<span class="t">${bi(p.ar,PT(p))}${S.lang!=="ar"?`<span class="ptr">${trH(p.tr)}</span>`:""}</span><span class="chev">›</span></div>`}
 const RITI=[["caldeo","Rito caldeo","الطَّقْسُ الكَلْدَانِيُّ","Chaldean rite","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari"],["latino","Rito latino","الطَّقْسُ اللَّاتِينِيُّ","Latin rite","رُتْبَةُ القُدَّاسِ الرُّومَانِيِّ","Ordinario della Messa (Messale Romano)","Order of Mass (Roman Missal)"]];
 const WHO={K:["الكَاهِنُ","Sacerdote","Priest"],S:["الشَّعْبُ","Popolo","People"],D:["الشَّمَّاسُ","Diacono","Deacon"],L:["القَارِئُ","Lettore","Reader"]};
-function whoH(w){const q=WHO[w];if(!q)return "";return `<div class="who w${w}" dir="ltr"><span class="wa" dir="rtl">${q[0]}</span><span class="wi">${PEN()?q[2]:q[1]}</span></div>`}
+function whoH(w){const q=WHO[w];if(!q)return "";return `<div class="who w${w}" dir="ltr"><span class="wi">${PEN()?q[2]:q[1]}</span><span class="wa" dir="rtl">${q[0]}</span></div>`}
 function nextSec(p){const ps=PRAYERS.filter(x=>x.rito===p.rito),nx=ps[ps.indexOf(p)+1];if(!nx)return "";
   return `<button class="tomenu nextsec" data-back="s-${esc(nx.id)}">${bbi("التَّالِي: "+esc(nx.ar)+" ◂",(ENG()?"Next: ":"Continua: ")+esc(PT(nx))+" ▸")}</button>`}
 function ritoBack(r){const q=RITI.find(x=>x[0]===r)||RITI[0];return ["العودة إلى "+q[2],"Torna a: "+q[1]]}
