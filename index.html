@@ -788,8 +788,8 @@ function allSongs(){
   Object.values(remote).forEach(r=>m.set(r.id,{...(m.get(r.id)||{}),...r,src:m.has(r.id)?"book+":"shared"}));
   Object.values(local).forEach(r=>m.set(r.id,{...(m.get(r.id)||{}),...r,src:m.has(r.id)&&!r.mine?"book+":"local"}));
   const all=[...m.values()].filter(s=>!s.removed);
-  /* numeri: per sezione (arabo, italiano, altre) e poi in ordine alfabetico */
-  all.sort((a,b)=>SUB[subOf(a)].rank-SUB[subOf(b)].rank||sortKey(a).localeCompare(sortKey(b),"it")).forEach((s,i)=>{s.n=i+1});
+  /* numeri: per sezione (arabo, italiano, altre) e poi in ordine alfabetico (i canti arabi secondo il titolo arabo) */
+  all.sort((a,b)=>SUB[subOf(a)].rank-SUB[subOf(b)].rank||sortKey(a).localeCompare(sortKey(b),subOf(a)==="arabi"?"ar":"it")).forEach((s,i)=>{s.n=i+1});
   return all;
 }
 function secName(s){return nm(SUB[subOf(s)])}
@@ -891,7 +891,7 @@ function renderChips(){
   if(allSongs().some(s=>s.src==="local"))opts.push(["local",t("mine")]);
   $("#chips").innerHTML=opts.map(([k,l])=>`<button class="chip${S.filter===k?" on":""}" data-f="${esc(k)}">${esc(l)}</button>`).join("");
 }
-function sortKey(x){return String(x.title||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^[^A-Za-z0-9\u0600-\u06ff]+/,"").toLowerCase()}
+function sortKey(x){if(subOf(x)==="arabi"&&x.title_ar)return norm(x.title_ar).replace(/[\u0640]/g,"").replace(/^[^\u0621-\u064a]+/,"");return String(x.title||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^[^A-Za-z0-9\u0600-\u06ff]+/,"").toLowerCase()}
 function songRows(arr,keep){
   if(!keep)arr.sort((a,b)=>a.n-b.n);
   return `<div class="list">`+arr.map(s=>
