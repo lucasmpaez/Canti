@@ -162,6 +162,7 @@ textarea.ltrf{direction:ltr;text-align:left;font-family:Lora,serif}
 html[dir=rtl] .pv .am{display:inline-flex;align-items:baseline;gap:.35em;margin-inline-end:.45em;min-width:2.2em}
 html[dir=rtl] .pv .an{font-family:Lora,serif;color:var(--muted);font-size:.62em;font-weight:600}
 html[dir=rtl] .pv .amk{font-family:Lora,serif;color:var(--accent);font-weight:600;font-size:.85em}
+.amk.ar{font-family:"Noto Naskh Arabic",serif;font-weight:700;font-size:.8em}
 html[dir=rtl] .pv.cont .a{padding-inline-start:2.65em}
 html[dir=rtl] .pv:not(.short):not(.myst) .a{display:flex;align-items:baseline}
 html[dir=rtl] .pv .am{flex:none}
@@ -420,7 +421,7 @@ function prLines(lines){let n=0;return lines.map((l,i)=>{
   const c=l.r==="C",nx=lines[i+1],hc=nx&&nx.r==="C";const mk={V:"℣",R:"℟"}[l.r]||"";if(!c)n++;
   const lead=c?`<span class="sp"></span><span class="sp2"></span>`:`<span class="n">${n}</span>${mk?`<span class="m">${mk}</span>`:""}`;
   const ilead=`<span class="sp"></span>${mk||c?`<span class="sp2"></span>`:""}`;
-  return wh+`<div class="pv${c?" cont":""}${hc?" hascont":""}${cel?" cel w"+prLines.cur:""}"><div class="a" lang="ar">${c?"":`<span class="am"><span class="an">${n}</span>${mk?`<span class="amk">${mk}</span>`:""}</span>`}<span class="at">${esc(l.ar)}</span></div><div class="tr">${lead}<span>${trH(l.tr)}</span></div><div class="i${PEN()?" en":""}">${ilead}<span>${esc(IT(l))}</span></div></div>`}).join("")}
+  return wh+`<div class="pv${c?" cont":""}${hc?" hascont":""}${cel?" cel w"+prLines.cur:""}"><div class="a" lang="ar">${c?"":`<span class="am"><span class="an">${n}</span>${mk?`<span class="amk ar" lang="ar">${{V:"م",R:"ج"}[l.r]}</span>`:""}</span>`}<span class="at">${esc(l.ar)}</span></div><div class="tr">${lead}<span>${trH(l.tr)}</span></div><div class="i${PEN()?" en":""}">${ilead}<span>${esc(IT(l))}</span></div></div>`}).join("")}
 function backBtns(lab,target){
   const menu=`<button class="tomenu${lab?" tsec":""}" data-menu="1">${bbi("العودة إلى القائمة","Torna al menù")}</button>`;
   return lab?`<button class="tomenu" data-back="${esc(target)}">${bbi(esc(lab[0]),esc(lab[1]))}</button>`+menu:menu}
