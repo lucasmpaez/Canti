@@ -401,7 +401,7 @@ const PGRP = [["messa","Preghiere della Messa","صَلَوَاتُ القُدَ�
 /* Preghiere delle ore: per ogni giorno Lodi, Ora media, Vespri; alla fine Compieta.
    Per aggiungere un testo: un oggetto in PRAYERS con grp:"ore" e id "lodi-lun", "media-lun", "vespri-lun", … "compieta".
    Finché il testo non c'è, la riga appare grigia con «in arrivo». */
-const ORE_GIORNI=[["lun","Lunedì","الإِثْنَيْن"],["mar","Martedì","الثُّلَاثَاء"],["mer","Mercoledì","الأَرْبِعَاء"],["gio","Giovedì","الخَمِيس"],["ven","Venerdì","الجُمُعَة"],["sab","Sabato","السَّبْت"],["dom","Domenica","الأَحَد"]];
+const ORE_GIORNI=[["dom","Domenica","الأَحَد"],["lun","Lunedì","الإِثْنَيْن"],["mar","Martedì","الثُّلَاثَاء"],["mer","Mercoledì","الأَرْبِعَاء"],["gio","Giovedì","الخَمِيس"],["ven","Venerdì","الجُمُعَة"],["sab","Sabato","السَّبْت"]];
 const ORE_ORE=[["lodi","Lodi","صَلَاةُ الصَّبَاحِ"],["media","Ora media","صَلَاةُ مُنْتَصَفِ النَّهَارِ"],["vespri","Vespri","صَلَاةُ المَسَاءِ"]];
 function trH(x){return String(x||"").replace(/ʾ/g,"’").split(" ").map(w=>{const e=esc(w).replace(/ع/g,'<span class="ain">ع</span>');return w.includes("-")?`<span class="nw">${e}</span>`:e}).join(" ")}
 function IT(l){return PEN()&&l.en?l.en:l.it}
