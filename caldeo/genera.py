@@ -48,13 +48,13 @@ toc, body, parte = [], [], None
 for p in secs:
     if p["parte"] != parte:
         parte = p["parte"]
-        toc.append(f'<li class="tp"><span dir="rtl" lang="ar">{e(parte[0])}</span> · {bil(parte[1], parte[2])}</li>')
+        toc.append(f'<li class="tp"><span dir="rtl" lang="ar">{e(parte[0])}</span><span class="tx"> · {bil(parte[1], parte[2])}</span></li>')
         body.append(f'<h2 class="parte"><span class="pa" dir="rtl" lang="ar">{e(parte[0])}</span><span class="pi">{bil(parte[1], parte[2])}</span></h2>')
-    toc.append(f'<li><a href="#{p["id"]}"><span dir="rtl" lang="ar">{e(p["ar"])}</span> · {bil(p["it"], p["en"])}</a></li>')
+    toc.append(f'<li><a href="#{p["id"]}"><span dir="rtl" lang="ar">{e(p["ar"])}</span><span class="tx"> · {bil(p["it"], p["en"])}</span></a></li>')
     inner, _ = lines(p["lines"])
     body.append(f'<section id="{p["id"]}"><h3><span class="ha" dir="rtl" lang="ar">{e(p["ar"])}</span>'
                 f'<span class="hi">{bil(p["it"], p["en"])}</span></h3>{inner}'
-                f'<a class="top" href="#indice">▲ <span dir="rtl" lang="ar">الفِهْرِس</span> · {bil("Indice", "Contents")}</a></section>')
+                f'<a class="top" href="#indice">▲ <span dir="rtl" lang="ar">الفِهْرِس</span><span class="tx"> · {bil("Indice", "Contents")}</span></a></section>')
 n0 = secs[0]
 page = f"""<!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
@@ -99,27 +99,27 @@ section{{margin-top:26px}}h3{{margin:0 0 6px;text-align:center;color:var(--navy)
 .box[open] summary{{border-bottom:1px solid var(--line)}}.box .v:last-child{{border-bottom:none}}
 .top{{display:block;text-align:center;margin:14px 0 0;font-size:14px;color:var(--navy);text-decoration:none}}
 body.en .it,body:not(.en) .en{{display:none}}
-body.notr .t{{display:none}}body.notrad .i{{display:none}}
+body.notr .t{{display:none}}body.ar .t,body.ar .i,body.ar .rtr,body.ar .hi,body.ar .pi,body.ar .si,body.ar .wi,body.ar .tx,body.ar #btr,body.ar header .hi{{display:none}}body.ar .who{{justify-content:flex-end}}body.ar .box summary{{justify-content:flex-end}}body.notrad .i{{display:none}}
 footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 </style></head>
 <body>
 <header><span class="ha">{e(rito[2])}</span><span class="hs">{e(rito[4])}</span>
-<span class="hi">{bil(rito[1] + " · " + rito[5], rito[3] + " · " + rito[6])}</span></header>
-<div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button>
+<span class="hi tx">{bil(rito[1] + " · " + rito[5], rito[3] + " · " + rito[6])}</span></header>
+<div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>
 <main>
-<div class="note"><span class="na" dir="rtl" lang="ar">{e(n0.get("note_ar"))}</span>{bil(n0.get("note"), n0.get("note_en"))}
-{bil(" Testo arabo, traslitterazione e traduzione italiana e inglese. I riquadri (testi in aramaico, Credo, Padre nostro) si aprono toccandoli.", " Arabic text, transliteration and Italian and English translation. The boxes (Aramaic texts, Creed, Our Father) open when tapped.")}</div>
+<div class="note"><span class="na" dir="rtl" lang="ar">{e(n0.get("note_ar"))}</span><span class="tx">{bil(n0.get("note"), n0.get("note_en"))}
+{bil(" Testo arabo, traslitterazione e traduzione italiana e inglese. I riquadri (testi in aramaico, Credo, Padre nostro) si aprono toccandoli.", " Arabic text, transliteration and Italian and English translation. The boxes (Aramaic texts, Creed, Our Father) open when tapped.")}</span></div>
 <nav id="indice"><h3><span class="ha" dir="rtl" lang="ar">الفِهْرِس</span><span class="hi">{bil("Indice", "Contents")}</span></h3><ol>{"".join(toc)}</ol></nav>
 {"".join(body)}
 </main>
 <footer>ترانيم · Canti</footer>
 <script>
 const B=document.body,q=s=>document.getElementById(s);
-function setL(en){{B.classList.toggle("en",en);q("ben").classList.toggle("on",en);q("bit").classList.toggle("on",!en);document.documentElement.lang=en?"en":"it"}}
-q("bit").onclick=()=>setL(false);q("ben").onclick=()=>setL(true);
+function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;B.dir=m==="ar"?"rtl":"ltr"}}
+q("bit").onclick=()=>setL("it");q("ben").onclick=()=>setL("en");q("bar").onclick=()=>setL("ar");
 q("btr").onclick=()=>{{const h=B.classList.toggle("notr");q("btr").classList.toggle("on",!h)}};
-if((navigator.language||"").startsWith("en"))setL(true);
+const nl=navigator.language||"";const pm=new URLSearchParams(location.search).get("lang");setL(pm||(nl.startsWith("ar")?"ar":nl.startsWith("en")?"en":"it"));
 </script>
 </body></html>
 """
