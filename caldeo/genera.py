@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Genera caldeo/index.html: pagina pubblica con il solo rito caldeo,
+a partire dai dati PRAYERS di ../index.html. Uso: python3 caldeo/genera.py"""
+import json, re, html, os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+PR = json.loads(re.search(r"const PRAYERS = (\[.*?\]);\n", src).group(1))
+RITI = json.loads(re.search(r"const RITI=(\[.*?\]);", src).group(1))
+rito = next(r for r in RITI if r[0] == "caldeo")
+secs = [p for p in PR if p.get("rito") == "caldeo"]
+WHO = {"K": ("الكَاهِنُ", "Sacerdote", "Priest"), "S": ("الشَّعْبُ", "Popolo", "People"),
+       "D": ("الشَّمَّاسُ", "Diacono", "Deacon"), "L": ("القَارِئُ", "Lettore", "Reader")}
+e = lambda x: html.escape(x or "")
+
+def tr_html(t):
+    out = []
+    for w in (t or "").replace("ʾ", "’").split(" "):
+        x = e(w).replace("ع", '<span class="ain">ع</span>')
+        out.append(f'<span class="nw">{x}</span>' if "-" in w else x)
+    return " ".join(out)
+
+def bil(it, en):
+    return f'<span class="it">{e(it)}</span><span class="en">{e(en)}</span>'
+
+def lines(L, cur=None):
+    out = []
+    for l in L:
+        r = l.get("r", "")
+        if r == "rub":
+            out.append(f'<p class="rub"><span class="rar" dir="rtl" lang="ar">{e(l.get("rar"))}</span>'
+                       f'<span class="rtr">{bil(l["it"], l["en"])}</span></p>')
+        elif r == "inc":
+            inner, _ = lines(l["lines"], cur)
+            out.append(f'<details class="box"><summary><span class="sa" dir="rtl" lang="ar">{e(l.get("ar"))}</span>'
+                       f'<span class="si">{bil(l["it"], l["en"])}</span></summary>{inner}</details>')
+        else:
+            w = l.get("w")
+            lab = ""
+            if w:
+                cur = w
+                a, i, en = WHO[w]
+                lab = f'<div class="who w{w}"><span class="wi">{bil(i, en)}</span><span class="wa" dir="rtl" lang="ar">{a}</span></div>'
+            out.append(f'<div class="v w{cur or "x"}">{lab}<div class="a" dir="rtl" lang="ar">{e(l.get("ar"))}</div>'
+                       f'<div class="t">{tr_html(l.get("tr"))}</div><div class="i">{bil(l["it"], l["en"])}</div></div>')
+    return "".join(out), cur
+
+toc, body, parte = [], [], None
+for p in secs:
+    if p["parte"] != parte:
+        parte = p["parte"]
+        toc.append(f'<li class="tp"><span dir="rtl" lang="ar">{e(parte[0])}</span> · {bil(parte[1], parte[2])}</li>')
+        body.append(f'<h2 class="parte"><span class="pa" dir="rtl" lang="ar">{e(parte[0])}</span><span class="pi">{bil(parte[1], parte[2])}</span></h2>')
+    toc.append(f'<li><a href="#{p["id"]}"><span dir="rtl" lang="ar">{e(p["ar"])}</span> · {bil(p["it"], p["en"])}</a></li>')
+    inner, _ = lines(p["lines"])
+    body.append(f'<section id="{p["id"]}"><h3><span class="ha" dir="rtl" lang="ar">{e(p["ar"])}</span>'
+                f'<span class="hi">{bil(p["it"], p["en"])}</span></h3>{inner}'
+                f'<a class="top" href="#indice">▲ <span dir="rtl" lang="ar">الفِهْرِس</span> · {bil("Indice", "Contents")}</a></section>')
+n0 = secs[0]
+page = f"""<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(rito[2])} · {e(rito[5])}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{{--bg:#f8ecd4;--card:#fdf6e8;--ink:#1f2a44;--muted:#7a5a2a;--line:#e3c98f;--navy:#0a2a63;--gold:#c9962c;--red:#e0201b}}
+*{{box-sizing:border-box}}html{{scroll-behavior:smooth}}
+body{{margin:0;background:var(--bg);color:var(--ink);font-family:Lora,serif;line-height:1.5}}
+header{{background:linear-gradient(135deg,#0a2a63,#0d47a1);color:#fff;text-align:center;padding:22px 16px 18px;border-bottom:3px solid var(--gold)}}
+header .ha{{font-family:"Noto Naskh Arabic",serif;font-size:30px;font-weight:700;display:block}}
+header .hs{{font-family:"Noto Naskh Arabic",serif;font-size:19px;display:block;color:#f3dfae}}
+header .hi{{font-style:italic;font-size:17px;display:block;margin-top:4px}}
+.bar{{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:8px}}
+.bar button{{font:inherit;font-size:14px;border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:5px 14px;cursor:pointer}}
+.bar button.on{{background:var(--navy);color:#fff;border-color:var(--navy)}}
+main{{max-width:760px;margin:0 auto;padding:10px 16px 40px}}
+.note{{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-style:italic;color:var(--muted);font-size:15px;margin:14px 0}}
+.note .na{{font-family:"Noto Naskh Arabic",serif;font-style:normal;display:block;text-align:right}}
+#indice ol{{list-style:none;padding:0;margin:0}}#indice li{{padding:4px 0;border-bottom:1px dotted var(--line)}}
+#indice li.tp{{margin-top:12px;font-weight:600;color:var(--muted);border:none}}
+#indice a{{color:var(--navy);text-decoration:none}}#indice [lang=ar]{{font-family:"Noto Naskh Arabic",serif;font-size:1.1em}}
+h2.parte{{margin:34px 0 4px;text-align:center;color:var(--muted);border-top:2px solid var(--gold);padding-top:14px}}
+h2 .pa,h3 .ha{{display:block;font-family:"Noto Naskh Arabic",serif}}h2 .pa{{font-size:24px}}h2 .pi{{font-size:17px;font-style:italic;font-weight:400}}
+section{{margin-top:26px}}h3{{margin:0 0 6px;text-align:center;color:var(--navy)}}h3 .ha{{font-size:26px}}h3 .hi{{font-size:16px;font-style:italic;font-weight:400}}
+.v{{padding:8px 0 10px;border-bottom:1px solid var(--line)}}
+.who{{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;color:var(--navy);font-weight:700;font-size:13px}}
+.who .wi{{font-family:system-ui,"Segoe UI",Roboto,sans-serif;text-transform:uppercase;letter-spacing:.08em}}
+.who .wa{{font-family:system-ui,"Noto Sans Arabic",sans-serif;font-size:15px}}
+.a{{font-family:"Noto Naskh Arabic",serif;font-size:23px;line-height:1.8;text-align:right}}
+.t{{font-size:18px;color:var(--navy);margin-top:2px}}.ain{{font-size:.9em}}.nw{{white-space:nowrap}}
+.i{{font-style:italic;color:var(--muted);font-size:15px;padding-left:2.2em;margin-top:2px}}
+.wK .a,.wK .t,.who.wK{{color:var(--red)}}
+.wD .a,.wD .t{{color:#6d5a3a;font-size:.92em}}.who.wD{{color:#6d5a3a}}
+.rub{{margin:12px 0 4px;color:var(--muted);font-style:italic;font-size:15px}}
+.rub .rar{{display:block;font-family:"Noto Naskh Arabic",serif;font-style:normal;font-size:17px;text-align:right}}
+.box{{margin:12px 0;border:1px solid var(--line);border-inline-start:3px solid var(--navy);border-radius:10px;background:var(--card);padding:0 12px}}
+.box summary{{cursor:pointer;padding:10px 0;display:flex;justify-content:space-between;align-items:baseline;gap:10px;color:var(--muted);font-weight:600}}
+.box summary .sa{{font-family:"Noto Naskh Arabic",serif;font-size:18px;order:2}}.box summary .si{{font-style:italic}}
+.box[open] summary{{border-bottom:1px solid var(--line)}}.box .v:last-child{{border-bottom:none}}
+.top{{display:block;text-align:center;margin:14px 0 0;font-size:14px;color:var(--navy);text-decoration:none}}
+body.en .it,body:not(.en) .en{{display:none}}
+body.notr .t{{display:none}}body.notrad .i{{display:none}}
+footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
+</style></head>
+<body>
+<header><span class="ha">{e(rito[2])}</span><span class="hs">{e(rito[4])}</span>
+<span class="hi">{bil(rito[1] + " · " + rito[5], rito[3] + " · " + rito[6])}</span></header>
+<div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button>
+<button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>
+<main>
+<div class="note"><span class="na" dir="rtl" lang="ar">{e(n0.get("note_ar"))}</span>{bil(n0.get("note"), n0.get("note_en"))}
+{bil(" Testo arabo, traslitterazione e traduzione italiana e inglese. I riquadri (testi in aramaico, Credo, Padre nostro) si aprono toccandoli.", " Arabic text, transliteration and Italian and English translation. The boxes (Aramaic texts, Creed, Our Father) open when tapped.")}</div>
+<nav id="indice"><h3><span class="ha" dir="rtl" lang="ar">الفِهْرِس</span><span class="hi">{bil("Indice", "Contents")}</span></h3><ol>{"".join(toc)}</ol></nav>
+{"".join(body)}
+</main>
+<footer>ترانيم · Canti</footer>
+<script>
+const B=document.body,q=s=>document.getElementById(s);
+function setL(en){{B.classList.toggle("en",en);q("ben").classList.toggle("on",en);q("bit").classList.toggle("on",!en);document.documentElement.lang=en?"en":"it"}}
+q("bit").onclick=()=>setL(false);q("ben").onclick=()=>setL(true);
+q("btr").onclick=()=>{{const h=B.classList.toggle("notr");q("btr").classList.toggle("on",!h)}};
+if((navigator.language||"").startsWith("en"))setL(true);
+</script>
+</body></html>
+"""
+open(os.path.join(ROOT, "caldeo", "index.html"), "w", encoding="utf-8").write(page)
+print("ok", len(secs), "sezioni", len(page) // 1024, "KB")
