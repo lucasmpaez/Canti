@@ -358,6 +358,10 @@ html:not(.dark) .search{border:2px solid #d9b25c}
 #secbar .st{flex:1;min-width:0;text-align:center;line-height:1.2}
 #secbar .sa{display:block;font-family:"Noto Naskh Arabic",serif;font-size:17px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #secbar .hm{display:inline-block;margin-top:3px;padding:1px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font-size:12px;font-weight:600;width:auto;height:auto;line-height:1.5}
+#secbar .st{position:relative}
+#oidx{position:absolute;left:8px;right:8px;top:100%;max-height:60vh;overflow:auto;background:#fff;color:#12203d;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.3);padding:4px 0;z-index:9}
+#oidx button{display:block;width:100%;height:auto;border:none;border-bottom:1px solid #eee;border-radius:0;background:none;color:#12203d;font-size:15px;text-align:start;padding:9px 14px;line-height:1.3}
+#oidx button.on{background:#e8eefc;font-weight:700}#oidx .xa{font-family:"Noto Naskh Arabic",serif;display:block}#oidx .xi{font-style:italic;font-size:13px;color:#555;display:block}
 #secbar .si{display:block;font-style:italic;font-size:13px;color:#f3dfae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header .lgp .ib{min-width:34px;padding:0 7px;border-radius:0}
 header .lgp .ib:first-child{border-start-start-radius:10px;border-end-start-radius:10px;border-inline-end-width:0}
@@ -487,8 +491,27 @@ function renderPrayer(p){
   if(p.grp==="ros"){sessionStorage.removeItem("rosBack");if(p.id!=="apertura")pre=`<button class="tomenu" data-back="s-apertura">${bbi("العودة إلى بَدْءِ الوَرْدِيَّة","Torna all’inizio del Rosario")}</button>`}
   else if(rb){const q=PRAYERS.find(x=>x.id===rb);if(q)pre=`<button class="tomenu" data-back="s-${rb}">${bbi("العودة إلى الوردية: "+esc(q.ar),"Torna al Rosario: "+esc(PT(q)))}</button>`}
   $("#main").innerHTML=h+prLines(p.lines)+pre+(p.rito?nextSec(p)+backBtns(ritoBack(p.rito),"pg-rito-"+p.rito):backBtns(p.grp==="ros"?["العودة إلى قائمة الوردية","Torna all’elenco del Rosario"]:pgBack(p.grp),p.grp?"pg-"+p.grp:"preghiere"))+"</div>"; window.scrollTo(0,0);
-  if(p.rito)secBar(p);
+  if(p.rito)secBar(p);else if(p.grp==="ore")oreBar();
 }
+function oreBar(){const SE=[...$("#main").querySelectorAll(".osec")];if(!SE.length)return;const ar=S.lang==="ar";
+  const d=document.createElement("div");d.id="secbar";d.dir="ltr";d.dataset.ore="1";
+  d.innerHTML=`<button data-o="-1"></button><div class="st"><span class="sa" dir="rtl" lang="ar"></span>${ar?"":`<span class="si"></span>`}<button class="hm" data-hm="1">☰ ${ar?"الفِهْرِس":I("Indice")}</button></div><button data-o="1"></button><div id="oidx" class="hidden"></div>`;
+  const ix=d.querySelector("#oidx");d.querySelector(".st").appendChild(ix);
+  let cur=-2,lock=0;const hb=()=>$("header").getBoundingClientRect().bottom;
+  const go=i=>{const t=SE[i];if(!t)return;cur=i;paint();lock=Date.now()+1200;setTimeout(()=>d.where(),1250);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-hb()-6,behavior:"smooth"})};
+  const paint=()=>{const s=SE[cur];
+    d.querySelector(".sa").textContent=s?s.querySelector(".oa").textContent:"";const si=d.querySelector(".si");if(si)si.textContent=s?s.querySelector(".oi").textContent:"";
+    const bs=d.querySelectorAll("[data-o]"),L=bs[0],R=bs[1],prevB=ar?R:L,nextB=ar?L:R;
+    L.textContent="‹";R.textContent="›";prevB.dataset.o="-1";nextB.dataset.o="1";prevB.disabled=cur<=0;nextB.disabled=cur>=SE.length-1;
+    prevB.title=ar?"السَّابِق":I("Precedente");nextB.title=ar?"التَّالِي":I("Successiva");
+    ix.querySelectorAll("button").forEach((b,k)=>b.classList.toggle("on",k===cur))};
+  ix.innerHTML=SE.map((s,k)=>`<button data-k="${k}"><span class="xa" dir="rtl">${esc(s.querySelector(".oa").textContent)}</span>${ar?"":`<span class="xi">${esc(s.querySelector(".oi").textContent)}</span>`}</button>`).join("");
+  d.where=()=>{if(Date.now()<lock)return;const y=hb()+30;let i=0;SE.forEach((s,k)=>{if(s.getBoundingClientRect().top<=y)i=k});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)SE.forEach((s,k)=>{if(s.getBoundingClientRect().top<innerHeight-40)i=Math.max(i,k)});if(i!==cur){cur=i;paint()}};
+  d.onclick=e=>{const k=e.target.closest("[data-k]");if(k){ix.classList.add("hidden");go(+k.dataset.k);return}
+    if(e.target.closest("[data-hm]")){ix.classList.toggle("hidden");return}
+    const o=e.target.closest("[data-o]");if(o&&!o.disabled){ix.classList.add("hidden");go(cur+ +o.dataset.o)}};
+  $("header").appendChild(d);d.where()}
+addEventListener("scroll",()=>{const d=document.getElementById("secbar");if(d&&d.where)d.where()},{passive:true});
 function secBar(p){const ps=PRAYERS.filter(x=>x.rito===p.rito),i=ps.indexOf(p),pv=ps[i-1],nx=ps[i+1],ar=S.lang==="ar";
   const d=document.createElement("div");d.id="secbar";d.dir="ltr";
   const b=(q,g,tt)=>`<button${q?` data-s="${esc(q.id)}" title="${esc(tt+": "+(ar?q.ar:PT(q)))}"`:" disabled"}>${g}</button>`;
