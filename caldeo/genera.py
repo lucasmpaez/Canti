@@ -135,6 +135,7 @@ header .hi{{font-style:italic;font-size:17px;display:block;margin-top:4px}}
 .sbar .sa{{display:block;font-family:"Noto Naskh Arabic",serif;font-size:17px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .sbar .si{{display:block;font-style:italic;font-size:13px;color:#f3dfae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 body.ar .sbar .si{{display:none}}
+.sbar .hm{{display:inline-block;margin-top:3px;padding:1px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font-size:12px;font-weight:600;text-decoration:none}}
 section{{scroll-margin-top:62px}}#indice{{scroll-margin-top:62px}}
 .bar button{{font:inherit;font-size:14px;border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:5px 14px;cursor:pointer}}
 .bar button.on{{background:var(--navy);color:#fff;border-color:var(--navy)}}
@@ -173,7 +174,7 @@ footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 <a class="alt" data-b="../" href="../">‹ <span dir="rtl" lang="ar">الطَّقْسُ الكَلْدَانِيُّ</span><span class="tx"> · {bil("Rito caldeo", "Chaldean rite")}</span></a> <a class="alt" data-b="{ALT[0]}" href="{ALT[0]}"><span dir="rtl" lang="ar">{ALT[1]}</span><span class="tx"> · {bil(ALT[2], ALT[3])}</span> ›</a></header>
 <div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>
-<div class="sbar" id="sbar"><button id="sprev" aria-label="prev">‹</button><div class="st" id="stit"><span class="sa" id="sa"></span><span class="si" id="si"></span></div><button id="snext" aria-label="next">›</button></div>
+<div class="sbar" id="sbar"><button id="sprev" aria-label="prev">‹</button><div class="st" id="stit"><span class="sa" id="sa"></span><span class="si" id="si"></span><a class="hm" href="#indice" id="shm"></a></div><button id="snext" aria-label="next">›</button></div>
 <main>
 <div class="note"><span class="na" dir="rtl" lang="ar">{e(n0.get("note_ar"))}</span><span class="tx">{bil(n0.get("note"), n0.get("note_en"))}
 {bil(" Testo arabo, traslitterazione e traduzione italiana e inglese. I riquadri (testi in aramaico, Credo, Padre nostro) si aprono toccandoli.", " Arabic text, transliteration and Italian and English translation. The boxes (Aramaic texts, Creed, Our Father) open when tapped.")}</span></div>
@@ -189,13 +190,13 @@ q("btr").onclick=()=>{{const h=B.classList.toggle("notr");q("btr").classList.tog
 const SECS=[...document.querySelectorAll("main section")];let cur=-1;
 function lang(){{return B.classList.contains("ar")?"ar":B.classList.contains("en")?"en":"it"}}
 function paint(){{const l=lang(),s=SECS[cur];
- q("sa").textContent=s?s.dataset.ar:"الفِهْرِس";q("si").textContent=s?(l==="en"?s.dataset.en:s.dataset.it):(l==="en"?"Contents":"Indice");
+ q("shm").textContent="☰ "+(l==="ar"?"الفِهْرِس":l==="en"?"Index":"Indice");q("sa").textContent=s?s.dataset.ar:"الفِهْرِس";q("si").textContent=s?(l==="en"?s.dataset.en:s.dataset.it):(l==="en"?"Contents":"Indice");
  q("sprev").disabled=cur<0;q("snext").disabled=cur>=SECS.length-1;
  const rtl=l==="ar";q("sprev").textContent=rtl?"›":"‹";q("snext").textContent=rtl?"‹":"›";
  q("sprev").title=rtl?"السَّابِق":l==="en"?"Previous":"Precedente";q("snext").title=rtl?"التَّالِي":l==="en"?"Next":"Successiva"}}
 function where(){{const y=q("sbar").getBoundingClientRect().bottom+30;let i=-1;SECS.forEach((s,k)=>{{if(s.getBoundingClientRect().top<=y)i=k}});if(i!==cur){{cur=i;paint()}}}}
 function go(i){{const t=i<0?q("indice"):SECS[i];if(t)t.scrollIntoView({{behavior:"smooth",block:"start"}})}}
-q("sprev").onclick=()=>go(cur-1);q("snext").onclick=()=>go(cur+1);q("stit").onclick=()=>go(-1);
+q("sprev").onclick=()=>go(cur-1);q("snext").onclick=()=>go(cur+1);q("stit").onclick=e=>{{e.preventDefault();go(-1)}};
 addEventListener("scroll",where,{{passive:true}});
 for(const b of ["bit","ben","bar"])q(b).addEventListener("click",paint);
 where();paint();
