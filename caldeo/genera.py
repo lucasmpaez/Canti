@@ -64,7 +64,7 @@ n0 = secs[0]
 page = f"""<!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(rito[2])} · {e(rito[5])}</title>
+<title>الطَّقْسُ الكَلْدَانِيُّ · {e(rito[2])} · Rito caldeo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -109,8 +109,8 @@ body.notr .t{{display:none}}body.ar .t,body.ar .i,body.ar .rtr,body.ar .hi,body.
 footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 </style></head>
 <body>
-<header><span class="ha">{e(rito[2])}</span><span class="hs">{e(rito[4])}</span>
-<span class="hi tx">{bil(rito[1], rito[3])}</span><span class="hi tx">{bil(rito[5], rito[6])}</span>
+<header><span class="ha">الطَّقْسُ الكَلْدَانِيُّ</span><span class="hs">{e(rito[2])}</span>
+<span class="hi tx">{bil("Rito caldeo · " + rito[1], "Chaldean rite · " + rito[3])}</span><span class="hi tx">{bil(rito[5], rito[6])}</span>
 <a class="alt" id="alt" data-b="{ALT[0]}" href="{ALT[0]}"><span dir="rtl" lang="ar">{ALT[1]}</span><span class="tx"> · {bil(ALT[2], ALT[3])}</span> ›</a></header>
 <div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>

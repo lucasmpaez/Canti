@@ -485,11 +485,13 @@ function prayerRows(list,bar){return `<div class="list prl">`+list.map(p=>`<div 
 function rubLinks(l){if(!l.links)return "";return `<div class="plinks">`+l.links.map(id=>{const q=PRAYERS.find(x=>x.id===id);if(!q)return "";const th=null;return `<div class="item plink" data-id="${id}" dir="ltr">${th?`<img src="${th}" alt="">`:""}<span>${S.lang==="ar"?`<b dir="rtl">${esc(q.ar)}</b>`:`<b>${esc(IT(q))}</b>`}</span><span class="chev">›</span></div>`}).join("")+`</div>`}
 function prRow(p,big){const th=null;
   return `<div class="prow item pr${th?" hasth":""}${big?" big":""}" data-id="${esc(p.id)}" dir="ltr">${th?`<img class="th" src="${th}" alt="">`:""}<span class="t">${bi(p.ar,PT(p))}${S.lang!=="ar"?`<span class="ptr">${trH(p.tr)}</span>`:""}</span><span class="chev">›</span></div>`}
-const RITI=[["caldeo","Rito caldeo · Messa della domenica e delle feste","الطَّقْسُ الكَلْدَانِيُّ – قُدَّاسُ الأَحَدِ وَالأَعْيَادِ","Chaldean rite · Sunday and feast-day Mass","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari"],["caldeo-fer","Rito caldeo · Messa feriale (lunedì–sabato)","الطَّقْسُ الكَلْدَانِيُّ – قُدَّاسُ أَيَّامِ الأُسْبُوعِ","Chaldean rite · Weekday Mass (Monday–Saturday)","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari"],["latino","Rito latino","الطَّقْسُ اللَّاتِينِيُّ","Latin rite","رُتْبَةُ القُدَّاسِ الرُّومَانِيِّ","Ordinario della Messa (Messale Romano)","Order of Mass (Roman Missal)"]];
+const RITI=[["caldeo","Messa della domenica e delle feste","قُدَّاسُ الأَحَدِ وَالأَعْيَادِ","Sunday and feast-day Mass","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari","caldeo"],["caldeo-fer","Messa feriale (lunedì–sabato)","قُدَّاسُ أَيَّامِ الأُسْبُوعِ","Weekday Mass (Monday–Saturday)","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari","caldeo"],["latino","Rito latino","الطَّقْسُ اللَّاتِينِيُّ","Latin rite","رُتْبَةُ القُدَّاسِ الرُّومَانِيِّ","Ordinario della Messa (Messale Romano)","Order of Mass (Roman Missal)"]];
 const WHO={K:["الكَاهِنُ","Sacerdote","Priest"],S:["الشَّعْبُ","Popolo","People"],D:["الشَّمَّاسُ","Diacono","Deacon"],L:["القَارِئُ","Lettore","Reader"]};
 function whoH(w){const q=WHO[w];if(!q)return "";return `<div class="who w${w}" dir="ltr"><span class="wi">${PEN()?q[2]:q[1]}</span><span class="wa" dir="rtl">${q[0]}</span></div>`}
 function nextSec(p){const ps=PRAYERS.filter(x=>x.rito===p.rito),nx=ps[ps.indexOf(p)+1];if(!nx)return "";
   return `<button class="tomenu nextsec" data-back="s-${esc(nx.id)}">${bbi("التَّالِي: "+esc(nx.ar)+" ◂",(ENG()?"Next: ":"Continua: ")+esc(PT(nx))+" ▸")}</button>`}
+const FAMI={caldeo:["caldeo","Rito caldeo","الطَّقْسُ الكَلْدَانِيُّ","Chaldean rite","قُدَّاسُ الرَّسُولَيْنِ مَار أَدَّي وَمَار مَارِي","Messa dei santi Apostoli Addai e Mari","Mass of the holy Apostles Addai and Mari"]};
+function ritoCard(go,[,rit,rar,ren,sar,sit,sen]){return `<div class="prow item big" dir="ltr" data-go="${go}" role="button"><span class="t">${bi(rar,ENG()?ren:rit)}<span class="ptr">${S.lang==="ar"?`<span dir="rtl">${sar}</span>`:ENG()?sen:sit}</span></span><span class="chev">›</span></div>`}
 function ritoBack(r){const q=RITI.find(x=>x[0]===r)||RITI[0];return ["العودة إلى "+q[2],"Torna a: "+q[1]]}
 function pgInfo(g){return PGRP.find(x=>x[0]===g)}
 function pgBack(g){const q=g&&pgInfo(g);return q?["العودة إلى "+q[2],"Torna a: "+q[1]]:["العودة إلى الصلوات","Torna alle preghiere"]}
@@ -509,10 +511,14 @@ function renderRito(r){
   const ps=PRAYERS.filter(p=>p.rito===r);let pt=null;
   for(const p of ps){if(p.parte&&(!pt||p.parte[0]!==pt[0])){if(pt)h+=`</div>`;pt=p.parte;h+=`<div class="sechead mm">${bi(pt[0],ENG()?pt[2]:pt[1])}</div><div class="plist2">`}h+=prRow(p)}
   if(pt)h+=`</div>`;
-  $("#main").innerHTML=h+backBtns(["العودة إلى القُدَّاسِ الإِلٰهِيِّ","Torna a: Liturgia della Messa"],"pg-liturgia"); window.scrollTo(0,0);
+  const fm=FAMI[q[7]];$("#main").innerHTML=h+(fm?backBtns(["العودة إلى "+fm[2],"Torna a: "+fm[1]],"pg-fam-"+fm[0]):backBtns(["العودة إلى القُدَّاسِ الإِلٰهِيِّ","Torna a: Liturgia della Messa"],"pg-liturgia")); window.scrollTo(0,0);
 }
 function renderPrayerGroup(g){
   if(g.startsWith("rito-"))return renderRito(g.slice(5));
+  if(g.startsWith("fam-")){const fm=FAMI[g.slice(4)];if(!fm){location.hash="pg-liturgia";return}document.body.classList.add("parch");
+    let h=`<div class="pgrp" dir="ltr"><div class="band"></div><img class="lau l" src="${PIMG.laurel}" alt=""><img class="lau r" src="${PIMG.laurel}" alt=""><div class="mid"><div class="a" dir="rtl">${fm[2]}</div><div class="b">${ENG()?fm[3]:I(fm[1])}</div></div></div>`;
+    h+=`<div class="plist2">`+RITI.filter(q=>q[7]===fm[0]&&PRAYERS.some(p=>p.rito===q[0])).map(q=>ritoCard("pg-rito-"+q[0],q)).join("")+`</div>`;
+    $("#main").innerHTML=h+backBtns(["العودة إلى القُدَّاسِ الإِلٰهِيِّ","Torna a: Liturgia della Messa"],"pg-liturgia");window.scrollTo(0,0);return}
   const q=pgInfo(g);if(!q){location.hash="preghiere";return}
   document.body.classList.add("parch");
   let h=pgBand(g,q[1],q[2]);
@@ -522,7 +528,7 @@ function renderPrayerGroup(g){
     const extra=PRAYERS.filter(p=>p.grp==="ore"&&!/^(lodi|media|vespri)-(lun|mar|mer|gio|ven|sab|dom)$|^compieta$/.test(p.id));
     if(extra.length)h+=`<div class="plist2" style="margin-top:14px">`+extra.map(p=>prRow(p)).join("")+`</div>`;
   } else if(g==="liturgia"){
-    h+=`<div class="plist2">`+RITI.filter(([r])=>PRAYERS.some(p=>p.rito===r)).map(([r,rit,rar,ren,sar,sit,sen])=>`<div class="prow item big" dir="ltr" data-go="pg-rito-${r}" role="button"><span class="t">${bi(rar,ENG()?ren:rit)}<span class="ptr">${S.lang==="ar"?`<span dir="rtl">${sar}</span>`:ENG()?sen:sit}</span></span><span class="chev">›</span></div>`).join("")+`</div>`;
+    const seen={};h+=`<div class="plist2">`+RITI.filter(q=>PRAYERS.some(p=>p.rito===q[0])).map(q=>{if(q[7]){if(seen[q[7]])return "";seen[q[7]]=1;return ritoCard("pg-fam-"+q[7],FAMI[q[7]])}return ritoCard("pg-rito-"+q[0],q)}).join("")+`</div>`;
   } else h+=`<div class="plist2">`+PRAYERS.filter(p=>p.grp===g).map(p=>prRow(p)).join("")+`</div>`;
   $("#main").innerHTML=h+(g==="ore"?backBtns(null):backBtns(["العودة إلى الصلوات","Torna alle preghiere"],"preghiere")); window.scrollTo(0,0); if(S.scrollTo){const el=document.getElementById(S.scrollTo);S.scrollTo=null;if(el)el.scrollIntoView({block:"start"})}
 }
@@ -1095,7 +1101,7 @@ $("#zoom").onclick=openZoom;
 $("#back").onclick=()=>{const r=route();
   if(r.hymn){location.hash=S.q?"":lastInni;return}
   if(r.inni){const M=IMENU[r.inni];location.hash=M&&M.parent?"inni-"+M.parent:r.inni==="home"?"canti":(r.inni==="ita"||r.inni==="maro")?"inni":"inni-ita";return}
-  if(r.canti||r.plist){S.q="";$("#q").value="";S.filter="all";location.hash="";return}if(r.pg){location.hash=r.pg.startsWith("rito-")?"pg-liturgia":r.pg==="ore"?"":"preghiere";return}if(r.song&&PR[r.song]){const f=S.from;S.from=null;const g=PR[r.song].grp,rt=PR[r.song].rito;location.hash=f||(S.q?"canti":rt?"pg-rito-"+rt:g?"pg-"+g:"preghiere");return}if(r.song){const s=allSongs().find(x=>x.id===r.song);if(s&&subOf(s)==="maro"&&!S.q){location.hash="inni-maro";return}location.hash=s&&S.filter==="all"&&!S.q?"sec-"+subOf(s):"canti"}else if(r.sec)location.hash="canti";else{S.q="";$("#q").value="";location.hash=""}};
+  if(r.canti||r.plist){S.q="";$("#q").value="";S.filter="all";location.hash="";return}if(r.pg){const rq=r.pg.startsWith("rito-")&&RITI.find(x=>x[0]===r.pg.slice(5));location.hash=rq&&rq[7]?"pg-fam-"+rq[7]:r.pg.startsWith("rito-")||r.pg.startsWith("fam-")?"pg-liturgia":r.pg==="ore"?"":"preghiere";return}if(r.song&&PR[r.song]){const f=S.from;S.from=null;const g=PR[r.song].grp,rt=PR[r.song].rito;location.hash=f||(S.q?"canti":rt?"pg-rito-"+rt:g?"pg-"+g:"preghiere");return}if(r.song){const s=allSongs().find(x=>x.id===r.song);if(s&&subOf(s)==="maro"&&!S.q){location.hash="inni-maro";return}location.hash=s&&S.filter==="all"&&!S.q?"sec-"+subOf(s):"canti"}else if(r.sec)location.hash="canti";else{S.q="";$("#q").value="";location.hash=""}};
 $("#fab").onclick=()=>{if(canEdit)openEditor(null,route().sec)};
 $("#q").oninput=e=>{S.q=e.target.value;const r=route();if(!(r.home||r.canti||r.sec)){location.hash="canti";return}render()};
 $("#sheet").onclick=e=>{if(e.target.id==="sheet")closeSheet()};
