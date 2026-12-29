@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """Genera caldeo/index.html: pagina pubblica con il solo rito caldeo,
-a partire dai dati PRAYERS di ../index.html. Uso: python3 caldeo/genera.py"""
+a partire dai dati PRAYERS di ../index.html. Uso: python3 caldeo/genera.py caldeo && python3 caldeo/genera.py caldeo-fer"""
 import json, re, html, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 PR = json.loads(re.search(r"const PRAYERS = (\[.*?\]);\n", src).group(1))
 RITI = json.loads(re.search(r"const RITI=(\[.*?\]);", src).group(1))
-rito = next(r for r in RITI if r[0] == "caldeo")
-secs = [p for p in PR if p.get("rito") == "caldeo"]
+import sys
+RID = sys.argv[1] if len(sys.argv) > 1 else "caldeo"
+OUT = {"caldeo": "caldeo/index.html", "caldeo-fer": "caldeo/feriale/index.html"}[RID]
+ALT = {"caldeo": ("feriale/", "قُدَّاسُ أَيَّامِ الأُسْبُوعِ", "Messa feriale (lunedì–sabato)", "Weekday Mass (Monday–Saturday)"),
+       "caldeo-fer": ("../", "قُدَّاسُ الأَحَدِ وَالأَعْيَادِ", "Messa della domenica e delle feste", "Sunday and feast-day Mass")}[RID]
+rito = next(r for r in RITI if r[0] == RID)
+secs = [p for p in PR if p.get("rito") == RID]
 WHO = {"K": ("الكَاهِنُ", "Sacerdote", "Priest"), "S": ("الشَّعْبُ", "Popolo", "People"),
        "D": ("الشَّمَّاسُ", "Diacono", "Deacon"), "L": ("القَارِئُ", "Lettore", "Reader")}
 e = lambda x: html.escape(x or "")
@@ -69,6 +74,7 @@ body{{margin:0;background:var(--bg);color:var(--ink);font-family:Lora,serif;line
 header{{background:linear-gradient(135deg,#0a2a63,#0d47a1);color:#fff;text-align:center;padding:22px 16px 18px;border-bottom:3px solid var(--gold)}}
 header .ha{{font-family:"Noto Naskh Arabic",serif;font-size:30px;font-weight:700;display:block}}
 header .hs{{font-family:"Noto Naskh Arabic",serif;font-size:19px;display:block;color:#f3dfae}}
+header .alt{{display:inline-block;margin-top:10px;color:#fff;border:1px solid #d9a840;border-radius:999px;padding:4px 14px;font-size:14px;text-decoration:none}}header .alt [lang=ar]{{font-family:"Noto Naskh Arabic",serif}}
 header .hi{{font-style:italic;font-size:17px;display:block;margin-top:4px}}
 .bar{{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:8px}}
 .bar button{{font:inherit;font-size:14px;border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:5px 14px;cursor:pointer}}
@@ -104,7 +110,8 @@ footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 </style></head>
 <body>
 <header><span class="ha">{e(rito[2])}</span><span class="hs">{e(rito[4])}</span>
-<span class="hi tx">{bil(rito[1] + " · " + rito[5], rito[3] + " · " + rito[6])}</span></header>
+<span class="hi tx">{bil(rito[1], rito[3])}</span><span class="hi tx">{bil(rito[5], rito[6])}</span>
+<a class="alt" id="alt" data-b="{ALT[0]}" href="{ALT[0]}"><span dir="rtl" lang="ar">{ALT[1]}</span><span class="tx"> · {bil(ALT[2], ALT[3])}</span> ›</a></header>
 <div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>
 <main>
@@ -116,12 +123,13 @@ footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 <footer>ترانيم · Canti</footer>
 <script>
 const B=document.body,q=s=>document.getElementById(s);
-function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;B.dir=m==="ar"?"rtl":"ltr"}}
+function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;q("alt").href=q("alt").dataset.b+"?lang="+m;B.dir=m==="ar"?"rtl":"ltr"}}
 q("bit").onclick=()=>setL("it");q("ben").onclick=()=>setL("en");q("bar").onclick=()=>setL("ar");
 q("btr").onclick=()=>{{const h=B.classList.toggle("notr");q("btr").classList.toggle("on",!h)}};
 const nl=navigator.language||"";const pm=new URLSearchParams(location.search).get("lang");setL(pm||(nl.startsWith("ar")?"ar":nl.startsWith("en")?"en":"it"));
 </script>
 </body></html>
 """
-open(os.path.join(ROOT, "caldeo", "index.html"), "w", encoding="utf-8").write(page)
+os.makedirs(os.path.dirname(os.path.join(ROOT, OUT)), exist_ok=True)
+open(os.path.join(ROOT, OUT), "w", encoding="utf-8").write(page)
 print("ok", len(secs), "sezioni", len(page) // 1024, "KB")
