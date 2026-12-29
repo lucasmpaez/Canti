@@ -48,7 +48,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:20px}
 <body>
 <header><span class="ha">الطَّقْسُ الكَلْدَانِيُّ</span><span class="hs">قُدَّاسُ أَيَّامِ الأُسْبُوعِ</span>
 <span class="hi tx"><span class="it">Rito caldeo · Messa feriale (lunedì–sabato)</span><span class="en">Chaldean rite · Weekday Mass (Monday–Saturday)</span></span><span class="hi tx"><span class="it">Messa dei santi Apostoli Addai e Mari</span><span class="en">Mass of the holy Apostles Addai and Mari</span></span>
-<a class="alt" id="alt" data-b="../" href="../"><span dir="rtl" lang="ar">قُدَّاسُ الأَحَدِ وَالأَعْيَادِ</span><span class="tx"> · <span class="it">Messa della domenica e delle feste</span><span class="en">Sunday and feast-day Mass</span></span> ›</a></header>
+<a class="alt" data-b="../" href="../">‹ <span dir="rtl" lang="ar">الطَّقْسُ الكَلْدَانِيُّ</span><span class="tx"> · <span class="it">Rito caldeo</span><span class="en">Chaldean rite</span></span></a> <a class="alt" data-b="../domenica/" href="../domenica/"><span dir="rtl" lang="ar">قُدَّاسُ الأَحَدِ وَالأَعْيَادِ</span><span class="tx"> · <span class="it">Messa della domenica e delle feste</span><span class="en">Sunday and feast-day Mass</span></span> ›</a></header>
 <div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on"><span class="it">Traslitterazione</span><span class="en">Transliteration</span></button></div>
 <main>
@@ -60,7 +60,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:20px}
 <footer>ترانيم · Canti</footer>
 <script>
 const B=document.body,q=s=>document.getElementById(s);
-function setL(m){B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;q("alt").href=q("alt").dataset.b+"?lang="+m;B.dir=m==="ar"?"rtl":"ltr"}
+function setL(m){B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;document.querySelectorAll("[data-b]").forEach(a=>a.href=a.dataset.b+"?lang="+m);B.dir=m==="ar"?"rtl":"ltr"}
 q("bit").onclick=()=>setL("it");q("ben").onclick=()=>setL("en");q("bar").onclick=()=>setL("ar");
 q("btr").onclick=()=>{const h=B.classList.toggle("notr");q("btr").classList.toggle("on",!h)};
 const nl=navigator.language||"";const pm=new URLSearchParams(location.search).get("lang");setL(pm||(nl.startsWith("ar")?"ar":nl.startsWith("en")?"en":"it"));

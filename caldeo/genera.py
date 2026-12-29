@@ -1,16 +1,67 @@
 #!/usr/bin/env python3
-"""Genera caldeo/index.html: pagina pubblica con il solo rito caldeo,
-a partire dai dati PRAYERS di ../index.html. Uso: python3 caldeo/genera.py caldeo && python3 caldeo/genera.py caldeo-fer"""
+"""Genera le pagine pubbliche del rito caldeo dai dati PRAYERS di ../index.html:
+caldeo/index.html (scelta), caldeo/domenica/ e caldeo/feriale/.
+Uso: python3 caldeo/genera.py   (rigenera tutto)"""
 import json, re, html, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 PR = json.loads(re.search(r"const PRAYERS = (\[.*?\]);\n", src).group(1))
 RITI = json.loads(re.search(r"const RITI=(\[.*?\]);", src).group(1))
-import sys
-RID = sys.argv[1] if len(sys.argv) > 1 else "caldeo"
-OUT = {"caldeo": "caldeo/index.html", "caldeo-fer": "caldeo/feriale/index.html"}[RID]
-ALT = {"caldeo": ("feriale/", "قُدَّاسُ أَيَّامِ الأُسْبُوعِ", "Messa feriale (lunedì–sabato)", "Weekday Mass (Monday–Saturday)"),
-       "caldeo-fer": ("../", "قُدَّاسُ الأَحَدِ وَالأَعْيَادِ", "Messa della domenica e delle feste", "Sunday and feast-day Mass")}[RID]
+import sys, subprocess
+RID = sys.argv[1] if len(sys.argv) > 1 else "all"
+if RID == "all":
+    for r in ("caldeo", "caldeo-fer", "scelta"):
+        subprocess.run([sys.executable, os.path.abspath(__file__), r], check=True)
+    sys.exit()
+e = lambda x: html.escape(x or "")
+def bil(it, en):
+    return f'<span class="it">{e(it)}</span><span class="en">{e(en)}</span>'
+if RID == "scelta":
+    cards = ""
+    for r, sub in (("caldeo", "domenica/"), ("caldeo-fer", "feriale/")):
+        q = next(x for x in RITI if x[0] == r)
+        cards += (f'<a class="card" data-b="{sub}" href="{sub}"><span class="ca" dir="rtl" lang="ar">{e(q[2])}</span>'
+                  f'<span class="ci tx">{bil(q[1], q[3])}</span><span class="cs tx">{bil(q[5], q[6])}</span></a>')
+    q = RITI[0]
+    page = f"""<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الطَّقْسُ الكَلْدَانِيُّ · Rito caldeo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{{margin:0;background:#f8ecd4;color:#1f2a44;font-family:Lora,serif}}
+header{{background:linear-gradient(135deg,#0a2a63,#0d47a1);color:#fff;text-align:center;padding:26px 16px 20px;border-bottom:3px solid #c9962c}}
+header .ha{{font-family:"Noto Naskh Arabic",serif;font-size:32px;font-weight:700;display:block}}
+header .hs{{font-family:"Noto Naskh Arabic",serif;font-size:19px;display:block;color:#f3dfae}}
+header .hi{{font-style:italic;font-size:17px;display:block;margin-top:4px}}
+.bar{{background:#fdf6e8;border-bottom:1px solid #e3c98f;display:flex;gap:8px;justify-content:center;padding:8px}}
+.bar button{{font:inherit;font-size:14px;border:1px solid #c9962c;background:#fff;color:#0a2a63;border-radius:999px;padding:5px 14px;cursor:pointer}}
+.bar button.on{{background:#0a2a63;color:#fff;border-color:#0a2a63}}
+main{{max-width:620px;margin:0 auto;padding:22px 16px 40px}}
+.card{{display:block;text-align:center;text-decoration:none;color:#0a2a63;background:#fdf6e8;border:2px solid #d9a840;border-radius:18px;padding:18px 14px;margin:0 0 16px;box-shadow:0 4px 12px rgba(120,70,0,.15)}}
+.card .ca{{display:block;font-family:"Noto Naskh Arabic",serif;font-size:27px;font-weight:700}}
+.card .ci{{display:block;font-style:italic;font-size:18px}}.card .cs{{display:block;font-size:14px;color:#7a5a2a;margin-top:2px}}
+body.en .it,body:not(.en) .en{{display:none}}body.ar .tx{{display:none}}
+footer{{text-align:center;font-size:13px;color:#7a5a2a;padding:20px}}
+</style></head><body>
+<header><span class="ha">الطَّقْسُ الكَلْدَانِيُّ</span><span class="hs">{e(q[4])}</span>
+<span class="hi tx">{bil("Rito caldeo · " + q[5], "Chaldean rite · " + q[6])}</span></header>
+<div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button></div>
+<main>{cards}</main><footer>ترانيم · Canti</footer>
+<script>
+const B=document.body,q=s=>document.getElementById(s);
+if(location.hash.startsWith("#caldeo-"))location.replace("domenica/"+location.search+location.hash);
+function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;document.querySelectorAll("[data-b]").forEach(a=>a.href=a.dataset.b+"?lang="+m)}}
+q("bit").onclick=()=>setL("it");q("ben").onclick=()=>setL("en");q("bar").onclick=()=>setL("ar");
+const nl=navigator.language||"";const pm=new URLSearchParams(location.search).get("lang");setL(pm||(nl.startsWith("ar")?"ar":nl.startsWith("en")?"en":"it"));
+</script></body></html>
+"""
+    open(os.path.join(ROOT, "caldeo", "index.html"), "w", encoding="utf-8").write(page)
+    print("ok scelta")
+    sys.exit()
+OUT = {"caldeo": "caldeo/domenica/index.html", "caldeo-fer": "caldeo/feriale/index.html"}[RID]
+ALT = {"caldeo": ("../feriale/", "قُدَّاسُ أَيَّامِ الأُسْبُوعِ", "Messa feriale (lunedì–sabato)", "Weekday Mass (Monday–Saturday)"),
+       "caldeo-fer": ("../domenica/", "قُدَّاسُ الأَحَدِ وَالأَعْيَادِ", "Messa della domenica e delle feste", "Sunday and feast-day Mass")}[RID]
 rito = next(r for r in RITI if r[0] == RID)
 secs = [p for p in PR if p.get("rito") == RID]
 WHO = {"K": ("الكَاهِنُ", "Sacerdote", "Priest"), "S": ("الشَّعْبُ", "Popolo", "People"),
@@ -111,7 +162,7 @@ footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 <body>
 <header><span class="ha">الطَّقْسُ الكَلْدَانِيُّ</span><span class="hs">{e(rito[2])}</span>
 <span class="hi tx">{bil("Rito caldeo · " + rito[1], "Chaldean rite · " + rito[3])}</span><span class="hi tx">{bil(rito[5], rito[6])}</span>
-<a class="alt" id="alt" data-b="{ALT[0]}" href="{ALT[0]}"><span dir="rtl" lang="ar">{ALT[1]}</span><span class="tx"> · {bil(ALT[2], ALT[3])}</span> ›</a></header>
+<a class="alt" data-b="../" href="../">‹ <span dir="rtl" lang="ar">الطَّقْسُ الكَلْدَانِيُّ</span><span class="tx"> · {bil("Rito caldeo", "Chaldean rite")}</span></a> <a class="alt" data-b="{ALT[0]}" href="{ALT[0]}"><span dir="rtl" lang="ar">{ALT[1]}</span><span class="tx"> · {bil(ALT[2], ALT[3])}</span> ›</a></header>
 <div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>
 <main>
@@ -123,7 +174,7 @@ footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 <footer>ترانيم · Canti</footer>
 <script>
 const B=document.body,q=s=>document.getElementById(s);
-function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;q("alt").href=q("alt").dataset.b+"?lang="+m;B.dir=m==="ar"?"rtl":"ltr"}}
+function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;document.querySelectorAll("[data-b]").forEach(a=>a.href=a.dataset.b+"?lang="+m);B.dir=m==="ar"?"rtl":"ltr"}}
 q("bit").onclick=()=>setL("it");q("ben").onclick=()=>setL("en");q("bar").onclick=()=>setL("ar");
 q("btr").onclick=()=>{{const h=B.classList.toggle("notr");q("btr").classList.toggle("on",!h)}};
 const nl=navigator.language||"";const pm=new URLSearchParams(location.search).get("lang");setL(pm||(nl.startsWith("ar")?"ar":nl.startsWith("en")?"en":"it"));
