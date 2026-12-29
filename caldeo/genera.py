@@ -108,7 +108,7 @@ for p in secs:
         body.append(f'<h2 class="parte"><span class="pa" dir="rtl" lang="ar">{e(parte[0])}</span><span class="pi">{bil(parte[1], parte[2])}</span></h2>')
     toc.append(f'<li><a href="#{p["id"]}"><span dir="rtl" lang="ar">{e(p["ar"])}</span><span class="tx"> · {bil(p["it"], p["en"])}</span></a></li>')
     inner, _ = lines(p["lines"])
-    body.append(f'<section id="{p["id"]}"><h3><span class="ha" dir="rtl" lang="ar">{e(p["ar"])}</span>'
+    body.append(f'<section id="{p["id"]}" data-ar="{e(p["ar"])}" data-it="{e(p["it"])}" data-en="{e(p["en"])}"><h3><span class="ha" dir="rtl" lang="ar">{e(p["ar"])}</span>'
                 f'<span class="hi">{bil(p["it"], p["en"])}</span></h3>{inner}'
                 f'<a class="top" href="#indice">▲ <span dir="rtl" lang="ar">الفِهْرِس</span><span class="tx"> · {bil("Indice", "Contents")}</span></a></section>')
 n0 = secs[0]
@@ -127,7 +127,15 @@ header .ha{{font-family:"Noto Naskh Arabic",serif;font-size:30px;font-weight:700
 header .hs{{font-family:"Noto Naskh Arabic",serif;font-size:19px;display:block;color:#f3dfae}}
 header .alt{{display:inline-block;margin-top:10px;color:#fff;border:1px solid #d9a840;border-radius:999px;padding:4px 14px;font-size:14px;text-decoration:none}}header .alt [lang=ar]{{font-family:"Noto Naskh Arabic",serif}}
 header .hi{{font-style:italic;font-size:17px;display:block;margin-top:4px}}
-.bar{{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:8px}}
+.bar{{background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:8px}}
+.sbar{{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:6px;background:#0a2a63;color:#fff;padding:6px 8px;border-bottom:2px solid var(--gold);box-shadow:0 2px 8px rgba(0,0,0,.2)}}
+.sbar button{{flex:0 0 auto;width:42px;height:38px;border-radius:10px;border:1px solid #d9a840;background:#13408f;color:#fff;font-size:22px;line-height:1;cursor:pointer}}
+.sbar button:disabled{{opacity:.3;cursor:default}}
+.sbar .st{{flex:1;min-width:0;text-align:center;cursor:pointer;line-height:1.2}}
+.sbar .sa{{display:block;font-family:"Noto Naskh Arabic",serif;font-size:17px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.sbar .si{{display:block;font-style:italic;font-size:13px;color:#f3dfae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+body.ar .sbar .si{{display:none}}
+section{{scroll-margin-top:62px}}#indice{{scroll-margin-top:62px}}
 .bar button{{font:inherit;font-size:14px;border:1px solid var(--gold);background:#fff;color:var(--navy);border-radius:999px;padding:5px 14px;cursor:pointer}}
 .bar button.on{{background:var(--navy);color:#fff;border-color:var(--navy)}}
 main{{max-width:760px;margin:0 auto;padding:10px 16px 40px}}
@@ -165,6 +173,7 @@ footer{{text-align:center;font-size:13px;color:var(--muted);padding:20px}}
 <a class="alt" data-b="../" href="../">‹ <span dir="rtl" lang="ar">الطَّقْسُ الكَلْدَانِيُّ</span><span class="tx"> · {bil("Rito caldeo", "Chaldean rite")}</span></a> <a class="alt" data-b="{ALT[0]}" href="{ALT[0]}"><span dir="rtl" lang="ar">{ALT[1]}</span><span class="tx"> · {bil(ALT[2], ALT[3])}</span> ›</a></header>
 <div class="bar"><button id="bit" class="on">Italiano</button><button id="ben">English</button><button id="bar" lang="ar">العَرَبِيَّةُ فَقَط</button>
 <button id="btr" class="on">{bil("Traslitterazione", "Transliteration")}</button></div>
+<div class="sbar" id="sbar"><button id="sprev" aria-label="prev">‹</button><div class="st" id="stit"><span class="sa" id="sa"></span><span class="si" id="si"></span></div><button id="snext" aria-label="next">›</button></div>
 <main>
 <div class="note"><span class="na" dir="rtl" lang="ar">{e(n0.get("note_ar"))}</span><span class="tx">{bil(n0.get("note"), n0.get("note_en"))}
 {bil(" Testo arabo, traslitterazione e traduzione italiana e inglese. I riquadri (testi in aramaico, Credo, Padre nostro) si aprono toccandoli.", " Arabic text, transliteration and Italian and English translation. The boxes (Aramaic texts, Creed, Our Father) open when tapped.")}</span></div>
@@ -177,6 +186,19 @@ const B=document.body,q=s=>document.getElementById(s);
 function setL(m){{B.classList.toggle("en",m==="en");B.classList.toggle("ar",m==="ar");for(const k of ["it","en","ar"])q("b"+k).classList.toggle("on",k===m);document.documentElement.lang=m;document.querySelectorAll("[data-b]").forEach(a=>a.href=a.dataset.b+"?lang="+m);B.dir=m==="ar"?"rtl":"ltr"}}
 q("bit").onclick=()=>setL("it");q("ben").onclick=()=>setL("en");q("bar").onclick=()=>setL("ar");
 q("btr").onclick=()=>{{const h=B.classList.toggle("notr");q("btr").classList.toggle("on",!h)}};
+const SECS=[...document.querySelectorAll("main section")];let cur=-1;
+function lang(){{return B.classList.contains("ar")?"ar":B.classList.contains("en")?"en":"it"}}
+function paint(){{const l=lang(),s=SECS[cur];
+ q("sa").textContent=s?s.dataset.ar:"الفِهْرِس";q("si").textContent=s?(l==="en"?s.dataset.en:s.dataset.it):(l==="en"?"Contents":"Indice");
+ q("sprev").disabled=cur<0;q("snext").disabled=cur>=SECS.length-1;
+ const rtl=l==="ar";q("sprev").textContent=rtl?"›":"‹";q("snext").textContent=rtl?"‹":"›";
+ q("sprev").title=rtl?"السَّابِق":l==="en"?"Previous":"Precedente";q("snext").title=rtl?"التَّالِي":l==="en"?"Next":"Successiva"}}
+function where(){{const y=q("sbar").getBoundingClientRect().bottom+30;let i=-1;SECS.forEach((s,k)=>{{if(s.getBoundingClientRect().top<=y)i=k}});if(i!==cur){{cur=i;paint()}}}}
+function go(i){{const t=i<0?q("indice"):SECS[i];if(t)t.scrollIntoView({{behavior:"smooth",block:"start"}})}}
+q("sprev").onclick=()=>go(cur-1);q("snext").onclick=()=>go(cur+1);q("stit").onclick=()=>go(-1);
+addEventListener("scroll",where,{{passive:true}});
+for(const b of ["bit","ben","bar"])q(b).addEventListener("click",paint);
+where();paint();
 const nl=navigator.language||"";const pm=new URLSearchParams(location.search).get("lang");setL(pm||(nl.startsWith("ar")?"ar":nl.startsWith("en")?"en":"it"));
 </script>
 </body></html>
