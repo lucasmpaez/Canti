@@ -906,6 +906,8 @@ function route(){const h=location.hash.slice(1);
   if(h==="inni")return {inni:"home"}; if(h.startsWith("inni-"))return {inni:h.slice(5)}; if(h.startsWith("i-"))return {hymn:h.slice(2)};
   if(h.startsWith("s-"))return {song:h.slice(2)}; if(h.startsWith("sec-"))return {sec:h.slice(4)}; return {}}
 function render(){
+  /* la scelta Italiano/English di una preghiera vale solo per quella pagina: cambiando pagina o lingua si torna all’italiano (EN: all’inglese) */
+  {const k=location.hash+"|"+S.lang;if(k!==render.k){render.k=k;pEn=false;pEnE=true}}
   setChrome(); {const sb=document.getElementById("secbar");if(sb)sb.remove()} const r=route(); if(!location.hash.startsWith("#s-"))sessionStorage.removeItem("rosBack");
   const home_=r.home&&!S.q, sub_=!!(r.song||r.plist||r.pg||r.inni||r.hymn||r.recent||home_);document.body.classList.toggle("onhome",!!home_);document.body.classList.remove("parch");
   $("#back").classList.toggle("hidden",!!r.home); $("#chips").classList.toggle("hidden",sub_);
